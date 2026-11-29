@@ -1,13 +1,10 @@
 {
 	"nodes":[
-		{"id":"da5844217ed18fdc","type":"text","text":"Có yếu tố “đang chuyển tiếp” (冫 biểu thị trạng thái dòng chảy/biến đổi nhẹ trong nhiều chữ)","x":0,"y":-561,"width":250,"height":132},
-		{"id":"62475c9eca0b3b15","type":"file","file":"N2漢字/Bộ thủ/Ít gặp/B/Băng　「冫」/Băng　「冫」.canvas","x":-380,"y":-547,"width":253,"height":105},
 		{"id":"f1ea120fa6e3ed39","type":"text","text":"欠陥　「けっかん」：","x":-820,"y":-1020,"width":250,"height":60},
 		{"id":"a9f2b9c4c49e5298","type":"text","text":"その製品は**欠陥**が見つかったために回収された。","x":-1320,"y":-1140,"width":420,"height":50},
 		{"id":"8a358cd6146531fc","type":"text","text":"欠ける　「かける」： thiếu","x":-820,"y":-960,"width":250,"height":60},
 		{"id":"33702b64956ed0d6","type":"text","text":"欠如　「けつじょ」：sự thiếu","x":-820,"y":-900,"width":250,"height":60},
 		{"id":"516fc9efa5dc2b5c","type":"file","file":"N2漢字/Bộ thủ/Bộ ghép hay gặp/T/Thứ　「次」/Thứ　「次」.canvas","x":600,"y":-740,"width":280,"height":220},
-		{"id":"fb377bf21125ec78","type":"text","text":"Khiếm　「欠 」","x":-340,"y":-760,"width":250,"height":60},
 		{"id":"8a5fe69d8c2d9f6b","type":"text","text":"Khiếm　「欠 」","x":600,"y":-1220,"width":250,"height":60},
 		{"id":"01587d7fc1abbea2","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/H/Hoả/Hoả　「火」/Hoả　「火」.canvas","x":752,"y":-1460,"width":146,"height":116},
 		{"id":"30dfac8676da31dd","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/K/Khẩu　「口」/Khẩu　「口」.canvas","x":834,"y":-1009,"width":141,"height":86},
@@ -15,13 +12,16 @@
 		{"id":"9b2f5d833d130e7b","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/K/Khiếm　「欠 」/飲 - Ẩm.canvas","x":1080,"y":-1660,"width":127,"height":122},
 		{"id":"de858688afe487a4","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/K/Khiếm　「欠 」/炊 - Xuý.canvas","x":1078,"y":-1379,"width":131,"height":71},
 		{"id":"579bf5f38316a61d","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/K/Khiếm　「欠 」/吹 - Xuý.canvas","x":1100,"y":-1160,"width":123,"height":107},
-		{"id":"169813e09038179a","x":1740,"y":-1285,"width":210,"height":190,"type":"file","file":"N2漢字/Bộ thủ/Hay gặp/C/Cốc 「谷」/欲 - Dục.canvas"},
-		{"id":"9492150ef8989faf","x":1480,"y":-1434,"width":117,"height":111,"type":"file","file":"N2漢字/Bộ thủ/Hay gặp/C/Cốc 「谷」/Cốc 「谷」.canvas"}
+		{"id":"169813e09038179a","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/C/Cốc 「谷」/欲 - Dục.canvas","x":1740,"y":-1285,"width":210,"height":190},
+		{"id":"9492150ef8989faf","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/C/Cốc 「谷」/Cốc 「谷」.canvas","x":1480,"y":-1434,"width":117,"height":111},
+		{"id":"fb377bf21125ec78","type":"text","text":"Khiếm　「欠 」","x":-340,"y":-760,"width":250,"height":60},
+		{"id":"7773e838ec685de9","type":"text","text":"Khiếm　「欠 」","x":-340,"y":40,"width":250,"height":60},
+		{"id":"62475c9eca0b3b15","type":"file","file":"N2漢字/Bộ thủ/Ít gặp/B/Băng　「冫」/Băng　「冫」.canvas","x":-90,"y":-420,"width":253,"height":105},
+		{"id":"729078a7acfae170","x":200,"y":-200,"width":312,"height":168,"type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜欠かせない.md"}
 	],
 	"edges":[
-		{"id":"5ee81a036e0e4d4a","fromNode":"da5844217ed18fdc","fromSide":"right","toNode":"516fc9efa5dc2b5c","toSide":"left","color":"1"},
+		{"id":"5ee81a036e0e4d4a","fromNode":"62475c9eca0b3b15","fromSide":"right","toNode":"516fc9efa5dc2b5c","toSide":"left","color":"3","label":"Có yếu tố “đang chuyển tiếp” (冫 biểu thị trạng thái dòng chảy/biến đổi nhẹ trong nhiều chữ)"},
 		{"id":"2822230d1e19aecb","fromNode":"fb377bf21125ec78","fromSide":"right","toNode":"516fc9efa5dc2b5c","toSide":"left","label":"Thiếu (欠) → luôn muốn cái tiếp theo"},
-		{"id":"31b9ff446d06340c","fromNode":"62475c9eca0b3b15","fromSide":"right","toNode":"da5844217ed18fdc","toSide":"left"},
 		{"id":"d91ebe7f6993abbb","fromNode":"fb377bf21125ec78","fromSide":"left","toNode":"f1ea120fa6e3ed39","toSide":"right"},
 		{"id":"13179e8550973ebb","fromNode":"f1ea120fa6e3ed39","fromSide":"left","toNode":"a9f2b9c4c49e5298","toSide":"right"},
 		{"id":"81bfc2a9b8c3077d","fromNode":"fb377bf21125ec78","fromSide":"left","toNode":"8a358cd6146531fc","toSide":"right"},
@@ -34,6 +34,8 @@
 		{"id":"a7b7658483b3b802","fromNode":"3ac44cb92c9aeee8","fromSide":"right","toNode":"9b2f5d833d130e7b","toSide":"left"},
 		{"id":"e52a3c1a8a3485ac","fromNode":"8a5fe69d8c2d9f6b","fromSide":"right","toNode":"9b2f5d833d130e7b","toSide":"left"},
 		{"id":"65e7dbef5024a194","fromNode":"8a5fe69d8c2d9f6b","fromSide":"right","toNode":"169813e09038179a","toSide":"left"},
-		{"id":"36491e7ff590d389","fromNode":"9492150ef8989faf","fromSide":"right","toNode":"169813e09038179a","toSide":"left"}
+		{"id":"36491e7ff590d389","fromNode":"9492150ef8989faf","fromSide":"right","toNode":"169813e09038179a","toSide":"left"},
+		{"id":"42a80d5e3b9af9d2","fromNode":"fb377bf21125ec78","fromSide":"bottom","toNode":"7773e838ec685de9","toSide":"top","color":"4"},
+		{"id":"2fd81dcd0741cfcc","fromNode":"7773e838ec685de9","fromSide":"right","toNode":"729078a7acfae170","toSide":"left"}
 	]
 }

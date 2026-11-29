@@ -4,16 +4,18 @@
 		{"id":"d11ccbd0d056c18d","type":"file","file":"Pasted image 20260412131020.png","x":200,"y":-490,"width":400,"height":397},
 		{"id":"4300b566a6c93d56","type":"file","file":"Pasted image 20260412131925.png","x":-599,"y":194,"width":400,"height":213},
 		{"id":"3c4ca50e4278e7ef","type":"file","file":"Chữa đề/Learning_Profile/Conjunction/どころか.md","x":1200,"y":362,"width":348,"height":259},
-		{"id":"d8759520bdb47023","type":"file","file":"Chữa đề/Learning_Profile/Conjunction/それどころか.md","x":1860,"y":151,"width":323,"height":211},
 		{"id":"e76c80542948c770","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜どころか.md","x":660,"y":680,"width":329,"height":239},
-		{"id":"d1154287fd107503","type":"file","file":"Chữa đề/Learning_Profile/Reading/雨は弱まるどころかさらに強さを増している状態だ.md","x":1940,"y":621,"width":700,"height":219}
+		{"id":"d1154287fd107503","type":"file","file":"Chữa đề/Learning_Profile/Reading/雨は弱まるどころかさらに強さを増している状態だ.md","x":1940,"y":621,"width":700,"height":219},
+		{"id":"d8759520bdb47023","type":"file","file":"Chữa đề/Learning_Profile/Conjunction/それどころか.md","x":2100,"y":-140,"width":323,"height":211},
+		{"id":"50a4c73633232753","x":1620,"y":-380,"width":293,"height":149,"type":"file","file":"Chữa đề/Learning_Profile/Demonstratives/それ.md"}
 	],
 	"edges":[
 		{"id":"d1c6f6b389c33d23","fromNode":"82cf98632cb7b896","fromSide":"left","toNode":"4300b566a6c93d56","toSide":"right","label":"どころか"},
 		{"id":"c3b532f91710be82","fromNode":"d11ccbd0d056c18d","fromSide":"bottom","toNode":"82cf98632cb7b896","toSide":"top","label":"どころか"},
 		{"id":"b81cf592fe3c8c25","fromNode":"3c4ca50e4278e7ef","fromSide":"left","toNode":"82cf98632cb7b896","toSide":"right","color":"4"},
-		{"id":"8c79719716daa904","fromNode":"3c4ca50e4278e7ef","fromSide":"right","toNode":"d8759520bdb47023","toSide":"left","color":"5"},
+		{"id":"8c79719716daa904","fromNode":"3c4ca50e4278e7ef","fromSide":"right","toNode":"d8759520bdb47023","toSide":"left","color":"5","label":"Thay vào đó thì trái lại..., thậm chí còn... hơn (Nối tiếp tăng tiến tiêu cực/đối lập mạnh)."},
 		{"id":"abdda67b39160bcc","fromNode":"3c4ca50e4278e7ef","fromSide":"left","toNode":"e76c80542948c770","toSide":"right","color":"4"},
-		{"id":"fecc98fbf9f11e83","fromNode":"3c4ca50e4278e7ef","fromSide":"right","toNode":"d1154287fd107503","toSide":"left","color":"6"}
+		{"id":"fecc98fbf9f11e83","fromNode":"3c4ca50e4278e7ef","fromSide":"right","toNode":"d1154287fd107503","toSide":"left","color":"6"},
+		{"id":"953c5d7a5fe4d40d","fromNode":"50a4c73633232753","fromSide":"right","toNode":"d8759520bdb47023","toSide":"left","color":"3"}
 	]
 }

@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"471e387aef2d46d0","type":"file","file":"Chữa đề/Learning_Profile/Conjunction/つまり.md","x":-640,"y":-260,"width":257,"height":95},
+		{"id":"1cf0a4689f65778a","type":"file","file":"Chữa đề/Learning_Profile/Grammar/～ということだ.md","x":-100,"y":-40,"width":303,"height":157},
+		{"id":"16d71de9f8eed210","type":"file","file":"N2文法/こと・もの/こと/ということ/ということ.canvas","x":-880,"y":230,"width":333,"height":158},
+		{"id":"1b95e0b36bf9faaa","x":-797,"y":-40,"width":250,"height":60,"type":"text","text":"Truyền đạt ý, quan điểm chung của nhiều người"}
+	],
+	"edges":[
+		{"id":"630e7e55e1de6675","fromNode":"471e387aef2d46d0","fromSide":"right","toNode":"1cf0a4689f65778a","toSide":"left","color":"3","label":"trigger"},
+		{"id":"ec39abaa34832b2c","fromNode":"16d71de9f8eed210","fromSide":"right","toNode":"1cf0a4689f65778a","toSide":"left","color":"5","label":"Có nghĩa là... / Nghe nói là..."},
+		{"id":"efda605f1c31d7a8","fromNode":"1b95e0b36bf9faaa","fromSide":"right","toNode":"1cf0a4689f65778a","toSide":"left","color":"2"}
+	]
+}
