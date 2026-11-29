@@ -3,11 +3,15 @@
 		{"id":"55b3531fb858970d","type":"text","text":"さえ","x":104,"y":-350,"width":250,"height":60},
 		{"id":"47e7687c9d02d7de","type":"text","text":"さえば","x":111,"y":-172,"width":250,"height":60},
 		{"id":"7281584d36e5f93a","type":"text","text":"すら","x":-435,"y":-351,"width":250,"height":60},
-		{"id":"ba7e6a210017a078","type":"file","file":"Pasted image 20260409075912.png","x":36,"y":138,"width":400,"height":214}
+		{"id":"ba7e6a210017a078","type":"file","file":"Pasted image 20260409075912.png","x":36,"y":138,"width":400,"height":214},
+		{"id":"74cceec9b228d149","type":"file","file":"Chữa đề/Learning_Profile/FixedExpression/さえあれば.md","x":-334,"y":-40,"width":299,"height":78},
+		{"id":"93df35083e20a175","x":97,"y":-680,"width":264,"height":150,"type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜さえ〜ば.md"}
 	],
 	"edges":[
 		{"id":"9e5e8a6d12896456","fromNode":"55b3531fb858970d","fromSide":"bottom","toNode":"47e7687c9d02d7de","toSide":"top","label":"さえば"},
 		{"id":"f3fa193d0a705cc7","fromNode":"55b3531fb858970d","fromSide":"left","toNode":"7281584d36e5f93a","toSide":"right"},
-		{"id":"9644c1c614ec0346","fromNode":"47e7687c9d02d7de","fromSide":"bottom","toNode":"ba7e6a210017a078","toSide":"top","label":"さえば"}
+		{"id":"9644c1c614ec0346","fromNode":"47e7687c9d02d7de","fromSide":"bottom","toNode":"ba7e6a210017a078","toSide":"top","label":"さえば"},
+		{"id":"563eae386d6b114b","fromNode":"47e7687c9d02d7de","fromSide":"left","toNode":"74cceec9b228d149","toSide":"right"},
+		{"id":"60c2d799da861960","fromNode":"93df35083e20a175","fromSide":"bottom","toNode":"55b3531fb858970d","toSide":"top","color":"5"}
 	]
 }

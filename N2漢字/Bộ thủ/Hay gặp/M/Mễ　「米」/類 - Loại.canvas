@@ -3,11 +3,13 @@
 		{"id":"cf3fbe186e549e19","type":"text","text":"類 - Loại","x":-123,"y":-40,"width":250,"height":60},
 		{"id":"228994aef5221d7e","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/H/Hiệt　「頁 」/Hiệt　「頁 」.canvas","x":-460,"y":100,"width":225,"height":203},
 		{"id":"935116891763d27d","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/M/Mễ　「米」/Mễ　「米」.canvas","x":-740,"y":-340,"width":165,"height":167},
-		{"id":"e36017bdad74219b","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/D/Đại (lớn)　「大」/Đại (lớn)　「大」.canvas","x":-771,"y":-60,"width":196,"height":201}
+		{"id":"e36017bdad74219b","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/D/Đại (lớn)　「大」/Đại (lớn)　「大」.canvas","x":-771,"y":-60,"width":196,"height":201},
+		{"id":"5bceba702b4d2413","x":280,"y":-240,"width":303,"height":121,"type":"file","file":"Chữa đề/Learning_Profile/Kanji/〜類.md"}
 	],
 	"edges":[
 		{"id":"13cfc5e018b04aa8","fromNode":"228994aef5221d7e","fromSide":"right","toNode":"cf3fbe186e549e19","toSide":"left","color":"2"},
 		{"id":"f03cab1dd40ac47f","fromNode":"935116891763d27d","fromSide":"right","toNode":"cf3fbe186e549e19","toSide":"left","color":"5"},
-		{"id":"4a0a66f6f06ef463","fromNode":"e36017bdad74219b","fromSide":"right","toNode":"cf3fbe186e549e19","toSide":"left","color":"2"}
+		{"id":"4a0a66f6f06ef463","fromNode":"e36017bdad74219b","fromSide":"right","toNode":"cf3fbe186e549e19","toSide":"left","color":"2"},
+		{"id":"eb4bf9b4c694580e","fromNode":"cf3fbe186e549e19","fromSide":"right","toNode":"5bceba702b4d2413","toSide":"left"}
 	]
 }

@@ -1,11 +1,15 @@
 {
 	"nodes":[
-		{"id":"bcf4744ce419e74a","x":-96,"y":-21,"width":250,"height":60,"type":"text","text":"犯 - Phạm"},
-		{"id":"5731fe42cc9b3014","x":-420,"y":160,"width":179,"height":157,"type":"file","file":"N2漢字/Bộ thủ/Hay gặp/T/Tiết　「卩」/Tiết　「卩」.canvas"},
-		{"id":"abbc08cbe7d68158","x":-500,"y":-260,"width":200,"height":170,"type":"file","file":"N2漢字/Bộ thủ/Ít gặp/K/Khuyển/Khuyển　「犭」/Khuyển　「犭」.canvas"}
+		{"id":"bcf4744ce419e74a","type":"text","text":"犯 - Phạm","x":-96,"y":-21,"width":250,"height":60},
+		{"id":"5731fe42cc9b3014","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/T/Tiết　「卩」/Tiết　「卩」.canvas","x":-420,"y":160,"width":179,"height":157},
+		{"id":"abbc08cbe7d68158","type":"file","file":"N2漢字/Bộ thủ/Ít gặp/K/Khuyển/Khuyển　「犭」/Khuyển　「犭」.canvas","x":-500,"y":-260,"width":200,"height":170},
+		{"id":"1cd6c02ffb64c120","type":"file","file":"Chữa đề/Learning_Profile/Vocabulary/殺人犯.md","x":320,"y":-240,"width":310,"height":82},
+		{"id":"19ce52f187434568","x":320,"y":-480,"width":231,"height":112,"type":"file","file":"Chữa đề/Learning_Profile/Vocabulary/犯人.md"}
 	],
 	"edges":[
 		{"id":"fe2785fbbd671a45","fromNode":"5731fe42cc9b3014","fromSide":"right","toNode":"bcf4744ce419e74a","toSide":"left"},
-		{"id":"01436be58d9e170e","fromNode":"abbc08cbe7d68158","fromSide":"right","toNode":"bcf4744ce419e74a","toSide":"left"}
+		{"id":"01436be58d9e170e","fromNode":"abbc08cbe7d68158","fromSide":"right","toNode":"bcf4744ce419e74a","toSide":"left"},
+		{"id":"5ba7c5b15cd4c640","fromNode":"bcf4744ce419e74a","fromSide":"right","toNode":"1cd6c02ffb64c120","toSide":"left"},
+		{"id":"e07f54ef1cd7f6c7","fromNode":"bcf4744ce419e74a","fromSide":"right","toNode":"19ce52f187434568","toSide":"left"}
 	]
 }

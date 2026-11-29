@@ -7,7 +7,9 @@
 		{"id":"compare","type":"text","text":"# So sánh nuance\n\n🌐 直 = không qua trung gian, đi thẳng\n\n📌 Khác với:\n- 間接 = gián tiếp\n- 回り = vòng quanh\n\nVí dụ:\n- 直輸出 = xuất khẩu trực tiếp\n- 間接輸出 = xuất qua trung gian\n\n⚡ Cảm giác:\n『ngắn nhất, nhanh nhất, không vòng vo』\n\n📌 JLPT hay gặp:\n- 直接\n- 直通\n- 直行","x":200,"y":1540,"width":780,"height":560},
 		{"id":"memory","type":"text","text":"# Memory Hint\n\n🧠 Hãy nhớ 直 bằng hình ảnh:\n\n➡️ một đường thẳng không rẽ\n📦 hàng hóa đi thẳng từ A → B\n🤝 giao tiếp không qua trung gian\n\n➡️ Điểm chung:\n『càng thẳng càng nhanh càng trực tiếp』\n\n📌 Liên tưởng nhanh:\n直 = straight / direct / immediate","x":980,"y":2620,"width":1180,"height":700},
 		{"id":"meaning","type":"text","text":"# Ý nghĩa\n\n🧠 直 mang sắc thái:\n- đi thẳng, không rẽ\n- trực tiếp, không qua bước trung gian\n- ngay lập tức / trực diện\n\n➡️ Gần giống:\n- straight\n- direct\n- immediately\n\n📌 Hay gặp trong:\n- giao thông\n- thương mại\n- hành động","x":-40,"y":570,"width":720,"height":520},
-		{"id":"word1","type":"text","text":"# 直走路（ちょくそうろ）\n\n🛣️ Đường chạy thẳng\n\n📚 Hán Việt:\n- 直 = thẳng\n- 走路 = đường chạy\n\n## Nuance\n- đường không rẽ nhánh\n- đi thẳng theo một hướng\n\n💡 Dùng trong:\n- giao thông\n- thể thao","x":2200,"y":50,"width":920,"height":620}
+		{"id":"word1","type":"text","text":"# 直走路（ちょくそうろ）\n\n🛣️ Đường chạy thẳng\n\n📚 Hán Việt:\n- 直 = thẳng\n- 走路 = đường chạy\n\n## Nuance\n- đường không rẽ nhánh\n- đi thẳng theo một hướng\n\n💡 Dùng trong:\n- giao thông\n- thể thao","x":2200,"y":50,"width":920,"height":620},
+		{"id":"1017490c6ff08774","x":912,"y":-1350,"width":288,"height":70,"type":"text","text":"直通\nThông thẳng, kết nối trực tiếp"},
+		{"id":"059d61fee1bcc3d7","x":931,"y":-1180,"width":250,"height":60,"type":"text","text":"4号線を経由してソウル駅まで直通している。"}
 	],
 	"edges":[
 		{"id":"e1","fromNode":"center","fromSide":"left","toNode":"meaning","toSide":"right","label":"直 mang sắc thái"},
@@ -16,6 +18,7 @@
 		{"id":"e4","fromNode":"center","fromSide":"bottom","toNode":"word3","toSide":"top"},
 		{"id":"e5","fromNode":"center","fromSide":"top","toNode":"pattern","toSide":"bottom"},
 		{"id":"e6","fromNode":"center","fromSide":"bottom","toNode":"compare","toSide":"top"},
-		{"id":"e7","fromNode":"center","fromSide":"bottom","toNode":"memory","toSide":"top"}
+		{"id":"e7","fromNode":"center","fromSide":"bottom","toNode":"memory","toSide":"top"},
+		{"id":"f1abc5cf2cdbfb3f","fromNode":"1017490c6ff08774","fromSide":"bottom","toNode":"059d61fee1bcc3d7","toSide":"top"}
 	]
 }

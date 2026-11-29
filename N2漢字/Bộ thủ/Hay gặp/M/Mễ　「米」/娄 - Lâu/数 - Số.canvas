@@ -1,13 +1,17 @@
 {
 	"nodes":[
-		{"id":"d4f34c8fed220f60","x":-150,"y":-50,"width":250,"height":60,"type":"text","text":"数 - Số"},
-		{"id":"d3c43cc913537db6","x":-777,"y":10,"width":157,"height":192,"type":"file","file":"N2漢字/Bộ thủ/Hay gặp/N/Nữ　「女」/Nữ　「女」.canvas"},
-		{"id":"da0cdc518f5622c2","x":-780,"y":-360,"width":160,"height":192,"type":"file","file":"N2漢字/Bộ thủ/Hay gặp/M/Mễ　「米」/Mễ　「米」.canvas"},
-		{"id":"8e459f40860d086a","x":-500,"y":-355,"width":209,"height":183,"type":"file","file":"N2漢字/Bộ thủ/Hay gặp/P/Phộc　「攴 (攵)」/Phộc　「攴 (攵)」.canvas"}
+		{"id":"d4f34c8fed220f60","type":"text","text":"数 - Số","x":-150,"y":-50,"width":250,"height":60},
+		{"id":"d3c43cc913537db6","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/N/Nữ　「女」/Nữ　「女」.canvas","x":-777,"y":10,"width":157,"height":192},
+		{"id":"da0cdc518f5622c2","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/M/Mễ　「米」/Mễ　「米」.canvas","x":-780,"y":-360,"width":160,"height":192},
+		{"id":"8e459f40860d086a","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/P/Phộc　「攴 (攵)」/Phộc　「攴 (攵)」.canvas","x":-500,"y":-355,"width":209,"height":183},
+		{"id":"a2a87e4a74c3be53","type":"file","file":"Pasted image 20261129184511.png","x":360,"y":-500,"width":400,"height":212},
+		{"id":"8823b61e66b5f48b","x":360,"y":-50,"width":250,"height":60,"type":"text","text":"倍数"}
 	],
 	"edges":[
 		{"id":"af3d6af4e7c794b8","fromNode":"da0cdc518f5622c2","fromSide":"right","toNode":"d4f34c8fed220f60","toSide":"left"},
 		{"id":"4d944a83e4011bbc","fromNode":"d3c43cc913537db6","fromSide":"right","toNode":"d4f34c8fed220f60","toSide":"left"},
-		{"id":"8d270eb6b5abea17","fromNode":"8e459f40860d086a","fromSide":"right","toNode":"d4f34c8fed220f60","toSide":"left"}
+		{"id":"8d270eb6b5abea17","fromNode":"8e459f40860d086a","fromSide":"right","toNode":"d4f34c8fed220f60","toSide":"left"},
+		{"id":"c72d56a48ab3b943","fromNode":"d4f34c8fed220f60","fromSide":"right","toNode":"a2a87e4a74c3be53","toSide":"left","label":"きすう:\nsố lẻ"},
+		{"id":"77c685731082962b","fromNode":"d4f34c8fed220f60","fromSide":"right","toNode":"8823b61e66b5f48b","toSide":"left","label":"ばいすう\nbội số"}
 	]
 }

@@ -17,6 +17,8 @@ Priority:
 
 
 <!-- USER_START -->
+[[〜っけ]]
+Grammar | 〜っけ
 
-
+- **Giải thích**: Dùng ở cuối câu để xác nhận lại một sự việc mà người nói đã biết hoặc đã nghe nhưng hiện tại không chắc chắn.
 <!-- USER_END -->

@@ -2,10 +2,24 @@
 	"nodes":[
 		{"id":"df625ddb6abb1987","type":"text","text":"を","x":280,"y":484,"width":250,"height":50},
 		{"id":"adc72efbab874502","type":"text","text":"ざるを得ない","x":-211,"y":-234,"width":250,"height":60},
-		{"id":"706898433af7463e","type":"text","text":"得る（える・うる）","x":-530,"y":-534,"width":250,"height":60}
+		{"id":"706898433af7463e","type":"text","text":"得る（える・うる）","x":-530,"y":-534,"width":250,"height":60},
+		{"id":"bb60a0dad1d6c031","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜ざるを得ない.md","x":160,"y":-800,"width":281,"height":176},
+		{"id":"034bdfd61cc018ee","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜と言ざるを得ない.md","x":680,"y":-905,"width":294,"height":105},
+		{"id":"2462990943fcd68d","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜と言わざるを得ない.md","x":1120,"y":-1065,"width":241,"height":127},
+		{"id":"00f5c15a9464abb1","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜せざるを得ない.md","x":600,"y":-520,"width":264,"height":105},
+		{"id":"24321ec56f52aa33","type":"file","file":"Chữa đề/Learning_Profile/FixedExpression/食べざるを得ない.md","x":643,"y":-1400,"width":368,"height":203},
+		{"id":"2d4a5269313dd5aa","x":-746,"y":-361,"width":250,"height":60,"type":"text","text":"Thể hiện sự đồng tình\n-> 仕方がない"},
+		{"id":"f074d7bbed58221e","x":-746,"y":-180,"width":250,"height":60,"type":"text","text":""}
 	],
 	"edges":[
 		{"id":"785eec84b54c195e","fromNode":"df625ddb6abb1987","fromSide":"top","toNode":"adc72efbab874502","toSide":"bottom","label":"ざるを得ない"},
-		{"id":"944733ca4c72fa3d","fromNode":"adc72efbab874502","fromSide":"top","toNode":"706898433af7463e","toSide":"bottom"}
+		{"id":"944733ca4c72fa3d","fromNode":"adc72efbab874502","fromSide":"top","toNode":"706898433af7463e","toSide":"bottom"},
+		{"id":"4e6ea9f091042b6b","fromNode":"bb60a0dad1d6c031","fromSide":"right","toNode":"034bdfd61cc018ee","toSide":"left","color":"6"},
+		{"id":"7c6bb225e054521f","fromNode":"034bdfd61cc018ee","fromSide":"right","toNode":"2462990943fcd68d","toSide":"left","color":"5"},
+		{"id":"903892d4af0e899b","fromNode":"bb60a0dad1d6c031","fromSide":"right","toNode":"00f5c15a9464abb1","toSide":"left","color":"5"},
+		{"id":"672e66cd3c02d2e5","fromNode":"adc72efbab874502","fromSide":"right","toNode":"bb60a0dad1d6c031","toSide":"left","color":"4"},
+		{"id":"e2ed736a488a61f1","fromNode":"bb60a0dad1d6c031","fromSide":"right","toNode":"24321ec56f52aa33","toSide":"left","color":"6"},
+		{"id":"8202b13b851f1da8","fromNode":"2d4a5269313dd5aa","fromSide":"right","toNode":"adc72efbab874502","toSide":"left"},
+		{"id":"797959c6c7173c3a","fromNode":"f074d7bbed58221e","fromSide":"right","toNode":"adc72efbab874502","toSide":"left"}
 	]
 }
