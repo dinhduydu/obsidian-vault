@@ -2,25 +2,25 @@
 
 ## 🎯 Overall
 
-- Total Reviews: 1992
-- Total Knowledge Items: 12578
-- Correct: 12396
-- Wrong: 14139
-- Accuracy: 46.7%
+- Total Reviews: 2001
+- Total Knowledge Items: 12684
+- Correct: 12513
+- Wrong: 14185
+- Accuracy: 46.9%
 
 ## 🚨 Review Queue
 
 - [[]] | Vocabulary| Score: 385| Wrong: 77
 - [[語彙の文脈規定]] | Reading| Score: 210| Wrong: 39
-- [[〜にすぎない]] | Grammar| Score: 160| Wrong: 29
 - [[〜にもかかわらず]] | Grammar| Score: 150| Wrong: 27
 - [[文法文脈接続]] | Reading| Score: 150| Wrong: 27
+- [[〜にすぎない]] | Grammar| Score: 145| Wrong: 29
 - [[〜にほかならない]] | Grammar| Score: 140| Wrong: 25
 - [[〜からといって]] | Grammar| Score: 137| Wrong: 26
 - [[〜に違いない]] | Grammar| Score: 130| Wrong: 23
-- [[しかし]] | Conjunction| Score: 127| Wrong: 24
 - [[〜ざるを得ない]] | Grammar| Score: 125| Wrong: 25
 - [[〜とは限らない]] | Grammar| Score: 120| Wrong: 24
+- [[しかし]] | Conjunction| Score: 120| Wrong: 24
 - [[〜かねない]] | Grammar| Score: 120| Wrong: 21
 - [[〜に限って]] | Grammar| Score: 120| Wrong: 21
 - [[したがって]] | Conjunction| Score: 117| Wrong: 22
@@ -56,23 +56,23 @@
 
 ## 📈 Category Statistics
 
-- Adverb: 48.0% (Correct 1216 / Wrong 1319)
-- Collocation: 46.5% (Correct 853 / Wrong 981)
-- CompoundVerb: 46.6% (Correct 651 / Wrong 745)
-- Conjunction: 45.9% (Correct 371 / Wrong 437)
-- Demonstratives: 53.6% (Correct 289 / Wrong 250)
-- FixedExpression: 47.6% (Correct 731 / Wrong 805)
-- Grammar: 44.7% (Correct 3042 / Wrong 3759)
-- Kanji: 47.2% (Correct 790 / Wrong 885)
-- Katakana: 53.6% (Correct 649 / Wrong 561)
-- Keigo: 48.2% (Correct 225 / Wrong 242)
-- Reading: 30.6% (Correct 306 / Wrong 693)
-- Vocabulary: 48.6% (Correct 3273 / Wrong 3462)
+- Adverb: 48.1% (Correct 1225 / Wrong 1323)
+- Collocation: 46.7% (Correct 861 / Wrong 984)
+- CompoundVerb: 46.7% (Correct 655 / Wrong 748)
+- Conjunction: 46.4% (Correct 380 / Wrong 439)
+- Demonstratives: 54.1% (Correct 297 / Wrong 252)
+- FixedExpression: 47.7% (Correct 738 / Wrong 810)
+- Grammar: 44.8% (Correct 3060 / Wrong 3765)
+- Kanji: 47.4% (Correct 801 / Wrong 888)
+- Katakana: 53.9% (Correct 657 / Wrong 563)
+- Keigo: 49.1% (Correct 237 / Wrong 246)
+- Reading: 30.9% (Correct 313 / Wrong 701)
+- Vocabulary: 48.7% (Correct 3289 / Wrong 3466)
 
 ## 📚 Top Grammar
 
-- [[〜にすぎない]] (Score: 160)
 - [[〜にもかかわらず]] (Score: 150)
+- [[〜にすぎない]] (Score: 145)
 - [[〜にほかならない]] (Score: 140)
 - [[〜からといって]] (Score: 137)
 - [[〜に違いない]] (Score: 130)
@@ -188,11 +188,11 @@
 
 ## 📚 Top Conjunction
 
-- [[しかし]] (Score: 127)
+- [[しかし]] (Score: 120)
 - [[したがって]] (Score: 117)
 - [[つまり]] (Score: 105)
 - [[あるいは]] (Score: 72)
-- [[ただし]] (Score: 65)
+- [[ただし]] (Score: 70)
 - [[そこで]] (Score: 65)
 - [[なぜなら]] (Score: 60)
 - [[それで]] (Score: 55)
@@ -210,7 +210,7 @@
 - [[いたす]] (Score: 35)
 - [[お見えになる]] (Score: 35)
 - [[おいでになる]] (Score: 32)
-- [[ご覧いただく]] (Score: 30)
+- [[語りかける]] (Score: 30)
 
 ## 📚 Top Demonstratives
 
@@ -221,8 +221,8 @@
 - [[そんな]] (Score: 57)
 - [[あれこれ]] (Score: 55)
 - [[あの]] (Score: 55)
-- [[こんな]] (Score: 50)
 - [[これ]] (Score: 40)
+- [[こんな]] (Score: 35)
 - [[それが]] (Score: 35)
 
 ## 📅 Recent Reviews

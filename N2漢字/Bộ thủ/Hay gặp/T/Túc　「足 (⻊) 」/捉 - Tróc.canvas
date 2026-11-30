@@ -1,11 +1,17 @@
 {
 	"nodes":[
-		{"id":"7bc3e8836a59dce6","x":-90,"y":4,"width":250,"height":60,"type":"text","text":"捉 - Tróc"},
-		{"id":"351da8b206b4b76c","x":-520,"y":260,"width":187,"height":173,"type":"file","file":"N2漢字/Bộ thủ/Hay gặp/T/Túc　「足 (⻊) 」/Túc　「足 (⻊) 」.canvas"},
-		{"id":"1c489045c5d49f73","x":-515,"y":-240,"width":177,"height":197,"type":"file","file":"N2漢字/Bộ thủ/Hay gặp/T/Thủ/Thủ　「手 (扌) 」/Thủ　「扌」/Thủ　「扌」.canvas"}
+		{"id":"7bc3e8836a59dce6","type":"text","text":"捉 - Tróc","x":-90,"y":4,"width":250,"height":60},
+		{"id":"351da8b206b4b76c","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/T/Túc　「足 (⻊) 」/Túc　「足 (⻊) 」.canvas","x":-520,"y":260,"width":187,"height":173},
+		{"id":"1c489045c5d49f73","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/T/Thủ/Thủ　「手 (扌) 」/Thủ　「扌」/Thủ　「扌」.canvas","x":-515,"y":-240,"width":177,"height":197},
+		{"id":"0a3a433860ebb176","type":"file","file":"Chữa đề/Learning_Profile/Vocabulary/捉える（とらえる）.md","x":400,"y":-332,"width":316,"height":184},
+		{"id":"e83d092178b805a8","type":"file","file":"Chữa đề/Learning_Profile/Reading/筆者の考えを捉える.md","x":960,"y":-700,"width":302,"height":88},
+		{"id":"1346a849a820128b","type":"file","file":"Chữa đề/Learning_Profile/Reading/筆者の考え_言いたいことを捉える.md","x":960,"y":4,"width":341,"height":183}
 	],
 	"edges":[
 		{"id":"9e37c4b845b5d5a9","fromNode":"351da8b206b4b76c","fromSide":"right","toNode":"7bc3e8836a59dce6","toSide":"left"},
-		{"id":"71113da6fb1a748a","fromNode":"1c489045c5d49f73","fromSide":"right","toNode":"7bc3e8836a59dce6","toSide":"left"}
+		{"id":"71113da6fb1a748a","fromNode":"1c489045c5d49f73","fromSide":"right","toNode":"7bc3e8836a59dce6","toSide":"left"},
+		{"id":"bebdf3ddd041659a","fromNode":"7bc3e8836a59dce6","fromSide":"right","toNode":"0a3a433860ebb176","toSide":"left","color":"6","label":"To grasp, comprehend, perceive / Nắm bắt, hiểu, nhận thức."},
+		{"id":"e90d7627bbf01393","fromNode":"0a3a433860ebb176","fromSide":"right","toNode":"e83d092178b805a8","toSide":"left","color":"6","label":"Cách xác định tư tưởng cốt lõi của tác giả thông qua các câu kết luận (như cụm \"わけだ\")."},
+		{"id":"8774f86b2afb9ef0","fromNode":"0a3a433860ebb176","fromSide":"right","toNode":"1346a849a820128b","toSide":"left","color":"6","label":"Reading | 筆者の考え/言いたいことを捉える"}
 	]
 }
