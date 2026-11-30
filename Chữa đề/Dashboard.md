@@ -2,11 +2,11 @@
 
 ## 🎯 Overall
 
-- Total Reviews: 2012
-- Total Knowledge Items: 12719
-- Correct: 12563
-- Wrong: 14213
-- Accuracy: 46.9%
+- Total Reviews: 2025
+- Total Knowledge Items: 12753
+- Correct: 12666
+- Wrong: 14216
+- Accuracy: 47.1%
 
 ## 🚨 Review Queue
 
@@ -56,18 +56,18 @@
 
 ## 📈 Category Statistics
 
-- Adverb: 48.1% (Correct 1233 / Wrong 1328)
-- Collocation: 46.8% (Correct 865 / Wrong 985)
-- CompoundVerb: 46.8% (Correct 657 / Wrong 748)
-- Conjunction: 46.4% (Correct 381 / Wrong 440)
+- Adverb: 48.8% (Correct 1268 / Wrong 1330)
+- Collocation: 46.8% (Correct 866 / Wrong 984)
+- CompoundVerb: 46.9% (Correct 660 / Wrong 746)
+- Conjunction: 46.5% (Correct 383 / Wrong 440)
 - Demonstratives: 54.2% (Correct 298 / Wrong 252)
-- FixedExpression: 47.7% (Correct 738 / Wrong 810)
-- Grammar: 44.9% (Correct 3074 / Wrong 3772)
-- Kanji: 47.7% (Correct 812 / Wrong 892)
-- Katakana: 53.9% (Correct 659 / Wrong 564)
+- FixedExpression: 48.0% (Correct 749 / Wrong 811)
+- Grammar: 44.9% (Correct 3077 / Wrong 3772)
+- Kanji: 47.6% (Correct 809 / Wrong 892)
+- Katakana: 54.2% (Correct 667 / Wrong 564)
 - Keigo: 49.0% (Correct 237 / Wrong 247)
-- Reading: 30.8% (Correct 313 / Wrong 702)
-- Vocabulary: 48.7% (Correct 3296 / Wrong 3473)
+- Reading: 30.8% (Correct 314 / Wrong 704)
+- Vocabulary: 49.0% (Correct 3338 / Wrong 3474)
 
 ## 📚 Top Grammar
 
@@ -139,10 +139,10 @@
 - [[埋め合わせる]] (Score: 50)
 - [[思い出す]] (Score: 50)
 - [[向き合う]] (Score: 45)
-- [[引き返す]] (Score: 45)
 - [[取り組む]] (Score: 42)
 - [[作り直す]] (Score: 40)
 - [[長引く]] (Score: 40)
+- [[引き返す]] (Score: 35)
 - [[引き止める]] (Score: 35)
 - [[受け止める]] (Score: 35)
 - [[思いがけない]] (Score: 35)
@@ -179,12 +179,12 @@
 - [[さっさと]] (Score: 85)
 - [[どうしても]] (Score: 75)
 - [[むしろ]] (Score: 70)
-- [[そのうち]] (Score: 70)
+- [[かえって]] (Score: 65)
 - [[なかなか]] (Score: 65)
 - [[すっかり]] (Score: 65)
 - [[とても]] (Score: 65)
 - [[とりあえず]] (Score: 65)
-- [[せっかく]] (Score: 60)
+- [[そのうち]] (Score: 60)
 
 ## 📚 Top Conjunction
 
@@ -227,6 +227,10 @@
 
 ## 📅 Recent Reviews
 
+- [[2. Phân Tích DỰ ĐOÁN 60 PHÓ TỪ N2 SẼ XUẤT HIỆN TRONG ĐỀ THI JLPT N2 T12.2026]]
+- [[3. Phân Tích DỰ ĐOÁN 60 PHÓ TỪ N2 SẼ XUẤT HIỆN TRONG ĐỀ THI JLPT N2 T12.2026]]
+- [[4. Phân Tích DỰ ĐOÁN 60 PHÓ TỪ N2 SẼ XUẤT HIỆN TRONG ĐỀ THI JLPT N2 T12.2026]]
+- [[5. Phân Tích DỰ ĐOÁN 60 PHÓ TỪ N2 SẼ XUẤT HIỆN TRONG ĐỀ THI JLPT N2 T12.2026.]]
 - [[1. Phân Tích Đọc âm Hán tự và Từ vựng]]
 - [[11. Phân Tích câu giả định kết hợp từ nghi vấn]]
 - [[12. Phân Tích ngữ pháp khẳng định mức độ, đánh giá thực trạng]]
@@ -243,7 +247,3 @@
 - [[11. Phân Tích ngữ pháp mốc thời gian kéo dài kể từ khi xảy ra sự kiện (`〜て以来`) và cụm từ so sánh sở thích cố định (`どちらかと言えば`).]]
 - [[12. Phân Tích Bài kiểm tra đọc hiểu & ngữ pháp đoạn văn JLPT N3–N2]]
 - [[13. Phân Tích quy tắc đọc On'yomi kèm trường âm của Kanji]]
-- [[14. Phân Tích 241120263-4-5.pdf]]
-- [[15. Phân Tích 241120263-6-7.pdf]]
-- [[16. Phân Tích 241120263-8-9.pdf]]
-- [[17. Phân Tích 241120263-10-11.pdf]]
