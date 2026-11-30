@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Chữa đề/Prompt/Prompt chữa từ vựng/Prompt_Gen_DB3.md",
+                "file": "Chữa đề/Learning_Profile/FixedExpression/直属の上司.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Prompt_Gen_DB3"
+              "title": "直属の上司"
             }
           }
         ],
@@ -56,7 +56,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "うろたえずに",
+                "query": "上司",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -111,7 +111,8 @@
               "title": "めいめい"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -210,32 +211,32 @@
   },
   "active": "7fe9d689dbe7bae8",
   "lastOpenFiles": [
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/29112026/12. Phân Tích.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/29112026/11. Phân Tích 291120263-6-7.pdf.md",
-    "Chữa đề/Prompt/Prompt chữa từ vựng/Prompt_Gen_DB3.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/29112026/10. Phân Tích Chọn Kanji đúng.md",
-    "Chữa đề/Prompt/Prompt chữa từ vựng/Prompt_Gen_DB2.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/29112026/9. Phân Tích tính từ, danh từ đơn, động từ.md",
-    "Chữa đề/Learning_Profile/Adverb/うろたえずに.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/27112026/7. Phân Tích 250 cụm từ gần nghĩa..md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/27112026Spec/7. 250 cụm từ gần nghĩa.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/27112026/13. Phân Tích 250 cụm từ gần nghĩa.md",
-    "Chữa đề/Learning_Profile/Adverb/かろうじて.md",
-    "Chữa đề/２０２６年/０６月２０２６年/Week4/26062026/28. Phân Tích 2606264-4-5.pdf.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/27112026/17. Phân Tích 250 cụm từ gần nghĩa.md",
-    "Chữa đề/Learning_Profile/Adverb/だぶだぶ.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/27112026/22. Phân Tích 250 cụm từ gần nghĩa..md",
-    "Chữa đề/Learning_Profile/Adverb/なにかと.md",
+    "Chữa đề/２０２６年/０６月２０２６年/Week3/15062026/8. Phân Tích N2_TỔNG ÔN TỪ VỰNG BÀI 5 (P6).md",
+    "Chữa đề/Learning_Profile/FixedExpression/直属の上司.md",
+    "Chữa đề/Learning_Profile/Collocation/上司に逆らう.md",
+    "Chữa đề/２０２５年/１２月２０２５年/Week1/03122025/9. Phân Tích Từ vựng & Động từ tiếng Nhật JLPT N3-N2.md",
+    "Chữa đề/Learning_Profile/Vocabulary/上司.md",
+    "Chữa đề/Learning_Profile/Kanji/上司.md",
+    "Chữa đề/２０２６年/０４月２０２６年/Week4/21042026/10. Phân Tích Cấu trúc suy đoán lựa chọn đường cùng.md",
+    "Chữa đề/Learning_Profile/Collocation/インターネットを設定する.md",
     "Chữa đề/２０２６年/１１月２０２６年/Week4/29112026/7. Phân Tích Đề thi thử Nghe hiểu JLPT N2 - THAOLEJP Lần 4.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/27112026/18. Phân Tích 250 cụm từ gần nghĩa..md",
-    "Chữa đề/Learning_Profile/Adverb/ことのほか.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week3/18112026/7. Phân Tích 181120262-4-5.pdf.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/27112026Spec/16. 250 cụm từ gần nghĩa.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/27112026/20. Phân Tích 250 cụm từ gần nghĩa.md",
-    "Chữa đề/Learning_Profile/Adverb/しなやかに.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/27112026/21. Phân Tích 250 cụm từ gần nghĩa.md",
-    "Chữa đề/Learning_Profile/Adverb/どっさり.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/29112026/6. Phân Tích 291120262-5.pdf.md",
+    "Chữa đề/Learning_Profile/Adverb/何と.md",
+    "Chữa đề/２０２６年/１１月２０２６年/Week4/29112026/10. Phân Tích Chọn Kanji đúng.md",
+    "Chữa đề/Prompt/Prompt chữa từ vựng/Prompt_Gen_DB3.md",
+    "Chữa đề/Learning_Profile/CompoundVerb/戻って来る.md",
+    "Chữa đề/Learning_Profile/Collocation/病院を予約する.md",
+    "Chữa đề/Learning_Profile/Collocation/連絡する.md",
+    "Chữa đề/Learning_Profile/CompoundVerb/合わせる.md",
+    "Chữa đề/Learning_Profile/CompoundVerb/取り込む.md",
+    "Chữa đề/Learning_Profile/Kanji/文化祭.md",
+    "Chữa đề/Learning_Profile/Kanji/工場見学.md",
+    "Chữa đề/Learning_Profile/Kanji/洗濯物.md",
+    "Chữa đề/Learning_Profile/Vocabulary/研究室.md",
+    "Chữa đề/Learning_Profile/Vocabulary/業者.md",
+    "Chữa đề/Learning_Profile/Collocation/捜査を始める.md",
+    "Chữa đề/Learning_Profile/CompoundVerb/予想する.md",
+    "Chữa đề/Learning_Profile/Kanji/出火.md",
+    "Chữa đề/Learning_Profile/Vocabulary/火の気.md",
     "N2文法/さえ・より/さえ/さえば.canvas",
     "N2文法/さえ・より/さえ/でさえ.canvas",
     "N2漢字/Tiền tố, hậu tố/接頭辞/Page 10/直 - Trực.canvas",

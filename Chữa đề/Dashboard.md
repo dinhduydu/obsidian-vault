@@ -2,10 +2,10 @@
 
 ## 🎯 Overall
 
-- Total Reviews: 1985
-- Total Knowledge Items: 12558
-- Correct: 12352
-- Wrong: 14098
+- Total Reviews: 1992
+- Total Knowledge Items: 12578
+- Correct: 12396
+- Wrong: 14139
 - Accuracy: 46.7%
 
 ## 🚨 Review Queue
@@ -56,18 +56,18 @@
 
 ## 📈 Category Statistics
 
-- Adverb: 48.0% (Correct 1211 / Wrong 1312)
-- Collocation: 46.5% (Correct 849 / Wrong 977)
-- CompoundVerb: 46.4% (Correct 644 / Wrong 744)
-- Conjunction: 45.8% (Correct 372 / Wrong 441)
+- Adverb: 48.0% (Correct 1216 / Wrong 1319)
+- Collocation: 46.5% (Correct 853 / Wrong 981)
+- CompoundVerb: 46.6% (Correct 651 / Wrong 745)
+- Conjunction: 45.9% (Correct 371 / Wrong 437)
 - Demonstratives: 53.6% (Correct 289 / Wrong 250)
 - FixedExpression: 47.6% (Correct 731 / Wrong 805)
-- Grammar: 44.7% (Correct 3036 / Wrong 3754)
-- Kanji: 47.0% (Correct 773 / Wrong 873)
-- Katakana: 53.9% (Correct 648 / Wrong 554)
+- Grammar: 44.7% (Correct 3042 / Wrong 3759)
+- Kanji: 47.2% (Correct 790 / Wrong 885)
+- Katakana: 53.6% (Correct 649 / Wrong 561)
 - Keigo: 48.2% (Correct 225 / Wrong 242)
-- Reading: 30.7% (Correct 309 / Wrong 697)
-- Vocabulary: 48.6% (Correct 3265 / Wrong 3449)
+- Reading: 30.6% (Correct 306 / Wrong 693)
+- Vocabulary: 48.6% (Correct 3273 / Wrong 3462)
 
 ## 📚 Top Grammar
 
@@ -110,16 +110,16 @@
 
 ## 📚 Top Katakana
 
+- [[インターネット]] (Score: 60)
 - [[タイミング]] (Score: 50)
-- [[インターネット]] (Score: 50)
 - [[アメリカ]] (Score: 45)
 - [[テクニック]] (Score: 45)
 - [[ファスナー]] (Score: 45)
 - [[アパート]] (Score: 42)
+- [[ボランティア]] (Score: 40)
 - [[バランス]] (Score: 40)
 - [[キャンセル]] (Score: 40)
 - [[プラン]] (Score: 35)
-- [[ドラマ]] (Score: 35)
 
 ## 📚 Top Reading
 
@@ -141,11 +141,11 @@
 - [[向き合う]] (Score: 45)
 - [[引き返す]] (Score: 45)
 - [[取り組む]] (Score: 42)
+- [[作り直す]] (Score: 40)
 - [[長引く]] (Score: 40)
 - [[引き止める]] (Score: 35)
 - [[受け止める]] (Score: 35)
 - [[思いがけない]] (Score: 35)
-- [[巡り会う]] (Score: 35)
 
 ## 📚 Top FixedExpression
 
