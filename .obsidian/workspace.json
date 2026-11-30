@@ -13,16 +13,65 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Chữa đề/２０２６年/１１月２０２６年/Week4/29112026/15. Phân Tích さくら日和.md",
+                "file": "Chữa đề/２０２６年/１１月２０２６年/Week4/28112026/1. N2_LỚP BỔ TRỢ_ĐỌC HIỂU_BÀI 15.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "15. Phân Tích さくら日和"
+              "title": "1. N2_LỚP BỔ TRỢ_ĐỌC HIỂU_BÀI 15"
             }
           }
         ],
         "stacked": true
+      },
+      {
+        "id": "68ff40109c77d60e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0105f7d4cf3c68b6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Chữa đề/２０２６年/１１月２０２６年/Week4/28112026/9. Phân Tích TỪ ĐỒNG NGHĨA JLPT N2..md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "9. Phân Tích TỪ ĐỒNG NGHĨA JLPT N2."
+            }
+          },
+          {
+            "id": "f69b246e94c8981f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Chữa đề/Prompt/Prompt chữa từ vựng/Prompt_Gen_DB3.1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Prompt_Gen_DB3.1"
+            }
+          },
+          {
+            "id": "0ce08cf861dd37fc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Chữa đề/２０２６年/１１月２０２６年/Week4/27112026/26. Phân Tích 271120261-2-3.pdf.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "26. Phân Tích 271120261-2-3.pdf"
+            }
+          }
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -56,7 +105,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "呼び込む（よびこむ）",
+                "query": "ぐるり",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -111,12 +160,11 @@
               "title": "めいめい"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 455.5
+    "width": 389.5
   },
   "right": {
     "id": "11a6c8ee99a7e6af",
@@ -209,63 +257,63 @@
       "decks:Decks": false
     }
   },
-  "active": "7fe9d689dbe7bae8",
+  "active": "0ce08cf861dd37fc",
   "lastOpenFiles": [
-    "Chữa đề/Learning_Profile/CompoundVerb/呼び込む（よびこむ）.md",
-    "Chữa đề/Learning_Profile/CompoundVerb/入り込む（はいりこむ）.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/29112026/22. Phân Tích 「超」読解力.md",
+    "Chữa đề/Learning_Profile/Adverb/ぐるり.md",
+    "Chữa đề/２０２６年/１１月２０２６年/Week4/27112026/27. Phân Tích 271120261-4-5.pdf.md",
+    "Chữa đề/２０２６年/１１月２０２６年/Week4/27112026/36. Phân Tích 271120262-8-11.pdf.md",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/4. DỰ ĐOÁN 60 PHÓ TỪ N2 SẼ XUẤT HIỆN TRONG ĐỀ THI JLPT N2 T12.2026.md",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/3. DỰ ĐOÁN 60 PHÓ TỪ N2 SẼ XUẤT HIỆN TRONG ĐỀ THI JLPT N2 T12.2026.md",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/2. DỰ ĐOÁN 60 PHÓ TỪ N2 SẼ XUẤT HIỆN TRONG ĐỀ THI JLPT N2 T12.2026.md",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/1. DỰ ĐOÁN 60 PHÓ TỪ N2 SẼ XUẤT HIỆN TRONG ĐỀ THI JLPT N2 T12.2026.md",
+    "Pasted image 20261130163858.png",
+    "Pasted image 20261130163840.png",
+    "Pasted image 20261130163829.png",
+    "Pasted image 20261130163807.png",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/1..md",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/0. Note.md",
+    "Chữa đề/Learning_Profile/Vocabulary/頼む（たのむ）.md",
+    "Chữa đề/Learning_Profile/Vocabulary/遮断（しゃだん）.md",
+    "Chữa đề/Learning_Profile/Vocabulary/確実（かくじつ）.md",
+    "Chữa đề/Learning_Profile/Vocabulary/焦る（あせる）.md",
+    "Chữa đề/２０２６年/１１月２０２６年/Week4/28112026/10. Phân Tích N2_LỚP BỔ TRỢ_ĐỌC HIỂU_BÀI 15.md",
+    "Chữa đề/Learning_Profile/Vocabulary/担う（になう）.md",
+    "Chữa đề/Learning_Profile/Vocabulary/値上げ（ねあげ）.md",
+    "Chữa đề/Learning_Profile/Vocabulary/事情（じじょう）.md",
+    "Chữa đề/Learning_Profile/Reading/理由説明（「わかっているけれどうまく言えない」理由の把握）.md",
+    "Chữa đề/Learning_Profile/Reading/ビジネス文書の要旨把握（通知文・価格改定）.md",
+    "Chữa đề/Learning_Profile/Keigo/お聞きする.md",
+    "Chữa đề/Learning_Profile/Katakana/モチ.md",
+    "Chữa đề/Learning_Profile/Kanji/貫（貫く・つらぬく）.md",
+    "Chữa đề/Learning_Profile/Kanji/範（師範・しはん）.md",
+    "Chữa đề/Learning_Profile/Kanji/焦（焦る・あせる）.md",
+    "Chữa đề/Learning_Profile/Kanji/挟（挟まれる・はさまれる）.md",
+    "Chữa đề/Learning_Profile/Kanji/担（担う・になう）.md",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5",
+    "N2漢字/Bộ thủ/Bộ ghép hay gặp/C/Cát　「吉」/喜 - Hỉ.canvas",
+    "N2漢字/Bộ thủ/Hay gặp/D/Dương　「羊 (⺶) 」/様 - Dạng.canvas",
+    "Chữa đề/２０２６年/１１月２０２６年/Week4/28112026/Untitled",
+    "Pasted image 20261130154305.png",
+    "Pasted image 20261130154300.png",
+    "Pasted image 20261130154252.png",
+    "Pasted image 20261130154247.png",
+    "Pasted image 20261130154237.png",
+    "Pasted image 20261130154231.png",
+    "Chữa đề/２０２６年/１１月２０２６年/Week4/28112026/Spec",
     "N2漢字/Bộ thủ/Hay gặp/T/Túc　「足 (⻊) 」/捉 - Tróc.canvas",
-    "Chữa đề/Learning_Profile/Vocabulary/捉える（とらえる）.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/27112026/21. Phân Tích 250 cụm từ gần nghĩa.md",
-    "Chữa đề/Learning_Profile/Reading/筆者の考え_言いたいことを捉える.md",
-    "Chữa đề/２０２６年/０３月２０２６年/Week3/18032026/2. Phân Tích N2_ĐỌC HIỂU Ý KIẾN TÁC GIẢ_TEST 2.md",
-    "Chữa đề/Learning_Profile/Reading/筆者の考えを捉える.md",
-    "Chữa đề/２０２６年/０３月２０２６年/Week4/25032026/4. Phân Tích N2_QUAN ĐIỂM TÁC GIẢ VỀ MỘT KHÁI NIỆM_TEST 2.md",
-    "Chữa đề/Learning_Profile/CompoundVerb/思い知らされる（おもいしらされる）.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/29112026/19. Phân Tích Truyện ngắn của Hoshi Shinichi.md",
-    "Chữa đề/Learning_Profile/Collocation/チケットが売り切れる.md",
-    "Chữa đề/２０２５年/１１月２０２５年/Week4/28112025/13. Phân Tích 281125-20-21.pdf.md",
-    "Chữa đề/Learning_Profile/CompoundVerb/売り切れる (うりきれる).md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week1/02112026/15. Phân Tích N2 Từ vựng Đồng nghĩa.md",
-    "Chữa đề/Learning_Profile/Vocabulary/売り切れる.md",
-    "Chữa đề/Learning_Profile/CompoundVerb/売り切れる.md",
-    "Chữa đề/２０２５年/１１月２０２５年/Week4/28112025/1. Phân Tích N2_TEST TỪ VỰNG_BÀI 2.md",
-    "Chữa đề/Learning_Profile/Collocation/値上げされる.md",
-    "Chữa đề/Learning_Profile/CompoundVerb/値上げる（ねあげる）.md",
-    "Chữa đề/２０２６年/０３月２０２６年/Week2/13032026/6. Phân Tích N2_TEST NGỮ PHÁP_BÀI 2.2.md",
-    "Chữa đề/２０２６年/０３月２０２６年/Week2/13032026/3. Phân Tích BÀI LÀM N2_TEST NGỮ PHÁP_BÀI 2.2.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/29112026/16. Phân Tích 通知文.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/29112026/18. Phân Tích 生け花の師範試験.md",
-    "Chữa đề/Learning_Profile/CompoundVerb/とらえる（捉える）.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/29112026/17. Phân Tích 「新しい人」の方へ.md",
     "N2文法/さえ・より/さえ/さえば.canvas",
     "N2文法/さえ・より/さえ/でさえ.canvas",
     "N2漢字/Tiền tố, hậu tố/接頭辞/Page 10/直 - Trực.canvas",
     "N2漢字/Bộ thủ/Hay gặp/N/Nhĩ　「耳」/取 - Thủ/取 - Thủ.canvas",
     "N2漢字/Bộ thủ/Hay gặp/N/Nhĩ　「耳」/取 - Thủ/取 - Thủ - Động từ ghép.canvas",
     "N2漢字/Bộ thủ/Hay gặp/M/Mễ　「米」/娄 - Lâu/数 - Số.canvas",
-    "Pasted image 20261129184511.png",
     "N2漢字/Tiền tố, hậu tố/接頭辞/Page 9/数 - Số.canvas",
-    "N2漢字/Bộ thủ/Hay gặp/T/Tiết　「卩」/犯 - Phạm.canvas",
-    "N2漢字/Bộ thủ/Ít gặp/C/Cân (rìu)　「斤」/丘 - Khâu/兵 - Binh.canvas",
-    "Pasted image 20261129182019.png",
     "Chữa đề/２０２６年/１１月２０２６年/Week4/29112026",
     "Chữa đề/２０２６年/１１月２０２６年/Week4/28112026",
     "N2文法/Tổng hợp ngữ pháp cơ bản/15. Trợ từ/助詞/と/という/ということ",
     "Chữa đề/２０２６年/１１月２０２６年/Week4/27112026Spec",
-    "Pasted image 20261127142727.png",
-    "Pasted image 20261127142719.png",
-    "Pasted image 20261127142708.png",
-    "Pasted image 20261127142702.png",
-    "Pasted image 20261127142654.png",
-    "Pasted image 20261127142647.png",
-    "Pasted image 20261127142639.png",
-    "Pasted image 20261127142629.png",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/27112026",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/26112026",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/25112026",
-    "N2聴解",
-    "N2文法/こと・もの/こと/ことが",
-    "N2文法/こと・もの/こと/ことだ"
+    "Chữa đề/２０２６年/１１月２０２６年/Week4/27112026"
   ]
 }

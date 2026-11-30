@@ -2,10 +2,10 @@
 
 ## 🎯 Overall
 
-- Total Reviews: 2001
-- Total Knowledge Items: 12684
-- Correct: 12513
-- Wrong: 14185
+- Total Reviews: 2012
+- Total Knowledge Items: 12719
+- Correct: 12563
+- Wrong: 14213
 - Accuracy: 46.9%
 
 ## 🚨 Review Queue
@@ -29,7 +29,7 @@
 - [[〜ようがない]] | Grammar| Score: 110| Wrong: 22
 - [[〜に対して]] | Grammar| Score: 105| Wrong: 18
 - [[この]] | Demonstratives| Score: 105| Wrong: 21
-- [[つまり]] | Conjunction| Score: 105| Wrong: 18
+- [[〜さえ〜ば]] | Grammar| Score: 105| Wrong: 18
 
 ## 🔥 Top Weak Points
 
@@ -56,18 +56,18 @@
 
 ## 📈 Category Statistics
 
-- Adverb: 48.1% (Correct 1225 / Wrong 1323)
-- Collocation: 46.7% (Correct 861 / Wrong 984)
-- CompoundVerb: 46.7% (Correct 655 / Wrong 748)
-- Conjunction: 46.4% (Correct 380 / Wrong 439)
-- Demonstratives: 54.1% (Correct 297 / Wrong 252)
+- Adverb: 48.1% (Correct 1233 / Wrong 1328)
+- Collocation: 46.8% (Correct 865 / Wrong 985)
+- CompoundVerb: 46.8% (Correct 657 / Wrong 748)
+- Conjunction: 46.4% (Correct 381 / Wrong 440)
+- Demonstratives: 54.2% (Correct 298 / Wrong 252)
 - FixedExpression: 47.7% (Correct 738 / Wrong 810)
-- Grammar: 44.8% (Correct 3060 / Wrong 3765)
-- Kanji: 47.4% (Correct 801 / Wrong 888)
-- Katakana: 53.9% (Correct 657 / Wrong 563)
-- Keigo: 49.1% (Correct 237 / Wrong 246)
-- Reading: 30.9% (Correct 313 / Wrong 701)
-- Vocabulary: 48.7% (Correct 3289 / Wrong 3466)
+- Grammar: 44.9% (Correct 3074 / Wrong 3772)
+- Kanji: 47.7% (Correct 812 / Wrong 892)
+- Katakana: 53.9% (Correct 659 / Wrong 564)
+- Keigo: 49.0% (Correct 237 / Wrong 247)
+- Reading: 30.8% (Correct 313 / Wrong 702)
+- Vocabulary: 48.7% (Correct 3296 / Wrong 3473)
 
 ## 📚 Top Grammar
 
@@ -119,7 +119,7 @@
 - [[ボランティア]] (Score: 40)
 - [[バランス]] (Score: 40)
 - [[キャンセル]] (Score: 40)
-- [[プラン]] (Score: 35)
+- [[アピール]] (Score: 35)
 
 ## 📚 Top Reading
 
@@ -175,8 +175,8 @@
 
 ## 📚 Top Adverb
 
+- [[つい]] (Score: 95)
 - [[さっさと]] (Score: 85)
-- [[つい]] (Score: 75)
 - [[どうしても]] (Score: 75)
 - [[むしろ]] (Score: 70)
 - [[そのうち]] (Score: 70)
@@ -190,14 +190,14 @@
 
 - [[しかし]] (Score: 120)
 - [[したがって]] (Score: 117)
-- [[つまり]] (Score: 105)
+- [[つまり]] (Score: 90)
 - [[あるいは]] (Score: 72)
 - [[ただし]] (Score: 70)
 - [[そこで]] (Score: 65)
 - [[なぜなら]] (Score: 60)
+- [[それどころか]] (Score: 55)
 - [[それで]] (Score: 55)
 - [[〜とともに]] (Score: 55)
-- [[とはいえ]] (Score: 55)
 
 ## 📚 Top Keigo
 
