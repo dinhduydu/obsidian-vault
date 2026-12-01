@@ -2,10 +2,10 @@
 
 ## 🎯 Overall
 
-- Total Reviews: 2025
-- Total Knowledge Items: 12753
-- Correct: 12666
-- Wrong: 14216
+- Total Reviews: 2033
+- Total Knowledge Items: 12775
+- Correct: 12682
+- Wrong: 14248
 - Accuracy: 47.1%
 
 ## 🚨 Review Queue
@@ -56,18 +56,18 @@
 
 ## 📈 Category Statistics
 
-- Adverb: 48.8% (Correct 1268 / Wrong 1330)
-- Collocation: 46.8% (Correct 866 / Wrong 984)
-- CompoundVerb: 46.9% (Correct 660 / Wrong 746)
+- Adverb: 48.8% (Correct 1270 / Wrong 1330)
+- Collocation: 46.7% (Correct 866 / Wrong 989)
+- CompoundVerb: 46.9% (Correct 661 / Wrong 748)
 - Conjunction: 46.5% (Correct 383 / Wrong 440)
 - Demonstratives: 54.2% (Correct 298 / Wrong 252)
-- FixedExpression: 48.0% (Correct 749 / Wrong 811)
-- Grammar: 44.9% (Correct 3077 / Wrong 3772)
-- Kanji: 47.6% (Correct 809 / Wrong 892)
-- Katakana: 54.2% (Correct 667 / Wrong 564)
+- FixedExpression: 48.0% (Correct 750 / Wrong 813)
+- Grammar: 44.9% (Correct 3081 / Wrong 3779)
+- Kanji: 47.5% (Correct 819 / Wrong 906)
+- Katakana: 54.1% (Correct 667 / Wrong 565)
 - Keigo: 49.0% (Correct 237 / Wrong 247)
 - Reading: 30.8% (Correct 314 / Wrong 704)
-- Vocabulary: 49.0% (Correct 3338 / Wrong 3474)
+- Vocabulary: 49.0% (Correct 3336 / Wrong 3475)
 
 ## 📚 Top Grammar
 
@@ -98,6 +98,7 @@
 ## 📚 Top Kanji
 
 - [[結局]] (Score: 65)
+- [[演技]] (Score: 55)
 - [[宿泊]] (Score: 50)
 - [[評価]] (Score: 50)
 - [[寒気]] (Score: 50)
@@ -106,7 +107,6 @@
 - [[花園]] (Score: 45)
 - [[不思議]] (Score: 40)
 - [[行方]] (Score: 40)
-- [[頭脳]] (Score: 40)
 
 ## 📚 Top Katakana
 
@@ -227,6 +227,14 @@
 
 ## 📅 Recent Reviews
 
+- [[1. Phân Tích Đề thi trắc nghiệm đọc Kanj]]
+- [[2. Phân Tích 011220261-4-5.pdf]]
+- [[3. Phân Tích 011220261-6-7.pdf]]
+- [[4. Phân Tích 011220261-8-9.pdf]]
+- [[5. Phân Tích 011220261-10-11.pdf]]
+- [[6. Phân Tích 011220261-12-13.pdf]]
+- [[7. Phân Tích 011220261-14-15.pdf]]
+- [[8. Phân Tích 011220261-16-17.pdf]]
 - [[2. Phân Tích DỰ ĐOÁN 60 PHÓ TỪ N2 SẼ XUẤT HIỆN TRONG ĐỀ THI JLPT N2 T12.2026]]
 - [[3. Phân Tích DỰ ĐOÁN 60 PHÓ TỪ N2 SẼ XUẤT HIỆN TRONG ĐỀ THI JLPT N2 T12.2026]]
 - [[4. Phân Tích DỰ ĐOÁN 60 PHÓ TỪ N2 SẼ XUẤT HIỆN TRONG ĐỀ THI JLPT N2 T12.2026]]
@@ -239,11 +247,3 @@
 - [[3. Phân Tích 231120261-4-5.pdf]]
 - [[4. Phân Tích 231120261-6-7.pdf]]
 - [[6. Phân Tích 231120261-8-9.pdf]]
-- [[7. Phân Tích 231120261-10-11.pdf]]
-- [[8. Phân Tích 231120261-12-13.pdf]]
-- [[9. Phân Tích 231120261-14-15.pdf]]
-- [[1. Phân Tích âm đọc Onyomi của chữ 域]]
-- [[10. Phân Tích ngữ pháp biểu thị tần suất hành động lặp đi lặp lại theo chu kỳ, sự kiện (`〜たびに`)]]
-- [[11. Phân Tích ngữ pháp mốc thời gian kéo dài kể từ khi xảy ra sự kiện (`〜て以来`) và cụm từ so sánh sở thích cố định (`どちらかと言えば`).]]
-- [[12. Phân Tích Bài kiểm tra đọc hiểu & ngữ pháp đoạn văn JLPT N3–N2]]
-- [[13. Phân Tích quy tắc đọc On'yomi kèm trường âm của Kanji]]
