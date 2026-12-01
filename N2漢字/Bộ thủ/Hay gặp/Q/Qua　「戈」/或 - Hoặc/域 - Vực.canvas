@@ -1,11 +1,21 @@
 {
 	"nodes":[
-		{"id":"dce9cacaa54ccd35","x":-155,"y":-24,"width":250,"height":60,"type":"text","text":"域 - Vực"},
-		{"id":"ac8ba5bbf029410c","x":-460,"y":-200,"width":150,"height":151,"type":"file","file":"N2漢字/Bộ thủ/Hay gặp/Q/Qua　「戈」/或 - Hoặc/或 - Hoặc.canvas"},
-		{"id":"dbc1b2634eee79eb","x":-441,"y":80,"width":131,"height":129,"type":"file","file":"N2漢字/Bộ thủ/Hay gặp/T/Thổ　「土」/Thổ　「土」.canvas"}
+		{"id":"dce9cacaa54ccd35","type":"text","text":"域 - Vực","x":-155,"y":-24,"width":250,"height":60},
+		{"id":"ac8ba5bbf029410c","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/Q/Qua　「戈」/或 - Hoặc/或 - Hoặc.canvas","x":-460,"y":-200,"width":150,"height":151},
+		{"id":"dbc1b2634eee79eb","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/T/Thổ　「土」/Thổ　「土」.canvas","x":-441,"y":80,"width":131,"height":129},
+		{"id":"855bb6ea04e810bc","x":240,"y":-360,"width":303,"height":92,"type":"file","file":"Chữa đề/Learning_Profile/Kanji/流域.md"},
+		{"id":"7af158c2252aba59","x":260,"y":-100,"width":263,"height":154,"type":"file","file":"Chữa đề/Learning_Profile/Vocabulary/地域差.md"},
+		{"id":"841d1d09bbf17a26","x":260,"y":200,"width":343,"height":237,"type":"file","file":"Chữa đề/Learning_Profile/Collocation/地域に溶け込む.md"},
+		{"id":"171fb97968f82f08","x":240,"y":-560,"width":244,"height":100,"type":"file","file":"Chữa đề/Learning_Profile/Collocation/完成の域に達する.md"},
+		{"id":"a4df453bfe9b73b8","x":760,"y":-268,"width":280,"height":200,"type":"file","file":"Chữa đề/Learning_Profile/FixedExpression/地域差はなくならない.md"}
 	],
 	"edges":[
 		{"id":"d1341bef50e7d4ea","fromNode":"ac8ba5bbf029410c","fromSide":"right","toNode":"dce9cacaa54ccd35","toSide":"left"},
-		{"id":"4f3fab66eac76910","fromNode":"dbc1b2634eee79eb","fromSide":"right","toNode":"dce9cacaa54ccd35","toSide":"left"}
+		{"id":"4f3fab66eac76910","fromNode":"dbc1b2634eee79eb","fromSide":"right","toNode":"dce9cacaa54ccd35","toSide":"left"},
+		{"id":"72ad756863dbe537","fromNode":"dce9cacaa54ccd35","fromSide":"right","toNode":"855bb6ea04e810bc","toSide":"left"},
+		{"id":"3e61dd92a0be3550","fromNode":"dce9cacaa54ccd35","fromSide":"right","toNode":"7af158c2252aba59","toSide":"left"},
+		{"id":"99f5b9fd5caabbdf","fromNode":"dce9cacaa54ccd35","fromSide":"right","toNode":"841d1d09bbf17a26","toSide":"left"},
+		{"id":"32abf21c4015f43a","fromNode":"dce9cacaa54ccd35","fromSide":"right","toNode":"171fb97968f82f08","toSide":"left"},
+		{"id":"66d2e5f0b6363e2a","fromNode":"7af158c2252aba59","fromSide":"right","toNode":"a4df453bfe9b73b8","toSide":"left"}
 	]
 }

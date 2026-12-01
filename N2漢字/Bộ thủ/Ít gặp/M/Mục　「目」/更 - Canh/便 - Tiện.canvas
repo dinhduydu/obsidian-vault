@@ -1,11 +1,15 @@
 {
 	"nodes":[
-		{"id":"c898528ddf78d62f","x":-184,"y":-42,"width":250,"height":60,"type":"text","text":"便 - Tiện"},
-		{"id":"1234aa243037cb1b","x":-540,"y":-260,"width":147,"height":177,"type":"file","file":"N2漢字/Bộ thủ/Ít gặp/M/Mục　「目」/更 - Canh/更 - Canh.canvas"},
-		{"id":"c84136dbd020ea48","x":-760,"y":-97,"width":176,"height":171,"type":"file","file":"N2漢字/Bộ thủ/Hay gặp/N/Nhân/Nhân　「亻」/Nhân　「亻」.canvas"}
+		{"id":"c898528ddf78d62f","type":"text","text":"便 - Tiện","x":-184,"y":-42,"width":250,"height":60},
+		{"id":"1234aa243037cb1b","type":"file","file":"N2漢字/Bộ thủ/Ít gặp/M/Mục　「目」/更 - Canh/更 - Canh.canvas","x":-540,"y":-260,"width":147,"height":177},
+		{"id":"c84136dbd020ea48","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/N/Nhân/Nhân　「亻」/Nhân　「亻」.canvas","x":-760,"y":-97,"width":176,"height":171},
+		{"id":"aab6865fd3f932f8","x":180,"y":-320,"width":301,"height":163,"type":"file","file":"Chữa đề/Learning_Profile/Vocabulary/航空便.md"},
+		{"id":"e10d586b860cde19","x":640,"y":-495,"width":332,"height":175,"type":"file","file":"Chữa đề/Learning_Profile/Collocation/航空便がストップする.md"}
 	],
 	"edges":[
 		{"id":"10d553ec43bb8243","fromNode":"1234aa243037cb1b","fromSide":"right","toNode":"c898528ddf78d62f","toSide":"left"},
-		{"id":"532bf1575e7d073c","fromNode":"c84136dbd020ea48","fromSide":"right","toNode":"c898528ddf78d62f","toSide":"left"}
+		{"id":"532bf1575e7d073c","fromNode":"c84136dbd020ea48","fromSide":"right","toNode":"c898528ddf78d62f","toSide":"left"},
+		{"id":"94c815ca9390d055","fromNode":"c898528ddf78d62f","fromSide":"right","toNode":"aab6865fd3f932f8","toSide":"left"},
+		{"id":"fa8096a18347a9ec","fromNode":"aab6865fd3f932f8","fromSide":"right","toNode":"e10d586b860cde19","toSide":"left"}
 	]
 }

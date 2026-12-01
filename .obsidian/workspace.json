@@ -13,65 +13,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Chữa đề/２０２６年/１１月２０２６年/Week4/28112026/1. N2_LỚP BỔ TRỢ_ĐỌC HIỂU_BÀI 15.md",
+                "file": "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/Bino chém tiếng Anh/1. Kỹ năng khó nhất trong tiếng Anh là Listening.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1. N2_LỚP BỔ TRỢ_ĐỌC HIỂU_BÀI 15"
+              "title": "1. Kỹ năng khó nhất trong tiếng Anh là Listening"
             }
           }
         ],
         "stacked": true
-      },
-      {
-        "id": "68ff40109c77d60e",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "0105f7d4cf3c68b6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/3. Phân Tích DỰ ĐOÁN 60 PHÓ TỪ N2 SẼ XUẤT HIỆN TRONG ĐỀ THI JLPT N2 T12.2026.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "3. Phân Tích DỰ ĐOÁN 60 PHÓ TỪ N2 SẼ XUẤT HIỆN TRONG ĐỀ THI JLPT N2 T12.2026"
-            }
-          },
-          {
-            "id": "f69b246e94c8981f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/1. N2_LỚP BỔ TRỢ_ĐỌC HIỂU_BÀI 14.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "1. N2_LỚP BỔ TRỢ_ĐỌC HIỂU_BÀI 14"
-            }
-          },
-          {
-            "id": "0ce08cf861dd37fc",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Chữa đề/Prompt/Prompt chữa từ vựng/Prompt_Gen_DB3.1.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Prompt_Gen_DB3.1"
-            }
-          }
-        ],
-        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -105,7 +56,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "ふと子どもが欧米などの海外の学校",
+                "query": "のことだから",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -257,63 +208,62 @@
       "decks:Decks": false
     }
   },
-  "active": "f69b246e94c8981f",
+  "active": "7fe9d689dbe7bae8",
   "lastOpenFiles": [
-    "Chữa đề/Learning_Profile/Adverb/せっかく〜のに.md",
-    "Chữa đề/Learning_Profile/Adverb/じょじょに.md",
-    "Chữa đề/Learning_Profile/Adverb/うんと.md",
-    "Chữa đề/Learning_Profile/Adverb/なんとも〜ない.md",
-    "Chữa đề/Learning_Profile/Adverb/そう〜ない.md",
-    "Chữa đề/Learning_Profile/Adverb/ちかぢか.md",
-    "Chữa đề/Learning_Profile/Adverb/あくまで(も).md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/5. Phân Tích DỰ ĐOÁN 60 PHÓ TỪ N2 SẼ XUẤT HIỆN TRONG ĐỀ THI JLPT N2 T12.2026..md",
-    "Chữa đề/Prompt/Prompt chữa từ vựng/Prompt_Gen_DB3.1.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/4. Phân Tích DỰ ĐOÁN 60 PHÓ TỪ N2 SẼ XUẤT HIỆN TRONG ĐỀ THI JLPT N2 T12.2026.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/3. Phân Tích DỰ ĐOÁN 60 PHÓ TỪ N2 SẼ XUẤT HIỆN TRONG ĐỀ THI JLPT N2 T12.2026.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/2. Phân Tích DỰ ĐOÁN 60 PHÓ TỪ N2 SẼ XUẤT HIỆN TRONG ĐỀ THI JLPT N2 T12.2026.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/1. N2_LỚP BỔ TRỢ_ĐỌC HIỂU_BÀI 14.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/28112026/9. Phân Tích TỪ ĐỒNG NGHĨA JLPT N2..md",
-    "Chữa đề/Prompt/Prompt chữa từ vựng/Prompt_Gen_DB3.md",
-    "Chữa đề/Learning_Profile/Kanji/減る.md",
-    "Chữa đề/２０２６年/０１月２０２６年/Week1/07012026/2. Phân Tích N3_BÀI TẬP ĐIỀN SAO_BÀI 1.md",
-    "Chữa đề/Learning_Profile/Adverb/時々.md",
-    "Chữa đề/Learning_Profile/Conjunction/とはいえ.md",
-    "Chữa đề/２０２６年/０２月２０２６年/Week2/10022026/12. Phân Tích Từ nối & Đọc hiểu đoạn văn N3–N2.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/27112026/26. Phân Tích 271120261-2-3.pdf.md",
-    "Chữa đề/Learning_Profile/Adverb/ぐるり.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/27112026/27. Phân Tích 271120261-4-5.pdf.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/27112026/36. Phân Tích 271120262-8-11.pdf.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/4. DỰ ĐOÁN 60 PHÓ TỪ N2 SẼ XUẤT HIỆN TRONG ĐỀ THI JLPT N2 T12.2026.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/3. DỰ ĐOÁN 60 PHÓ TỪ N2 SẼ XUẤT HIỆN TRONG ĐỀ THI JLPT N2 T12.2026.md",
-    "Pasted image 20261130163858.png",
-    "Pasted image 20261130163840.png",
-    "Pasted image 20261130163829.png",
-    "Pasted image 20261130163807.png",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/Ánh sensei/Đề - ko đáp án/5..md",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/Ánh sensei/Đề - ko đáp án",
+    "Pasted image 20261130194439.png",
+    "Pasted image 20261130194435.png",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/Ánh sensei/Đề - ko đáp án/4..md",
+    "Pasted image 20261130194422.png",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/Ánh sensei/Đề - ko đáp án/3..md",
+    "Pasted image 20261130194417.png",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/Ánh sensei/Đề - ko đáp án/2..md",
+    "Pasted image 20261130194409.png",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/Ánh sensei/Đề - ko đáp án/1..md",
+    "Pasted image 20261130194403.png",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/Bino chém tiếng Anh/1. Kỹ năng khó nhất trong tiếng Anh là Listening.md",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/Ánh sensei",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/VuQuangDung/1..md",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/Bino chém tiếng Anh",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/VuQuangDung/10..md",
+    "Pasted image 20261130193857.png",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/VuQuangDung/9..md",
+    "Pasted image 20261130193850.png",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/VuQuangDung/8..md",
+    "Pasted image 20261130193840.png",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/VuQuangDung/7..md",
+    "Pasted image 20261130193833.png",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/VuQuangDung/6..md",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/VuQuangDung/5..md",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/VuQuangDung/4..md",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/VuQuangDung/3..md",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/VuQuangDung/2..md",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/0. Note 3.md",
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/VuQuangDung",
+    "Chữa đề/２０２６年/１０月２０２６年/Week5/30102026/7. Phân Tích Bài kiểm tra Ngữ pháp JLPT N2 - Mondai 2  Sắp xếp câu.md",
+    "Chữa đề/Learning_Profile/Grammar/〜にいては.md",
+    "Chữa đề/Learning_Profile/Collocation/命令が下される.md",
+    "Chữa đề/Learning_Profile/Grammar/〜のことだから.md",
+    "Chữa đề/２０２６年/０７月２０２６年/Week1/03072026/60. Phân Tích 0307265-5-6.pdf.md",
+    "Chữa đề/Learning_Profile/Vocabulary/暇.md",
+    "Chữa đề/２０２６年/０７月２０２６年/Week1/03072026/37. Phân Tích 0307261-8-9.pdf.md",
+    "Chữa đề/Learning_Profile/Grammar/〜かと言って.md",
+    "N2文法/さえ・より/より/より.canvas",
+    "N2漢字/Bộ thủ/Hay gặp/Q/Qua　「戈」/或 - Hoặc/域 - Vực.canvas",
+    "N2漢字/Bộ thủ/Hay gặp/N/Nhật　「日」/昇 - Thăng.canvas",
+    "N2文法/Tổng hợp ngữ pháp cơ bản/3. Phó từ/Bảng phó từ hay gặp/さ/さっぱり.canvas",
+    "N2漢字/Bộ thủ/Ít gặp/M/Mục　「目」/更 - Canh/便 - Tiện.canvas",
+    "N2漢字/Bộ thủ/Hay gặp/V/Vi　「韋 」/衛 - Vệ.canvas",
+    "Chữa đề/２０２６年/１１月２０２６年/Week4/29112026/Note",
     "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec",
     "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026",
     "Chữa đề/２０２６年/１１月２０２６年/Week5",
     "N2漢字/Bộ thủ/Bộ ghép hay gặp/C/Cát　「吉」/喜 - Hỉ.canvas",
     "N2漢字/Bộ thủ/Hay gặp/D/Dương　「羊 (⺶) 」/様 - Dạng.canvas",
     "Chữa đề/２０２６年/１１月２０２６年/Week4/28112026/Untitled",
-    "Pasted image 20261130154305.png",
-    "Pasted image 20261130154300.png",
-    "Pasted image 20261130154252.png",
-    "Pasted image 20261130154247.png",
-    "Pasted image 20261130154237.png",
-    "Pasted image 20261130154231.png",
     "Chữa đề/２０２６年/１１月２０２６年/Week4/28112026/Spec",
     "N2漢字/Bộ thủ/Hay gặp/T/Túc　「足 (⻊) 」/捉 - Tróc.canvas",
-    "N2文法/さえ・より/さえ/さえば.canvas",
-    "N2文法/さえ・より/さえ/でさえ.canvas",
-    "N2漢字/Tiền tố, hậu tố/接頭辞/Page 10/直 - Trực.canvas",
-    "N2漢字/Bộ thủ/Hay gặp/N/Nhĩ　「耳」/取 - Thủ/取 - Thủ.canvas",
-    "N2漢字/Bộ thủ/Hay gặp/N/Nhĩ　「耳」/取 - Thủ/取 - Thủ - Động từ ghép.canvas",
-    "N2漢字/Bộ thủ/Hay gặp/M/Mễ　「米」/娄 - Lâu/数 - Số.canvas",
-    "N2漢字/Tiền tố, hậu tố/接頭辞/Page 9/数 - Số.canvas",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/29112026",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/28112026",
-    "N2文法/Tổng hợp ngữ pháp cơ bản/15. Trợ từ/助詞/と/という/ということ",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/27112026Spec",
-    "Chữa đề/２０２６年/１１月２０２６年/Week4/27112026"
+    "N2文法/さえ・より/さえ/さえば.canvas"
   ]
 }
