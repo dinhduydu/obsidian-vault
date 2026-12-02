@@ -10,7 +10,8 @@
 		{"id":"217d2a6b446ff796","type":"file","file":"Chữa đề/Learning_Profile/Collocation/対処方法.md","x":1240,"y":141,"width":298,"height":179},
 		{"id":"625db18501177093","type":"file","file":"Chữa đề/Learning_Profile/Vocabulary/建築方法.md","x":1240,"y":440,"width":269,"height":240},
 		{"id":"2ccb00fc261aaebd","type":"file","file":"Chữa đề/２０２６年/０６月２０２６年/Week1/06062026/500 無地語彙文法.canvas","x":1160,"y":-740,"width":280,"height":220},
-		{"id":"0a0a38661db1d866","type":"file","file":"Chữa đề/Learning_Profile/Kanji/分類法.md","x":1240,"y":-256,"width":298,"height":233}
+		{"id":"0a0a38661db1d866","type":"file","file":"Chữa đề/Learning_Profile/Kanji/分類法.md","x":1240,"y":-256,"width":298,"height":233},
+		{"id":"54634c4a47b58001","x":1240,"y":800,"width":239,"height":114,"type":"file","file":"Chữa đề/Learning_Profile/Collocation/対処方法について検討する.md"}
 	],
 	"edges":[
 		{"id":"8544d6109f27b994","fromNode":"2b4cced3f5f04ce6","fromSide":"right","toNode":"375c77249cc9ce7d","toSide":"left"},
@@ -22,6 +23,7 @@
 		{"id":"d42d28b46ee3dbde","fromNode":"6ffd70f5c8f79370","fromSide":"right","toNode":"0a0a38661db1d866","toSide":"left"},
 		{"id":"9a6b01d9a4872a76","fromNode":"4186e59a61220f15","fromSide":"right","toNode":"217d2a6b446ff796","toSide":"left"},
 		{"id":"bd277589fe9d2be3","fromNode":"6ffd70f5c8f79370","fromSide":"right","toNode":"4186e59a61220f15","toSide":"left"},
-		{"id":"02422746fb86e317","fromNode":"c03aea4c1d8f6a13","fromSide":"right","toNode":"2ccb00fc261aaebd","toSide":"left"}
+		{"id":"02422746fb86e317","fromNode":"c03aea4c1d8f6a13","fromSide":"right","toNode":"2ccb00fc261aaebd","toSide":"left"},
+		{"id":"4ba7ff598de304f3","fromNode":"4186e59a61220f15","fromSide":"right","toNode":"54634c4a47b58001","toSide":"left"}
 	]
 }

@@ -2,28 +2,28 @@
 
 ## 🎯 Overall
 
-- Total Reviews: 2049
-- Total Knowledge Items: 12801
-- Correct: 12740
-- Wrong: 14320
+- Total Reviews: 2054
+- Total Knowledge Items: 12819
+- Correct: 12767
+- Wrong: 14343
 - Accuracy: 47.1%
 
 ## 🚨 Review Queue
 
 - [[]] | Vocabulary| Score: 385| Wrong: 77
 - [[語彙の文脈規定]] | Reading| Score: 210| Wrong: 39
+- [[〜にすぎない]] | Grammar| Score: 165| Wrong: 30
 - [[〜にもかかわらず]] | Grammar| Score: 150| Wrong: 27
 - [[文法文脈接続]] | Reading| Score: 150| Wrong: 27
-- [[〜にすぎない]] | Grammar| Score: 145| Wrong: 29
 - [[〜にほかならない]] | Grammar| Score: 140| Wrong: 25
 - [[〜からといって]] | Grammar| Score: 137| Wrong: 26
+- [[したがって]] | Conjunction| Score: 130| Wrong: 23
 - [[〜に違いない]] | Grammar| Score: 130| Wrong: 23
 - [[〜ざるを得ない]] | Grammar| Score: 125| Wrong: 25
 - [[〜とは限らない]] | Grammar| Score: 120| Wrong: 24
 - [[しかし]] | Conjunction| Score: 120| Wrong: 24
 - [[〜かねない]] | Grammar| Score: 120| Wrong: 21
 - [[〜に限って]] | Grammar| Score: 120| Wrong: 21
-- [[したがって]] | Conjunction| Score: 117| Wrong: 22
 - [[〜ようとする]] | Grammar| Score: 115| Wrong: 20
 - [[〜につれて]] | Grammar| Score: 110| Wrong: 19
 - [[〜ようがない]] | Grammar| Score: 110| Wrong: 22
@@ -35,7 +35,7 @@
 
 - [[]] (Vocabulary) Wrong: 77
 - [[語彙の文脈規定]] (Reading) Wrong: 39
-- [[〜にすぎない]] (Grammar) Wrong: 29
+- [[〜にすぎない]] (Grammar) Wrong: 30
 - [[〜にもかかわらず]] (Grammar) Wrong: 27
 - [[文法文脈接続]] (Reading) Wrong: 27
 - [[〜からといって]] (Grammar) Wrong: 26
@@ -43,8 +43,8 @@
 - [[〜にほかならない]] (Grammar) Wrong: 25
 - [[〜とは限らない]] (Grammar) Wrong: 24
 - [[しかし]] (Conjunction) Wrong: 24
+- [[したがって]] (Conjunction) Wrong: 23
 - [[〜に違いない]] (Grammar) Wrong: 23
-- [[したがって]] (Conjunction) Wrong: 22
 - [[〜ようがない]] (Grammar) Wrong: 22
 - [[この]] (Demonstratives) Wrong: 21
 - [[〜かねない]] (Grammar) Wrong: 21
@@ -56,23 +56,23 @@
 
 ## 📈 Category Statistics
 
-- Adverb: 48.8% (Correct 1270 / Wrong 1334)
-- Collocation: 46.6% (Correct 867 / Wrong 994)
-- CompoundVerb: 47.1% (Correct 672 / Wrong 756)
-- Conjunction: 46.2% (Correct 377 / Wrong 439)
+- Adverb: 48.8% (Correct 1272 / Wrong 1334)
+- Collocation: 46.6% (Correct 868 / Wrong 995)
+- CompoundVerb: 47.1% (Correct 675 / Wrong 758)
+- Conjunction: 46.1% (Correct 377 / Wrong 440)
 - Demonstratives: 54.3% (Correct 300 / Wrong 252)
-- FixedExpression: 48.1% (Correct 760 / Wrong 821)
-- Grammar: 45.0% (Correct 3104 / Wrong 3799)
+- FixedExpression: 48.2% (Correct 770 / Wrong 829)
+- Grammar: 45.0% (Correct 3108 / Wrong 3805)
 - Kanji: 47.7% (Correct 826 / Wrong 906)
 - Katakana: 53.9% (Correct 670 / Wrong 573)
 - Keigo: 49.0% (Correct 237 / Wrong 247)
 - Reading: 30.8% (Correct 314 / Wrong 704)
-- Vocabulary: 48.9% (Correct 3343 / Wrong 3495)
+- Vocabulary: 48.9% (Correct 3350 / Wrong 3500)
 
 ## 📚 Top Grammar
 
+- [[〜にすぎない]] (Score: 165)
 - [[〜にもかかわらず]] (Score: 150)
-- [[〜にすぎない]] (Score: 145)
 - [[〜にほかならない]] (Score: 140)
 - [[〜からといって]] (Score: 137)
 - [[〜に違いない]] (Score: 130)
@@ -142,10 +142,10 @@
 - [[取り組む]] (Score: 42)
 - [[作り直す]] (Score: 40)
 - [[長引く]] (Score: 40)
+- [[言い表す]] (Score: 35)
 - [[引き返す]] (Score: 35)
 - [[引き止める]] (Score: 35)
 - [[受け止める]] (Score: 35)
-- [[思いがけない]] (Score: 35)
 
 ## 📚 Top FixedExpression
 
@@ -154,11 +154,11 @@
 - [[最もよいもの]] (Score: 55)
 - [[〜はもちろん]] (Score: 50)
 - [[〜そうにない]] (Score: 45)
+- [[〜として]] (Score: 40)
 - [[気がする]] (Score: 40)
 - [[お忙しいところを]] (Score: 35)
 - [[〜を目的として]] (Score: 35)
 - [[手入れをする]] (Score: 35)
-- [[文句を言う]] (Score: 30)
 
 ## 📚 Top Collocation
 
@@ -188,8 +188,8 @@
 
 ## 📚 Top Conjunction
 
+- [[したがって]] (Score: 130)
 - [[しかし]] (Score: 120)
-- [[したがって]] (Score: 117)
 - [[つまり]] (Score: 90)
 - [[あるいは]] (Score: 72)
 - [[ただし]] (Score: 70)
@@ -235,6 +235,11 @@
 - [[6. Phân Tích 011220261-12-13.pdf]]
 - [[7. Phân Tích 011220261-14-15.pdf]]
 - [[8. Phân Tích 011220261-16-17.pdf]]
+- [[1. Phân Tích 02120261-2-3.pdf]]
+- [[2. Phân Tích 02120261-6-7.pdf]]
+- [[3. Phân Tích 02120261-4-5.pdf]]
+- [[4. Phân Tích 02120261-8-9.pdf]]
+- [[5. Phân Tích đọc hiểu ngữ pháp]]
 - [[10. Phân Tích Từ vựng, Hậu tố & Tiền tố ghép Kanji trình độ JLPT N3]]
 - [[11. Phân Tích 301120262-3-4.pdf]]
 - [[12. Phân Tích 301120264-2-3.pdf]]
@@ -242,8 +247,3 @@
 - [[14. Phân Tích 301120262-5.pdf]]
 - [[15. Phân Tích 301120264-4-5.pdf]]
 - [[16. Phân Tích Từ vựng, Trạng từ và Ngữ pháp trình độ JLPT N3]]
-- [[17. Phân Tích N2_C2_BÀI TẬP NGỮ PHÁP_BÀI 14]]
-- [[18. Phân Tích 301120264-6.pdf]]
-- [[19. Phân Tích ừ đồng nghĩa (類義語) và Cách dùng từ (用法) trình độ JLPT N3]]
-- [[2. Phân Tích DỰ ĐOÁN 60 PHÓ TỪ N2 SẼ XUẤT HIỆN TRONG ĐỀ THI JLPT N2 T12.2026]]
-- [[20. Phân Tích 301120263-3-4.pdf]]
