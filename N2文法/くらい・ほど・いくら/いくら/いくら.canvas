@@ -1,1 +1,17 @@
-{}
+{
+	"nodes":[
+		{"id":"124e210a21431a5a","x":-99,"y":-42,"width":250,"height":60,"type":"text","text":"いくら"},
+		{"id":"9b14384fc26156b1","x":300,"y":-220,"width":182,"height":89,"type":"file","file":"N2文法/くらい・ほど・いくら/いくら/いくらも.canvas"},
+		{"id":"16bc7f70ee47be90","x":279,"y":120,"width":224,"height":137,"type":"file","file":"Chữa đề/Learning_Profile/Adverb/いくらか.md"},
+		{"id":"4d705d5f7a03808e","x":620,"y":-340,"width":196,"height":77,"type":"file","file":"Chữa đề/Learning_Profile/Adverb/いくらでも.md"},
+		{"id":"7168c9ccc731393c","x":620,"y":-100,"width":301,"height":82,"type":"file","file":"Chữa đề/Learning_Profile/Grammar/いくら〜ても.md"},
+		{"id":"3dd7ec479dfc47e3","x":-1000,"y":-280,"width":264,"height":141,"type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜ないくらい.md"}
+	],
+	"edges":[
+		{"id":"c9fd2611f198fd4b","fromNode":"124e210a21431a5a","fromSide":"right","toNode":"9b14384fc26156b1","toSide":"left"},
+		{"id":"9ad6d0f8850c117f","fromNode":"124e210a21431a5a","fromSide":"right","toNode":"16bc7f70ee47be90","toSide":"left"},
+		{"id":"2b135a547f753ee8","fromNode":"9b14384fc26156b1","fromSide":"right","toNode":"4d705d5f7a03808e","toSide":"left"},
+		{"id":"eae9cccf1c678057","fromNode":"9b14384fc26156b1","fromSide":"right","toNode":"7168c9ccc731393c","toSide":"left"},
+		{"id":"588d11f89e8dfd75","fromNode":"124e210a21431a5a","fromSide":"left","toNode":"3dd7ec479dfc47e3","toSide":"right"}
+	]
+}

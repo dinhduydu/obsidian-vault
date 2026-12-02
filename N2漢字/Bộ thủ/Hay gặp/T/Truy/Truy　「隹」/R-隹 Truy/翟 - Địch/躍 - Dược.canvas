@@ -1,11 +1,21 @@
 {
 	"nodes":[
-		{"id":"534e97c87e8c65e1","x":-143,"y":-40,"width":250,"height":60,"type":"text","text":"躍 - Dược"},
-		{"id":"d76e0b1420715cd9","x":-572,"y":-320,"width":185,"height":169,"type":"file","file":"N2漢字/Bộ thủ/Hay gặp/T/Túc　「足 (⻊) 」/Túc　「足 (⻊) 」.canvas"},
-		{"id":"192878c738b173bb","x":-564,"y":140,"width":170,"height":165,"type":"file","file":"N2漢字/Bộ thủ/Hay gặp/T/Truy/Truy　「隹」/R-隹 Truy/翟 - Địch/翟 - Địch.canvas"}
+		{"id":"534e97c87e8c65e1","type":"text","text":"躍 - Dược","x":-143,"y":-40,"width":250,"height":60},
+		{"id":"d76e0b1420715cd9","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/T/Túc　「足 (⻊) 」/Túc　「足 (⻊) 」.canvas","x":-572,"y":-320,"width":185,"height":169},
+		{"id":"192878c738b173bb","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/T/Truy/Truy　「隹」/R-隹 Truy/翟 - Địch/翟 - Địch.canvas","x":-564,"y":140,"width":170,"height":165},
+		{"id":"0de8081d2eb3212d","x":240,"y":-320,"width":205,"height":61,"type":"file","file":"Chữa đề/Learning_Profile/Vocabulary/活躍.md"},
+		{"id":"b36363f9750c0c75","x":760,"y":-259,"width":271,"height":97,"type":"file","file":"Chữa đề/Learning_Profile/Vocabulary/活躍する.md"},
+		{"id":"70f4080e0579379a","x":740,"y":-560,"width":250,"height":143,"type":"file","file":"Chữa đề/Learning_Profile/Collocation/輝かしい活躍.md"},
+		{"id":"90736cd54c484291","x":740,"y":-820,"width":241,"height":112,"type":"file","file":"Chữa đề/Learning_Profile/Keigo/お元気でご活躍のことと.md"},
+		{"id":"d05d2f303e1bea40","x":660,"y":0,"width":330,"height":109,"type":"file","file":"Chữa đề/Learning_Profile/Kanji/活躍.md"}
 	],
 	"edges":[
 		{"id":"387eff53ef05383d","fromNode":"192878c738b173bb","fromSide":"right","toNode":"534e97c87e8c65e1","toSide":"left"},
-		{"id":"b4210b6926715a4c","fromNode":"d76e0b1420715cd9","fromSide":"right","toNode":"534e97c87e8c65e1","toSide":"left"}
+		{"id":"b4210b6926715a4c","fromNode":"d76e0b1420715cd9","fromSide":"right","toNode":"534e97c87e8c65e1","toSide":"left"},
+		{"id":"029c29b1962ec181","fromNode":"534e97c87e8c65e1","fromSide":"right","toNode":"0de8081d2eb3212d","toSide":"left"},
+		{"id":"544192f17b1e9e78","fromNode":"0de8081d2eb3212d","fromSide":"right","toNode":"b36363f9750c0c75","toSide":"left"},
+		{"id":"fcaf0c9f5e5ac733","fromNode":"0de8081d2eb3212d","fromSide":"right","toNode":"70f4080e0579379a","toSide":"left"},
+		{"id":"d90a60f72a592fc4","fromNode":"0de8081d2eb3212d","fromSide":"right","toNode":"90736cd54c484291","toSide":"left"},
+		{"id":"3bef3ad98089b2a1","fromNode":"0de8081d2eb3212d","fromSide":"right","toNode":"d05d2f303e1bea40","toSide":"left","color":"4"}
 	]
 }

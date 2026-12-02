@@ -1,0 +1,11 @@
+{
+	"nodes":[
+		{"id":"5f7a29238b720a97","type":"text","text":"次第だ","x":142,"y":350,"width":250,"height":64},
+		{"id":"62892403358f5e0d","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜次第です.md","x":-660,"y":-600,"width":400,"height":400},
+		{"id":"7ac335d8f9c07257","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜次第だ.md","x":-800,"y":460,"width":400,"height":333}
+	],
+	"edges":[
+		{"id":"d9f23195ddaf176a","fromNode":"5f7a29238b720a97","fromSide":"left","toNode":"7ac335d8f9c07257","toSide":"right","color":"5","label":"Trình bày lý do hay hoàn cảnh trang trọng dẫn đến hành động/lời đề nghị trong thư từ hoặc phát biểu chính thức."},
+		{"id":"275280612ac6aa55","fromNode":"5f7a29238b720a97","fromSide":"left","toNode":"62892403358f5e0d","toSide":"right","color":"5","label":"V-thông thường / N + 次第だ / 次第です (ví dụ: ご協力をお願いする次第です, 連絡した次第です)."}
+	]
+}

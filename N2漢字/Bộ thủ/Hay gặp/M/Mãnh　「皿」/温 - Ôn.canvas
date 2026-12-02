@@ -1,13 +1,27 @@
 {
 	"nodes":[
-		{"id":"8912f05ba73217c1","x":-134,"y":-35,"width":250,"height":60,"type":"text","text":"温 - Ôn"},
-		{"id":"dcec07c5667901f5","x":-612,"y":-68,"width":172,"height":127,"type":"file","file":"N2漢字/Bộ thủ/Hay gặp/T/Thuỷ/Thuỷ「氵」/Thuỷ「氵」.canvas"},
-		{"id":"5eb4a1ff311e95b2","x":-400,"y":-300,"width":142,"height":126,"type":"file","file":"N2漢字/Bộ thủ/Hay gặp/N/Nhật　「日」/Nhật　「日」.canvas"},
-		{"id":"953636b7f80a1ed7","x":-415,"y":140,"width":157,"height":120,"type":"file","file":"N2漢字/Bộ thủ/Hay gặp/M/Mãnh　「皿」/Mãnh　「皿」.canvas"}
+		{"id":"8912f05ba73217c1","type":"text","text":"温 - Ôn","x":-134,"y":-35,"width":250,"height":60},
+		{"id":"dcec07c5667901f5","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/T/Thuỷ/Thuỷ「氵」/Thuỷ「氵」.canvas","x":-612,"y":-68,"width":172,"height":127},
+		{"id":"5eb4a1ff311e95b2","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/N/Nhật　「日」/Nhật　「日」.canvas","x":-400,"y":-300,"width":142,"height":126},
+		{"id":"953636b7f80a1ed7","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/M/Mãnh　「皿」/Mãnh　「皿」.canvas","x":-415,"y":140,"width":157,"height":120},
+		{"id":"b7989ccc4ba41694","type":"file","file":"Chữa đề/Learning_Profile/Vocabulary/温床.md","x":380,"y":-454,"width":324,"height":154},
+		{"id":"03ef564c9a6586f4","x":460,"y":260,"width":263,"height":94,"type":"file","file":"Chữa đề/Learning_Profile/Kanji/温度.md"},
+		{"id":"bcce96f8181cfd15","x":960,"y":246,"width":289,"height":122,"type":"file","file":"Chữa đề/Learning_Profile/Collocation/温度を調節する.md"},
+		{"id":"56e87ca55cda7c79","x":460,"y":520,"width":289,"height":138,"type":"file","file":"Chữa đề/Learning_Profile/Vocabulary/温暖.md"},
+		{"id":"04de1f57016a8d3e","x":960,"y":541,"width":250,"height":97,"type":"file","file":"Chữa đề/Learning_Profile/Collocation/温暖な気候.md"},
+		{"id":"8912df185762a4a2","x":460,"y":880,"width":293,"height":139,"type":"file","file":"Chữa đề/Learning_Profile/Vocabulary/温厚.md"},
+		{"id":"abd7789e1b65bc85","x":960,"y":889,"width":321,"height":130,"type":"file","file":"Chữa đề/Learning_Profile/FixedExpression/普段は温厚な人ほど怒らせたら怖い.md"}
 	],
 	"edges":[
 		{"id":"299b3599ca068ab0","fromNode":"953636b7f80a1ed7","fromSide":"right","toNode":"8912f05ba73217c1","toSide":"left"},
 		{"id":"f6156e219efff6d8","fromNode":"dcec07c5667901f5","fromSide":"right","toNode":"8912f05ba73217c1","toSide":"left"},
-		{"id":"225de2d4bd7d7c73","fromNode":"5eb4a1ff311e95b2","fromSide":"right","toNode":"8912f05ba73217c1","toSide":"left"}
+		{"id":"225de2d4bd7d7c73","fromNode":"5eb4a1ff311e95b2","fromSide":"right","toNode":"8912f05ba73217c1","toSide":"left"},
+		{"id":"e094ed27e44e54f1","fromNode":"8912f05ba73217c1","fromSide":"right","toNode":"b7989ccc4ba41694","toSide":"left","label":"Mầm mống, môi trường thuận lợi sinh ra các hiện tượng tiêu cực (Breeding ground / Hotbed)."},
+		{"id":"f354e5e20e1a0884","fromNode":"8912f05ba73217c1","fromSide":"right","toNode":"03ef564c9a6586f4","toSide":"left"},
+		{"id":"9186e7fe6fbfc643","fromNode":"03ef564c9a6586f4","fromSide":"right","toNode":"bcce96f8181cfd15","toSide":"left"},
+		{"id":"6025393054396b47","fromNode":"8912f05ba73217c1","fromSide":"right","toNode":"56e87ca55cda7c79","toSide":"left"},
+		{"id":"c2bdce0efdec367b","fromNode":"56e87ca55cda7c79","fromSide":"right","toNode":"04de1f57016a8d3e","toSide":"left"},
+		{"id":"17ce34da69fdecda","fromNode":"8912f05ba73217c1","fromSide":"right","toNode":"8912df185762a4a2","toSide":"left"},
+		{"id":"d002745aaa563795","fromNode":"8912df185762a4a2","fromSide":"right","toNode":"abd7789e1b65bc85","toSide":"left"}
 	]
 }

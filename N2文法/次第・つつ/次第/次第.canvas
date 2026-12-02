@@ -1,17 +1,25 @@
 {
 	"nodes":[
 		{"id":"b15d1be6a8f5d24a","type":"text","text":"次第","x":-440,"y":-53,"width":250,"height":60},
-		{"id":"0ad8d8fd79b9eb13","type":"file","file":"N2文法/次第・つつ/次第/次第で.canvas","x":-1182,"y":400,"width":400,"height":400},
-		{"id":"3a63a02a35d00d11","type":"file","file":"N2文法/次第・つつ/次第/次第だ.canvas","x":-1160,"y":-400,"width":356,"height":304},
 		{"id":"7772a5c888f411aa","type":"file","file":"Pasted image 20260409080020.png","x":120,"y":140,"width":400,"height":233},
 		{"id":"b28a9f54ae106a04","type":"file","file":"N2文法/次第・つつ/次第/Vます次第.canvas","x":120,"y":-560,"width":314,"height":241},
-		{"id":"463d85da2a2e65af","x":-315,"y":-720,"width":276,"height":131,"type":"file","file":"N2文法/Vた・Vて・Vます・Vば・Vよう/Vます.canvas"}
+		{"id":"463d85da2a2e65af","type":"file","file":"N2文法/Vた・Vて・Vます・Vば・Vよう/Vます.canvas","x":-315,"y":-720,"width":276,"height":131},
+		{"id":"fd1c9510d655669e","type":"file","file":"N2文法/次第・つつ/次第/次第に～Vてくる・Vてなる.canvas","x":-1442,"y":520,"width":400,"height":400},
+		{"id":"3a63a02a35d00d11","type":"file","file":"N2文法/次第・つつ/次第/N次第だ.canvas","x":-1398,"y":-712,"width":356,"height":304},
+		{"id":"0ad8d8fd79b9eb13","type":"file","file":"N2文法/次第・つつ/次第/次第で.canvas","x":-2360,"y":-1200,"width":400,"height":400},
+		{"id":"8b657398244c8483","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜次第の.md","x":-2200,"y":-319,"width":320,"height":160},
+		{"id":"2768d9646232be63","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜なり次第.md","x":780,"y":-922,"width":314,"height":202},
+		{"id":"37a7e49ce53520d6","type":"file","file":"Chữa đề/Learning_Profile/FixedExpression/やる気次第.md","x":-2260,"y":-1820,"width":400,"height":400}
 	],
 	"edges":[
 		{"id":"9130e51f9f3927a5","fromNode":"b15d1be6a8f5d24a","fromSide":"right","toNode":"7772a5c888f411aa","toSide":"left"},
-		{"id":"5af5cfb53d34087d","fromNode":"b15d1be6a8f5d24a","fromSide":"left","toNode":"3a63a02a35d00d11","toSide":"right","color":"5","label":"〜次第だ・次第で　ー　Tuỳ thuộc vào"},
-		{"id":"cdd8dbcaf3feede3","fromNode":"b15d1be6a8f5d24a","fromSide":"left","toNode":"0ad8d8fd79b9eb13","toSide":"right","color":"5","label":"次第では　ー　Tùy vào... mà có thể"},
+		{"id":"5af5cfb53d34087d","fromNode":"b15d1be6a8f5d24a","fromSide":"left","toNode":"3a63a02a35d00d11","toSide":"right","color":"5","label":"N + 次第で / 次第だ\n\n1. Tuỳ thuộc vào\n\n\n2. Trình bày lý do hay hoàn cảnh trang trọng dẫn đến hành động/lời đề nghị trong thư từ hoặc phát biểu chính thức."},
+		{"id":"cdd8dbcaf3feede3","fromNode":"3a63a02a35d00d11","fromSide":"left","toNode":"0ad8d8fd79b9eb13","toSide":"right","color":"5","label":"次第では　ー　Tùy vào... mà có thể"},
 		{"id":"8ae8378b84ec99f7","fromNode":"b15d1be6a8f5d24a","fromSide":"right","toNode":"b28a9f54ae106a04","toSide":"left","color":"5","label":"Vます次第 (Ngay sau khi)"},
-		{"id":"1b91448e5fb4a7c4","fromNode":"463d85da2a2e65af","fromSide":"right","toNode":"b28a9f54ae106a04","toSide":"left","color":"3"}
+		{"id":"1b91448e5fb4a7c4","fromNode":"463d85da2a2e65af","fromSide":"right","toNode":"b28a9f54ae106a04","toSide":"left","color":"3"},
+		{"id":"f2f200b3733e0f55","fromNode":"b15d1be6a8f5d24a","fromSide":"left","toNode":"fd1c9510d655669e","toSide":"right","color":"5","label":" Phó từ bổ nghĩa cho động từ biểu thị sự biến đổi trạng thái của tự nhiên hoặc hoàn cảnh diễn ra từng chút một."},
+		{"id":"f8283207342bdf40","fromNode":"3a63a02a35d00d11","fromSide":"left","toNode":"8b657398244c8483","toSide":"right","color":"5","label":"N + 次第だ / 次第で / 次第の + N\nTùy thuộc vào... / Tùy theo..."},
+		{"id":"0ddb6ae9cb5d095d","fromNode":"b28a9f54ae106a04","fromSide":"right","toNode":"2768d9646232be63","toSide":"left","color":"6","label":" Ngay sau khi... thì lập tức... (Nhấn mạnh sự việc diễn ra liền kề ngay khi điều kiện trước hoàn thành)."},
+		{"id":"e746fe80b10b79fc","fromNode":"3a63a02a35d00d11","fromSide":"left","toNode":"37a7e49ce53520d6","toSide":"right","color":"6","label":"その人のやる気次第だと思います。"}
 	]
 }

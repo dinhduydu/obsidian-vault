@@ -1,6 +1,15 @@
 {
 	"nodes":[
-		{"id":"f63b0d447e42a3fc","x":-58,"y":-19,"width":250,"height":60,"type":"text","text":"ところへ"}
+		{"id":"fe9410be276cd416","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜ところへ.md","x":620,"y":200,"width":263,"height":120},
+		{"id":"f63b0d447e42a3fc","type":"text","text":"ところへ","x":-240,"y":-280,"width":250,"height":60},
+		{"id":"aad26b3afb989503","type":"file","file":"Pasted image 20260412213401.png","x":326,"y":-900,"width":399,"height":209},
+		{"id":"28c9dd3a561c1943","type":"file","file":"N2文法/ところ・どころ/ところ/ところへ・に/ところに.canvas","x":920,"y":-500,"width":251,"height":140},
+		{"id":"0b177ec0fa35777b","type":"file","file":"N2文法/ところ・どころ/ところ/ところを.canvas","x":980,"y":-1018,"width":233,"height":118}
 	],
-	"edges":[]
+	"edges":[
+		{"id":"191eb62b836e5ba9","fromNode":"f63b0d447e42a3fc","fromSide":"right","toNode":"fe9410be276cd416","toSide":"left","color":"4","label":"Đúng lúc / Ngay khi... thì (diễn tả một sự việc hay hành động khác bất ngờ xảy ra đúng vào thời điểm vế trước vừa hoàn thành hoặc đang diễn ra).\n\nV-た / V-ている / V-る + ところへ (hoặc ところに / ところを)."},
+		{"id":"edcceaa5a9db734a","fromNode":"aad26b3afb989503","fromSide":"right","toNode":"28c9dd3a561c1943","toSide":"left","color":"3"},
+		{"id":"5378f4d62d2f8974","fromNode":"f63b0d447e42a3fc","fromSide":"right","toNode":"aad26b3afb989503","toSide":"left","color":"6"},
+		{"id":"a90d152ecaa42b48","fromNode":"aad26b3afb989503","fromSide":"right","toNode":"0b177ec0fa35777b","toSide":"left","color":"3"}
+	]
 }

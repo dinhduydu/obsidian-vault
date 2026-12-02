@@ -1,9 +1,17 @@
 {
 	"nodes":[
 		{"id":"cb39ad9b5cc455bf","type":"text","text":"ところが","x":-125,"y":-30,"width":250,"height":60},
-		{"id":"7e18c6e29e5a4ceb","x":-620,"y":-140,"width":250,"height":60,"type":"text","text":"Làm A nhưng bất ngờ nhận được kết quả B ngược lại"}
+		{"id":"7e18c6e29e5a4ceb","type":"text","text":"Làm A nhưng bất ngờ nhận được kết quả B ngược lại","x":-620,"y":-140,"width":250,"height":60},
+		{"id":"ddce0d4e1a5b5a08","type":"file","file":"Chữa đề/Learning_Profile/Adverb/ところが.md","x":440,"y":-200,"width":265,"height":80},
+		{"id":"82b2d9f9805210be","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜たところが.md","x":1000,"y":-440,"width":323,"height":136},
+		{"id":"6d5f68e7a4c84b3a","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜によるところが大きい.md","x":1000,"y":280,"width":323,"height":120},
+		{"id":"661524f890808efc","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜ところがある.md","x":1120,"y":-80,"width":262,"height":72}
 	],
 	"edges":[
-		{"id":"070c6bb3c539357d","fromNode":"7e18c6e29e5a4ceb","fromSide":"right","toNode":"cb39ad9b5cc455bf","toSide":"left","color":"3"}
+		{"id":"070c6bb3c539357d","fromNode":"7e18c6e29e5a4ceb","fromSide":"right","toNode":"cb39ad9b5cc455bf","toSide":"left","color":"3"},
+		{"id":"151d7222b43cb63b","fromNode":"cb39ad9b5cc455bf","fromSide":"right","toNode":"ddce0d4e1a5b5a08","toSide":"left"},
+		{"id":"563e457aba239141","fromNode":"ddce0d4e1a5b5a08","fromSide":"right","toNode":"82b2d9f9805210be","toSide":"left","label":" Làm A nhưng không ngờ B (B là kết quả bất ngờ/trái dự đoán) (Unexpected outcome)."},
+		{"id":"a7817fe009d3ea5e","fromNode":"ddce0d4e1a5b5a08","fromSide":"right","toNode":"661524f890808efc","toSide":"left"},
+		{"id":"21f34642b6d419a1","fromNode":"ddce0d4e1a5b5a08","fromSide":"right","toNode":"6d5f68e7a4c84b3a","toSide":"left","label":"Phụ thuộc nhiều vào... / Nguyên nhân lớn là nhờ/do..."}
 	]
 }

@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"c268146f0790f016","type":"file","file":"Chữa đề/Learning_Profile/Adverb/次第に.md","x":-160,"y":-120,"width":262,"height":194},
+		{"id":"749b233cee0f3ff3","type":"text","text":"次第に～Vてくる・Vてなる","x":-700,"y":-380,"width":250,"height":60}
+	],
+	"edges":[
+		{"id":"8a87af610ca88341","fromNode":"749b233cee0f3ff3","fromSide":"right","toNode":"c268146f0790f016","toSide":"left","label":"Phó từ bổ nghĩa cho động từ biểu thị sự biến đổi trạng thái của tự nhiên hoặc hoàn cảnh diễn ra từng chút một."}
+	]
+}

@@ -1,13 +1,23 @@
 {
 	"nodes":[
-		{"id":"fca7e7cd6baa512b","x":-137,"y":-11,"width":250,"height":60,"type":"text","text":"床 - Sàng"},
-		{"id":"dd6af267d12c1cf2","x":-560,"y":-280,"width":250,"height":60,"type":"text","text":"Cái giường"},
-		{"id":"88d0a9c248ffe8ba","x":-540,"y":-117,"width":162,"height":136,"type":"file","file":"N2漢字/Bộ thủ/Hay gặp/M/Mộc　「木」/Mộc　「木」.canvas"},
-		{"id":"1d427557efb25a69","x":-840,"y":-106,"width":172,"height":155,"type":"file","file":"N2漢字/Bộ thủ/Ít gặp/N/Nghiễm　「广」/Nghiễm　「广」.canvas"}
+		{"id":"fca7e7cd6baa512b","type":"text","text":"床 - Sàng","x":-137,"y":-11,"width":250,"height":60},
+		{"id":"f633f07aeb47105f","type":"file","file":"Chữa đề/Learning_Profile/Vocabulary/床.md","x":540,"y":-580,"width":323,"height":126},
+		{"id":"88d0a9c248ffe8ba","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/M/Mộc　「木」/Mộc　「木」.canvas","x":-540,"y":100,"width":162,"height":136},
+		{"id":"1d427557efb25a69","type":"file","file":"N2漢字/Bộ thủ/Ít gặp/N/Nghiễm　「广」/Nghiễm　「广」.canvas","x":-631,"y":-400,"width":172,"height":155},
+		{"id":"a73186d8f423bb5b","type":"file","file":"Chữa đề/Learning_Profile/Vocabulary/拭く（ふく）.md","x":-307,"y":-1060,"width":340,"height":189},
+		{"id":"281e97ac05130476","type":"file","file":"Chữa đề/Learning_Profile/Vocabulary/起床.md","x":1180,"y":-936,"width":301,"height":130},
+		{"id":"e075822b9e142d6e","type":"file","file":"Chữa đề/Learning_Profile/Kanji/起床.md","x":1600,"y":-1240,"width":296,"height":194},
+		{"id":"c5b8115b459da0ef","type":"file","file":"Chữa đề/Learning_Profile/Vocabulary/温床.md","x":1260,"y":-160,"width":324,"height":154},
+		{"id":"dfecb7cf7c7a3ded","x":800,"y":20,"width":267,"height":162,"type":"file","file":"N2漢字/Bộ thủ/Hay gặp/M/Mãnh　「皿」/温 - Ôn.canvas"}
 	],
 	"edges":[
-		{"id":"0d4219a3c0c48c42","fromNode":"dd6af267d12c1cf2","fromSide":"right","toNode":"fca7e7cd6baa512b","toSide":"left"},
-		{"id":"591b2225ba11a668","fromNode":"88d0a9c248ffe8ba","fromSide":"right","toNode":"fca7e7cd6baa512b","toSide":"left"},
-		{"id":"7bc545763948fae9","fromNode":"1d427557efb25a69","fromSide":"right","toNode":"fca7e7cd6baa512b","toSide":"left"}
+		{"id":"591b2225ba11a668","fromNode":"88d0a9c248ffe8ba","fromSide":"right","toNode":"fca7e7cd6baa512b","toSide":"left","label":"Cái giường"},
+		{"id":"7bc545763948fae9","fromNode":"1d427557efb25a69","fromSide":"right","toNode":"fca7e7cd6baa512b","toSide":"left"},
+		{"id":"00ac51d32b0bca44","fromNode":"fca7e7cd6baa512b","fromSide":"right","toNode":"f633f07aeb47105f","toSide":"left","color":"4","label":"Sàn nhà (Floor).\n\nĐi với danh từ vật liệu lát sàn như 大理石 (đá cẩm thạch), フローリング (sàn gỗ) hoặc động từ 拭く (lau sàn)."},
+		{"id":"b66e2ba3a53de32f","fromNode":"a73186d8f423bb5b","fromSide":"right","toNode":"f633f07aeb47105f","toSide":"left","color":"6","label":"Lau, chùi (nước, mồ hôi, bụi bằng khăn/giẻ lau).\n\n手を / 汗を / テーブルを + 拭く "},
+		{"id":"6597d45662b0f453","fromNode":"f633f07aeb47105f","fromSide":"right","toNode":"281e97ac05130476","toSide":"left","color":"6","label":"Thức dậy, rời khỏi giường (Waking up, rising from bed)."},
+		{"id":"a7281f9acfa3da47","fromNode":"f633f07aeb47105f","fromSide":"right","toNode":"c5b8115b459da0ef","toSide":"left","label":"Mầm mống, môi trường thuận lợi sinh ra các hiện tượng tiêu cực (Breeding ground / Hotbed)."},
+		{"id":"b50505e9050bb926","fromNode":"281e97ac05130476","fromSide":"right","toNode":"e075822b9e142d6e","toSide":"left","color":"4"},
+		{"id":"41d2f288b7852e02","fromNode":"dfecb7cf7c7a3ded","fromSide":"right","toNode":"c5b8115b459da0ef","toSide":"left"}
 	]
 }

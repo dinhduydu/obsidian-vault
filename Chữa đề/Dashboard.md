@@ -2,10 +2,10 @@
 
 ## 🎯 Overall
 
-- Total Reviews: 2033
-- Total Knowledge Items: 12775
-- Correct: 12682
-- Wrong: 14248
+- Total Reviews: 2049
+- Total Knowledge Items: 12801
+- Correct: 12740
+- Wrong: 14320
 - Accuracy: 47.1%
 
 ## 🚨 Review Queue
@@ -27,9 +27,9 @@
 - [[〜ようとする]] | Grammar| Score: 115| Wrong: 20
 - [[〜につれて]] | Grammar| Score: 110| Wrong: 19
 - [[〜ようがない]] | Grammar| Score: 110| Wrong: 22
+- [[〜どころではない]] | Grammar| Score: 105| Wrong: 18
 - [[〜に対して]] | Grammar| Score: 105| Wrong: 18
 - [[この]] | Demonstratives| Score: 105| Wrong: 21
-- [[〜さえ〜ば]] | Grammar| Score: 105| Wrong: 18
 
 ## 🔥 Top Weak Points
 
@@ -56,18 +56,18 @@
 
 ## 📈 Category Statistics
 
-- Adverb: 48.8% (Correct 1270 / Wrong 1330)
-- Collocation: 46.7% (Correct 866 / Wrong 989)
-- CompoundVerb: 46.9% (Correct 661 / Wrong 748)
-- Conjunction: 46.5% (Correct 383 / Wrong 440)
-- Demonstratives: 54.2% (Correct 298 / Wrong 252)
-- FixedExpression: 48.0% (Correct 750 / Wrong 813)
-- Grammar: 44.9% (Correct 3081 / Wrong 3779)
-- Kanji: 47.5% (Correct 819 / Wrong 906)
-- Katakana: 54.1% (Correct 667 / Wrong 565)
+- Adverb: 48.8% (Correct 1270 / Wrong 1334)
+- Collocation: 46.6% (Correct 867 / Wrong 994)
+- CompoundVerb: 47.1% (Correct 672 / Wrong 756)
+- Conjunction: 46.2% (Correct 377 / Wrong 439)
+- Demonstratives: 54.3% (Correct 300 / Wrong 252)
+- FixedExpression: 48.1% (Correct 760 / Wrong 821)
+- Grammar: 45.0% (Correct 3104 / Wrong 3799)
+- Kanji: 47.7% (Correct 826 / Wrong 906)
+- Katakana: 53.9% (Correct 670 / Wrong 573)
 - Keigo: 49.0% (Correct 237 / Wrong 247)
 - Reading: 30.8% (Correct 314 / Wrong 704)
-- Vocabulary: 49.0% (Correct 3336 / Wrong 3475)
+- Vocabulary: 48.9% (Correct 3343 / Wrong 3495)
 
 ## 📚 Top Grammar
 
@@ -87,8 +87,8 @@
 - [[]] (Score: 385)
 - [[相続]] (Score: 60)
 - [[落ち込む]] (Score: 55)
-- [[悔しい]] (Score: 55)
 - [[& Kiến thức liên quan]] (Score: 55)
+- [[悔しい]] (Score: 50)
 - [[意外]] (Score: 50)
 - [[苦情]] (Score: 50)
 - [[誤解]] (Score: 50)
@@ -118,8 +118,8 @@
 - [[アパート]] (Score: 42)
 - [[ボランティア]] (Score: 40)
 - [[バランス]] (Score: 40)
-- [[キャンセル]] (Score: 40)
 - [[アピール]] (Score: 35)
+- [[プラン]] (Score: 35)
 
 ## 📚 Top Reading
 
@@ -184,7 +184,7 @@
 - [[すっかり]] (Score: 65)
 - [[とても]] (Score: 65)
 - [[とりあえず]] (Score: 65)
-- [[そのうち]] (Score: 60)
+- [[さっぱり]] (Score: 60)
 
 ## 📚 Top Conjunction
 
@@ -235,15 +235,15 @@
 - [[6. Phân Tích 011220261-12-13.pdf]]
 - [[7. Phân Tích 011220261-14-15.pdf]]
 - [[8. Phân Tích 011220261-16-17.pdf]]
+- [[10. Phân Tích Từ vựng, Hậu tố & Tiền tố ghép Kanji trình độ JLPT N3]]
+- [[11. Phân Tích 301120262-3-4.pdf]]
+- [[12. Phân Tích 301120264-2-3.pdf]]
+- [[13. Phân Tích Từ vựng, Trạng từ và Katakana trình độ JLPT N3]]
+- [[14. Phân Tích 301120262-5.pdf]]
+- [[15. Phân Tích 301120264-4-5.pdf]]
+- [[16. Phân Tích Từ vựng, Trạng từ và Ngữ pháp trình độ JLPT N3]]
+- [[17. Phân Tích N2_C2_BÀI TẬP NGỮ PHÁP_BÀI 14]]
+- [[18. Phân Tích 301120264-6.pdf]]
+- [[19. Phân Tích ừ đồng nghĩa (類義語) và Cách dùng từ (用法) trình độ JLPT N3]]
 - [[2. Phân Tích DỰ ĐOÁN 60 PHÓ TỪ N2 SẼ XUẤT HIỆN TRONG ĐỀ THI JLPT N2 T12.2026]]
-- [[3. Phân Tích DỰ ĐOÁN 60 PHÓ TỪ N2 SẼ XUẤT HIỆN TRONG ĐỀ THI JLPT N2 T12.2026]]
-- [[4. Phân Tích DỰ ĐOÁN 60 PHÓ TỪ N2 SẼ XUẤT HIỆN TRONG ĐỀ THI JLPT N2 T12.2026]]
-- [[5. Phân Tích DỰ ĐOÁN 60 PHÓ TỪ N2 SẼ XUẤT HIỆN TRONG ĐỀ THI JLPT N2 T12.2026.]]
-- [[1. Phân Tích Đọc âm Hán tự và Từ vựng]]
-- [[11. Phân Tích câu giả định kết hợp từ nghi vấn]]
-- [[12. Phân Tích ngữ pháp khẳng định mức độ, đánh giá thực trạng]]
-- [[13. Phân Tích ngữ pháp nối nhượng bộ]]
-- [[14. Phân Tích cấu trúc hành động lặp đi lặp lại theo thói quen, mỗi khi]]
-- [[3. Phân Tích 231120261-4-5.pdf]]
-- [[4. Phân Tích 231120261-6-7.pdf]]
-- [[6. Phân Tích 231120261-8-9.pdf]]
+- [[20. Phân Tích 301120263-3-4.pdf]]

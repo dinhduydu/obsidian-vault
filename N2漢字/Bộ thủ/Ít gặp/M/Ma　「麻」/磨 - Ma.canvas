@@ -1,11 +1,13 @@
 {
 	"nodes":[
-		{"id":"eb2f49a575a497d0","x":-143,"y":-34,"width":250,"height":60,"type":"text","text":"磨 - Ma"},
-		{"id":"d12dfaf84f5d5297","x":-440,"y":-280,"width":166,"height":159,"type":"file","file":"N2漢字/Bộ thủ/Ít gặp/M/Ma　「麻」/Ma　「麻」.canvas"},
-		{"id":"9a66ebaf2a54604d","x":-484,"y":80,"width":210,"height":167,"type":"file","file":"N2漢字/Bộ thủ/Hay gặp/T/Thủ/Thủ　「𠂇」/Thạch　「石 」/Thạch　「石 」.canvas"}
+		{"id":"eb2f49a575a497d0","type":"text","text":"磨 - Ma","x":-143,"y":-34,"width":250,"height":60},
+		{"id":"d12dfaf84f5d5297","type":"file","file":"N2漢字/Bộ thủ/Ít gặp/M/Ma　「麻」/Ma　「麻」.canvas","x":-440,"y":-280,"width":166,"height":159},
+		{"id":"9a66ebaf2a54604d","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/T/Thủ/Thủ　「𠂇」/Thạch　「石 」/Thạch　「石 」.canvas","x":-484,"y":80,"width":210,"height":167},
+		{"id":"6712a4f3b84327f4","type":"file","file":"Chữa đề/Learning_Profile/Vocabulary/磨く（みがく）.md","x":500,"y":-480,"width":242,"height":133}
 	],
 	"edges":[
 		{"id":"10ccb1f552952460","fromNode":"d12dfaf84f5d5297","fromSide":"right","toNode":"eb2f49a575a497d0","toSide":"left"},
-		{"id":"cb6bacaa174603de","fromNode":"9a66ebaf2a54604d","fromSide":"right","toNode":"eb2f49a575a497d0","toSide":"left"}
+		{"id":"cb6bacaa174603de","fromNode":"9a66ebaf2a54604d","fromSide":"right","toNode":"eb2f49a575a497d0","toSide":"left"},
+		{"id":"f82f728d3a15a92f","fromNode":"eb2f49a575a497d0","fromSide":"right","toNode":"6712a4f3b84327f4","toSide":"left","label":"Đánh, chà, làm bóng (răng, giày, gương).\n\n歯を / 靴を / 鏡を + 磨く"}
 	]
 }

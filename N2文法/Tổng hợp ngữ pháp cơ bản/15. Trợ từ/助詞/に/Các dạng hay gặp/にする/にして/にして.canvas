@@ -1,1 +1,13 @@
-{}
+{
+	"nodes":[
+		{"id":"ea6fd53ef9db2893","type":"file","file":"Chữa đề/Learning_Profile/Grammar/にして.md","x":-79,"y":-147,"width":400,"height":400},
+		{"id":"a59f45160290c3b0","type":"text","text":"にして","x":-760,"y":-260,"width":250,"height":60},
+		{"id":"05b74fdacf5d5c7e","type":"file","file":"Chữa đề/Learning_Profile/Grammar/にしては.md","x":707,"y":-600,"width":295,"height":68},
+		{"id":"86f03c64ffbe6476","type":"file","file":"Chữa đề/Learning_Profile/Adverb/にしても.md","x":855,"y":520,"width":334,"height":111}
+	],
+	"edges":[
+		{"id":"2937b0b6ad94c1b4","fromNode":"a59f45160290c3b0","fromSide":"right","toNode":"ea6fd53ef9db2893","toSide":"left","color":"4","label":"Ngay cả/Dù là... (nhấn mạnh vị thế/tư cách cao quý hoặc hiếm có)."},
+		{"id":"3bca6a5fe3dc7d45","fromNode":"ea6fd53ef9db2893","fromSide":"right","toNode":"05b74fdacf5d5c7e","toSide":"left","label":"Dù là... nhưng / So với... thì... (đánh giá trái với kỳ vọng hay tiêu chuẩn thông thường)."},
+		{"id":"a3716a546f58d0d1","fromNode":"ea6fd53ef9db2893","fromSide":"right","toNode":"86f03c64ffbe6476","toSide":"left","label":"Dùng để bày tỏ cảm xúc, đánh giá mạnh mẽ của người nói sau khi đã thừa nhận một sự thật ở vế trước."}
+	]
+}

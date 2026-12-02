@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "345554d59386f686",
+        "id": "7b132b7f54bb4de6",
         "type": "tabs",
         "children": [
           {
-            "id": "7fe9d689dbe7bae8",
+            "id": "22f6219ad5de64cc",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/6. Phân Tích Từ vựng và Kanji.md",
+                "file": "Chữa đề/２０２６年/１２月２０２６年/Week1/02122026/5. Phân Tích đọc hiểu ngữ pháp.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "6. Phân Tích Từ vựng và Kanji"
+              "title": "5. Phân Tích đọc hiểu ngữ pháp"
             }
           }
         ],
@@ -56,7 +56,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "のことだから",
+                "query": "によって",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -115,7 +115,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 389.5
+    "width": 389.5,
+    "collapsed": true
   },
   "right": {
     "id": "11a6c8ee99a7e6af",
@@ -208,37 +209,48 @@
       "decks:Decks": false
     }
   },
-  "active": "7fe9d689dbe7bae8",
+  "active": "22f6219ad5de64cc",
   "lastOpenFiles": [
     "Chữa đề/Prompt/Prompt chữa từ vựng/Prompt_Gen_DB3.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/6. Phân Tích Từ vựng và Kanji.md",
-    "Chữa đề/２０２６年/１２月２０２６年/Week1/01122026/8. Phân Tích 011220261-16-17.pdf.md",
-    "Chữa đề/Learning_Profile/Grammar/AではなくB.md",
-    "Chữa đề/Learning_Profile/FixedExpression/うさぎ小屋.md",
-    "Chữa đề/Learning_Profile/CompoundVerb/見送る.md",
-    "Chữa đề/Learning_Profile/Collocation/ガソリン代.md",
-    "Chữa đề/Learning_Profile/Collocation/地方色.md",
-    "Chữa đề/Learning_Profile/Collocation/両政府.md",
-    "Chữa đề/Learning_Profile/Kanji/損害.md",
-    "Chữa đề/Learning_Profile/FixedExpression/恩恵を被る.md",
-    "Chữa đề/Learning_Profile/Vocabulary/探る.md",
-    "Chữa đề/Learning_Profile/Vocabulary/被る.md",
-    "Chữa đề/Learning_Profile/Kanji/演技.md",
-    "Chữa đề/Learning_Profile/Kanji/港.md",
-    "Chữa đề/Learning_Profile/Kanji/状況.md",
-    "Chữa đề/２０２６年/１２月２０２６年/Week1/01122026/7. Phân Tích 011220261-14-15.pdf.md",
-    "Chữa đề/２０２６年/１２月２０２６年/Week1/01122026/6. Phân Tích 011220261-12-13.pdf.md",
-    "Chữa đề/２０２６年/１２月２０２６年/Week1/01122026/5. Phân Tích 011220261-10-11.pdf.md",
+    "Chữa đề/２０２６年/１２月２０２６年/Week1/02122026/5. Phân Tích đọc hiểu ngữ pháp.md",
+    "Chữa đề/２０２６年/１２月２０２６年/Week1/02122026/4. Phân Tích 02120261-8-9.pdf.md",
+    "Chữa đề/２０２６年/１２月２０２６年/Week1/02122026/3. Phân Tích 02120261-4-5.pdf.md",
     "Chữa đề/Prompt/Prompt chữa từ vựng/Prompt_Gen_DB2.md",
-    "Chữa đề/２０２６年/１２月２０２６年/Week1/01122026/4. Phân Tích 011220261-8-9.pdf.md",
-    "Chữa đề/２０２６年/１２月２０２６年/Week1/01122026/3. Phân Tích 011220261-6-7.pdf.md",
-    "Chữa đề/２０２６年/１２月２０２６年/Week1/01122026/1. Phân Tích Đề thi trắc nghiệm đọc Kanj.md",
-    "Chữa đề/２０２６年/１２月２０２６年/Week1/01122026/2. Phân Tích 011220261-4-5.pdf.md",
+    "Chữa đề/２０２６年/１２月２０２６年/Week1/02122026/2. Phân Tích 02120261-6-7.pdf.md",
+    "Chữa đề/２０２６年/１２月２０２６年/Week1/02122026/1. Phân Tích 02120261-2-3.pdf.md",
+    "Chữa đề/２０２６年/１２月２０２６年/Week1/02122026/0. Note.md",
+    "Chữa đề/Learning_Profile/Conjunction/けれども.md",
+    "N2文法/Tổng hợp ngữ pháp cơ bản/15. Trợ từ/助詞/に/Các dạng hay gặp/にする/にして/にして.canvas",
+    "N2文法/Tổng hợp ngữ pháp cơ bản/15. Trợ từ/助詞/に/Các dạng hay gặp/にする/にして/にしては.canvas",
+    "N2文法/Tổng hợp ngữ pháp cơ bản/15. Trợ từ/助詞/に/Các dạng hay gặp/にする/にして/にしても.canvas",
+    "N2文法/Tổng hợp ngữ pháp cơ bản/15. Trợ từ/助詞/に/Các dạng hay gặp/にかけては/にかけては.canvas",
+    "N2文法/Tổng hợp ngữ pháp cơ bản/15. Trợ từ/助詞/に/Các dạng hay gặp/おまけに/おまけに.canvas",
+    "Chữa đề/Learning_Profile/Conjunction/おまけに.md",
+    "Chữa đề/２０２６年/０１月２０２６年/Week5/30012026/11. Phân Tích Ngữ pháp N3.md",
+    "Chữa đề/Learning_Profile/Adverb/にしても.md",
+    "Chữa đề/２０２６年/０２月２０２６年/Week4/25022026/2. Phân Tích TỪ NỐI_BÀI 2.md",
+    "Chữa đề/Learning_Profile/Grammar/にしては.md",
+    "Chữa đề/２０２６年/１１月２０２６年/Week2/09112026/1. Phân Tích N2_KIỂM TRA KIẾN THỨC NGỮ PHÁP_BÀI 12.md",
+    "Chữa đề/Learning_Profile/Grammar/にして.md",
+    "Chữa đề/２０２６年/０７月２０２６年/Week1/04072026/3. Phân Tích 0407261-15-20.pdf.md",
+    "Chữa đề/Learning_Profile/Grammar/〜ながらも.md",
+    "Chữa đề/２０２６年/１０月２０２６年/Week4/25102026/10. Phân Tích THAOLEJP_N2_TEST ĐỊNH KỲ LẦN 5_NGỮ PHÁP 251020263-9-11.pdf.md",
+    "Chữa đề/２０２６年/０５月２０２６年/Week5/29052026/9. Phân Tích Đánh giá chiều cao cầu thủ bóng rổ & Thời gian nở hoa của thực vật.md",
+    "N2文法/さえ・より/さえ/さえ.canvas",
+    "Chữa đề/Learning_Profile/Adverb/しばしば.md",
+    "Chữa đề/Learning_Profile/Adverb/極めて.md",
+    "Chữa đề/２０２６年/１１月２０２６年/Week4/27112026/12. Phân Tích 250 cụm từ gần nghĩa.md",
+    "Chữa đề/Learning_Profile/Vocabulary/一生懸命.md",
+    "Chữa đề/Learning_Profile/Conjunction/しかも.md",
+    "N2文法/こと・もの/こと/ことか/～ことか.canvas",
+    "N2文法/くらい・ほど・いくら/ほど/Vるほど.canvas",
+    "N2文法/くらい・ほど・いくら/ほど/ほど.canvas",
+    "N2文法/くらい・ほど・いくら/ほど/～ば～ほど.canvas",
+    "Chữa đề/Learning_Profile/Grammar/〜によるところが大きい.md",
+    "Chữa đề/２０２６年/１２月２０２６年/Week1/02122026",
     "Chữa đề/２０２６年/１２月２０２６年/Week1/01122026",
     "Chữa đề/２０２６年/１２月２０２６年/Week1",
     "Chữa đề/２０２６年/１２月２０２６年",
-    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/Bino chém tiếng Anh/1. Kỹ năng khó nhất trong tiếng Anh là Listening.md",
-    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/Ánh sensei/Đề - ko đáp án/5..md",
     "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/Ánh sensei/Đề - ko đáp án",
     "Pasted image 20261130194439.png",
     "Pasted image 20261130194435.png",
@@ -253,18 +265,7 @@
     "Pasted image 20261130193840.png",
     "Pasted image 20261130193833.png",
     "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec/VuQuangDung",
-    "N2文法/さえ・より/より/より.canvas",
-    "N2漢字/Bộ thủ/Hay gặp/Q/Qua　「戈」/或 - Hoặc/域 - Vực.canvas",
-    "N2漢字/Bộ thủ/Hay gặp/N/Nhật　「日」/昇 - Thăng.canvas",
-    "N2文法/Tổng hợp ngữ pháp cơ bản/3. Phó từ/Bảng phó từ hay gặp/さ/さっぱり.canvas",
-    "N2漢字/Bộ thủ/Ít gặp/M/Mục　「目」/更 - Canh/便 - Tiện.canvas",
-    "N2漢字/Bộ thủ/Hay gặp/V/Vi　「韋 」/衛 - Vệ.canvas",
     "Chữa đề/２０２６年/１１月２０２６年/Week4/29112026/Note",
-    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec",
-    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026",
-    "N2漢字/Bộ thủ/Bộ ghép hay gặp/C/Cát　「吉」/喜 - Hỉ.canvas",
-    "N2漢字/Bộ thủ/Hay gặp/D/Dương　「羊 (⺶) 」/様 - Dạng.canvas",
-    "N2漢字/Bộ thủ/Hay gặp/T/Túc　「足 (⻊) 」/捉 - Tróc.canvas",
-    "N2文法/さえ・より/さえ/さえば.canvas"
+    "Chữa đề/２０２６年/１１月２０２６年/Week5/30112026/Spec"
   ]
 }

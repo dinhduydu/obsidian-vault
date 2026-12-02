@@ -3,11 +3,16 @@
 		{"id":"fb33342f40410445","type":"text","text":"ところに","x":-350,"y":28,"width":250,"height":60},
 		{"id":"3b4174e1a8455249","type":"file","file":"N2文法/Vた・Vて・Vます・Vば・Vよう/Vて/Vて.canvas","x":-280,"y":-340,"width":190,"height":100},
 		{"id":"c34db1925d84337e","type":"text","text":"Vている＋ところに","x":120,"y":-160,"width":250,"height":60},
-		{"id":"4832fcd8623e4a24","type":"text","text":"Vた＋ところに","x":140,"y":260,"width":250,"height":60}
+		{"id":"4832fcd8623e4a24","type":"text","text":"Vた＋ところに","x":140,"y":260,"width":250,"height":60},
+		{"id":"e46a8200224ad480","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜ところによると.md","x":1500,"y":227,"width":261,"height":125},
+		{"id":"62f3904317703f1f","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜ところに.md","x":940,"y":-172,"width":224,"height":85}
 	],
 	"edges":[
 		{"id":"cdd747a47017c6d9","fromNode":"fb33342f40410445","fromSide":"right","toNode":"c34db1925d84337e","toSide":"left","color":"3"},
 		{"id":"e2bb18ca77403d97","fromNode":"fb33342f40410445","fromSide":"right","toNode":"4832fcd8623e4a24","toSide":"left","color":"3","label":"Vた＋ところに"},
-		{"id":"a560ea572bf3cce3","fromNode":"3b4174e1a8455249","fromSide":"right","toNode":"c34db1925d84337e","toSide":"left","color":"3","label":"Vている＋ところに"}
+		{"id":"a560ea572bf3cce3","fromNode":"3b4174e1a8455249","fromSide":"right","toNode":"c34db1925d84337e","toSide":"left","color":"3","label":"Vている＋ところに"},
+		{"id":"8f02c533652d630b","fromNode":"4832fcd8623e4a24","fromSide":"right","toNode":"62f3904317703f1f","toSide":"left","color":"4","label":"Đúng vào lúc... / Ngay vào thời điểm... (Just as / Right at the moment when).\n\nV-ている / V-た / V-る + ところに "},
+		{"id":"2ca6f673cf0f9e0e","fromNode":"62f3904317703f1f","fromSide":"right","toNode":"e46a8200224ad480","toSide":"left","color":"6","label":"Theo như... / Căn cứ theo... (truyền đạt lại thông tin nghe được từ một nguồn tin tức/người khác, vế sau thường đi với 〜そうだ, 〜らしい, 〜とのことだ, 〜ようだ)."},
+		{"id":"442f1a25ccb9a6ee","fromNode":"c34db1925d84337e","fromSide":"right","toNode":"62f3904317703f1f","toSide":"left","color":"4"}
 	]
 }
