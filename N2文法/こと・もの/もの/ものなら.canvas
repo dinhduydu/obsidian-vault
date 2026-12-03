@@ -2,18 +2,20 @@
 	"nodes":[
 		{"id":"542d85c27d357a4f","type":"group","x":-1325,"y":-903,"width":1365,"height":943,"color":"5","label":"ものなら"},
 		{"id":"e335ea5430f5a871","type":"file","file":"N2文法/こと・もの/もの/もの.canvas","x":-2859,"y":-986,"width":159,"height":123},
-		{"id":"df3a01d50570b8d4","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜しようものなら.md","x":1540,"y":-100,"width":306,"height":204},
-		{"id":"d69aa0da4c2e3048","type":"text","text":"Khát vọng viển vông","x":1060,"y":-1020,"width":250,"height":60},
-		{"id":"6a99a90f7a4ed6d4","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜ようものなら.md","x":1760,"y":-780,"width":310,"height":192},
-		{"id":"cca2d43464555e51","type":"text","text":"うちの犬は、外です小士でも音が**しようものなら**、すごい勢いで吠える。","x":2040,"y":104,"width":640,"height":73},
-		{"id":"11997656f25bebcd","type":"text","text":"Đưa ra thách thức","x":1055,"y":-1600,"width":250,"height":60},
 		{"id":"00bacd2b0c161ee8","type":"text","text":"Vようものなら","x":1000,"y":-460,"width":250,"height":60},
 		{"id":"8ff4cbdddd3ea206","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜ものなら.md","x":-2120,"y":-1140,"width":302,"height":154},
 		{"id":"a93e06e0a4ce53d4","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜なら.md","x":-2920,"y":-1560,"width":260,"height":160},
 		{"id":"57b4ddff94efe159","type":"file","file":"Pasted image 20260407221951.png","x":-1305,"y":-370,"width":260,"height":260},
 		{"id":"b900caeeff66d64a","type":"file","file":"Pasted image 20260410083432.png","x":-785,"y":-883,"width":560,"height":306},
 		{"id":"819905beecaf612a","type":"file","file":"N2文法/Vた・Vて・Vます・Vば・Vよう/V可能/V可能.canvas","x":320,"y":-1240,"width":205,"height":120},
-		{"id":"271b4ef61de6aa45","type":"file","file":"N2文法/Vた・Vて・Vます・Vば・Vよう/Vよう.canvas","x":423,"y":-900,"width":200,"height":180}
+		{"id":"271b4ef61de6aa45","type":"file","file":"N2文法/Vた・Vて・Vます・Vば・Vよう/Vよう.canvas","x":423,"y":-900,"width":200,"height":180},
+		{"id":"7b9c27be6f23ffc7","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜というものなら.md","x":-1305,"y":-1520,"width":400,"height":160},
+		{"id":"11997656f25bebcd","type":"text","text":"Đưa ra thách thức","x":1055,"y":-1600,"width":250,"height":60},
+		{"id":"df3a01d50570b8d4","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜しようものなら.md","x":1540,"y":-100,"width":306,"height":204},
+		{"id":"d69aa0da4c2e3048","type":"text","text":"Khát vọng viển vông","x":1060,"y":-1020,"width":250,"height":60},
+		{"id":"6a99a90f7a4ed6d4","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜ようものなら.md","x":1760,"y":-780,"width":310,"height":192},
+		{"id":"cca2d43464555e51","type":"text","text":"うちの犬は、外です小士でも音が**しようものなら**、すごい勢いで吠える。","x":2040,"y":104,"width":640,"height":73},
+		{"id":"7694920a9100c46a","x":-1700,"y":-2020,"width":250,"height":60,"type":"text","text":"Nếu A thì kết quả B xấu"}
 	],
 	"edges":[
 		{"id":"0e33bbda9de7df76","fromNode":"b900caeeff66d64a","fromSide":"bottom","toNode":"57b4ddff94efe159","toSide":"top","label":"ものなら"},
@@ -27,6 +29,7 @@
 		{"id":"3f19d0967eab2e4f","fromNode":"00bacd2b0c161ee8","fromSide":"right","toNode":"df3a01d50570b8d4","toSide":"left","color":"4","label":"Nếu lỡ làm gì đó thì... (kết quả khủng khiếp)."},
 		{"id":"4746aadcb2fa7d82","fromNode":"8ff4cbdddd3ea206","fromSide":"right","toNode":"542d85c27d357a4f","toSide":"left","color":"4"},
 		{"id":"17665220d3e4567b","fromNode":"a93e06e0a4ce53d4","fromSide":"right","toNode":"8ff4cbdddd3ea206","toSide":"left","color":"5","label":"Nếu là... / Trong trường hợp... (Đưa ra giả định hoặc giới hạn phạm vi)."},
-		{"id":"ba4c5eb6a3ad5d4e","fromNode":"e335ea5430f5a871","fromSide":"right","toNode":"8ff4cbdddd3ea206","toSide":"left","color":"5"}
+		{"id":"ba4c5eb6a3ad5d4e","fromNode":"e335ea5430f5a871","fromSide":"right","toNode":"8ff4cbdddd3ea206","toSide":"left","color":"5"},
+		{"id":"f33c8dc1bb43b315","fromNode":"8ff4cbdddd3ea206","fromSide":"right","toNode":"7b9c27be6f23ffc7","toSide":"left","color":"6"}
 	]
 }

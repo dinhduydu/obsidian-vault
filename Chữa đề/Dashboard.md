@@ -2,10 +2,10 @@
 
 ## 🎯 Overall
 
-- Total Reviews: 2054
-- Total Knowledge Items: 12819
-- Correct: 12767
-- Wrong: 14343
+- Total Reviews: 2064
+- Total Knowledge Items: 12835
+- Correct: 12828
+- Wrong: 14384
 - Accuracy: 47.1%
 
 ## 🚨 Review Queue
@@ -19,6 +19,7 @@
 - [[〜からといって]] | Grammar| Score: 137| Wrong: 26
 - [[したがって]] | Conjunction| Score: 130| Wrong: 23
 - [[〜に違いない]] | Grammar| Score: 130| Wrong: 23
+- [[〜ものの]] | Grammar| Score: 125| Wrong: 22
 - [[〜ざるを得ない]] | Grammar| Score: 125| Wrong: 25
 - [[〜とは限らない]] | Grammar| Score: 120| Wrong: 24
 - [[しかし]] | Conjunction| Score: 120| Wrong: 24
@@ -29,7 +30,6 @@
 - [[〜ようがない]] | Grammar| Score: 110| Wrong: 22
 - [[〜どころではない]] | Grammar| Score: 105| Wrong: 18
 - [[〜に対して]] | Grammar| Score: 105| Wrong: 18
-- [[この]] | Demonstratives| Score: 105| Wrong: 21
 
 ## 🔥 Top Weak Points
 
@@ -45,29 +45,29 @@
 - [[しかし]] (Conjunction) Wrong: 24
 - [[したがって]] (Conjunction) Wrong: 23
 - [[〜に違いない]] (Grammar) Wrong: 23
+- [[〜ものの]] (Grammar) Wrong: 22
 - [[〜ようがない]] (Grammar) Wrong: 22
 - [[この]] (Demonstratives) Wrong: 21
 - [[〜かねない]] (Grammar) Wrong: 21
 - [[〜に限って]] (Grammar) Wrong: 21
-- [[〜ものの]] (Grammar) Wrong: 20
+- [[〜ものだ]] (Grammar) Wrong: 20
 - [[〜ようとする]] (Grammar) Wrong: 20
-- [[〜ものだ]] (Grammar) Wrong: 19
 - [[〜がち]] (Grammar) Wrong: 19
 
 ## 📈 Category Statistics
 
-- Adverb: 48.8% (Correct 1272 / Wrong 1334)
-- Collocation: 46.6% (Correct 868 / Wrong 995)
-- CompoundVerb: 47.1% (Correct 675 / Wrong 758)
-- Conjunction: 46.1% (Correct 377 / Wrong 440)
-- Demonstratives: 54.3% (Correct 300 / Wrong 252)
-- FixedExpression: 48.2% (Correct 770 / Wrong 829)
-- Grammar: 45.0% (Correct 3108 / Wrong 3805)
-- Kanji: 47.7% (Correct 826 / Wrong 906)
-- Katakana: 53.9% (Correct 670 / Wrong 573)
-- Keigo: 49.0% (Correct 237 / Wrong 247)
+- Adverb: 48.8% (Correct 1279 / Wrong 1340)
+- Collocation: 46.6% (Correct 865 / Wrong 992)
+- CompoundVerb: 47.1% (Correct 678 / Wrong 763)
+- Conjunction: 46.1% (Correct 380 / Wrong 444)
+- Demonstratives: 54.5% (Correct 303 / Wrong 253)
+- FixedExpression: 48.2% (Correct 772 / Wrong 830)
+- Grammar: 45.1% (Correct 3135 / Wrong 3817)
+- Kanji: 47.6% (Correct 821 / Wrong 904)
+- Katakana: 53.9% (Correct 674 / Wrong 577)
+- Keigo: 49.0% (Correct 238 / Wrong 248)
 - Reading: 30.8% (Correct 314 / Wrong 704)
-- Vocabulary: 48.9% (Correct 3350 / Wrong 3500)
+- Vocabulary: 49.0% (Correct 3369 / Wrong 3512)
 
 ## 📚 Top Grammar
 
@@ -76,11 +76,11 @@
 - [[〜にほかならない]] (Score: 140)
 - [[〜からといって]] (Score: 137)
 - [[〜に違いない]] (Score: 130)
+- [[〜ものの]] (Score: 125)
 - [[〜ざるを得ない]] (Score: 125)
 - [[〜とは限らない]] (Score: 120)
 - [[〜かねない]] (Score: 120)
 - [[〜に限って]] (Score: 120)
-- [[〜ようとする]] (Score: 115)
 
 ## 📚 Top Vocabulary
 
@@ -154,11 +154,11 @@
 - [[最もよいもの]] (Score: 55)
 - [[〜はもちろん]] (Score: 50)
 - [[〜そうにない]] (Score: 45)
+- [[お忙しいところを]] (Score: 40)
+- [[恐れ入りますが]] (Score: 40)
 - [[〜として]] (Score: 40)
 - [[気がする]] (Score: 40)
-- [[お忙しいところを]] (Score: 35)
 - [[〜を目的として]] (Score: 35)
-- [[手入れをする]] (Score: 35)
 
 ## 📚 Top Collocation
 
@@ -237,13 +237,13 @@
 - [[8. Phân Tích 011220261-16-17.pdf]]
 - [[1. Phân Tích 02120261-2-3.pdf]]
 - [[2. Phân Tích 02120261-6-7.pdf]]
+- [[24. Phân Tích ngữ pháp giả định nhượng bộ mang kết quả tiêu cực]]
+- [[25. Phân Tích 021220263-6-7.pdf]]
+- [[26. Phân Tích liên kết mệnh đề với phó từ, liên từ độc lập ところで.]]
+- [[27. Phân Tích 021220263-8-10.pdf]]
+- [[28. Phân Tích xác định thứ tự của cụm từ khiêm nhường]]
+- [[29. Phân Tích 021220264-1-2.pdf]]
 - [[3. Phân Tích 02120261-4-5.pdf]]
-- [[4. Phân Tích 02120261-8-9.pdf]]
-- [[5. Phân Tích đọc hiểu ngữ pháp]]
-- [[10. Phân Tích Từ vựng, Hậu tố & Tiền tố ghép Kanji trình độ JLPT N3]]
-- [[11. Phân Tích 301120262-3-4.pdf]]
-- [[12. Phân Tích 301120264-2-3.pdf]]
-- [[13. Phân Tích Từ vựng, Trạng từ và Katakana trình độ JLPT N3]]
-- [[14. Phân Tích 301120262-5.pdf]]
-- [[15. Phân Tích 301120264-4-5.pdf]]
-- [[16. Phân Tích Từ vựng, Trạng từ và Ngữ pháp trình độ JLPT N3]]
+- [[30. Phân Tích phân biệt hai cấu trúc cảm thán quan trọng của N2]]
+- [[31. Phân Tích cấu trúc khuyên bảo, phê phán đạo đức]]
+- [[32. Phân Tích ngữ pháp chỉ nguyên nhân cá nhân dẫn tới kết quả ngoài ý muốn]]
