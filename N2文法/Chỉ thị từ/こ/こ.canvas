@@ -8,7 +8,7 @@
 		{"id":"94699733fd17e682","type":"text","text":"`指示代名詞「こうした」 ＋ 名詞`.","x":671,"y":-1080,"width":289,"height":60},
 		{"id":"5910fc050238a1f9","type":"file","file":"Chữa đề/Learning_Profile/Demonstratives/こんな.md","x":800,"y":169,"width":370,"height":149},
 		{"id":"6ff7e30f25052ae0","type":"file","file":"Chữa đề/Learning_Profile/Demonstratives/こんなに.md","x":1420,"y":182,"width":344,"height":123},
-		{"id":"edf7768f1bcaa33a","x":100,"y":318,"width":289,"height":177,"type":"file","file":"N2文法/復習/こ/これ.canvas"}
+		{"id":"edf7768f1bcaa33a","x":100,"y":318,"width":289,"height":177,"type":"file","file":"N2文法/Chỉ thị từ/こ/これ.canvas"}
 	],
 	"edges":[
 		{"id":"9d2d840985e0f837","fromNode":"1f4836f50b7c6607","fromSide":"bottom","toNode":"edf7768f1bcaa33a","toSide":"top","label":"これ → cái này"},

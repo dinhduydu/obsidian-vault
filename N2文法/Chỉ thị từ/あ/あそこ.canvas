@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"fbf9e7b77a7ddf8b","type":"text","text":"あそこ","x":-179,"y":-67,"width":250,"height":60},
+		{"id":"8cb849088e0a787d","type":"file","file":"Chữa đề/Learning_Profile/Demonstratives/あそこ.md","x":320,"y":140,"width":312,"height":120}
+	],
+	"edges":[
+		{"id":"04a96f470bd713da","fromNode":"fbf9e7b77a7ddf8b","fromSide":"right","toNode":"8cb849088e0a787d","toSide":"left","label":"Đằng kia, chỗ kia (over there - vị trí xa cả người nói và người nghe)."}
+	]
+}

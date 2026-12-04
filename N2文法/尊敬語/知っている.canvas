@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"a952327471a28138","type":"text","text":"ご存知です","x":-281,"y":-113,"width":250,"height":60},
+		{"id":"0b42da26cc5cadd5","type":"text","text":"ご存知（N)のはずだ","x":465,"y":-113,"width":250,"height":60},
+		{"id":"eb81c3f41b415c70","type":"text","text":"知っている","x":-720,"y":-113,"width":250,"height":60},
+		{"id":"c849e4e53b5ef763","type":"text","text":"存じます","x":-281,"y":60,"width":250,"height":60}
+	],
+	"edges":[
+		{"id":"47325ba72604a490","fromNode":"eb81c3f41b415c70","fromSide":"right","toNode":"a952327471a28138","toSide":"left","label":"TK"},
+		{"id":"5e96d64b72e4f219","fromNode":"eb81c3f41b415c70","fromSide":"right","toNode":"c849e4e53b5ef763","toSide":"left","label":"KN"},
+		{"id":"3ff1ab41fe8ccc0e","fromNode":"a952327471a28138","fromSide":"right","toNode":"0b42da26cc5cadd5","toSide":"left","label":"ご存知ご存知（N)のはずだ"}
+	]
+}

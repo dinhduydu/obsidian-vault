@@ -1,0 +1,11 @@
+{
+	"nodes":[
+		{"id":"d786079c5a5e424d","x":-152,"y":-23,"width":250,"height":60,"type":"text","text":"Nhóm あ"},
+		{"id":"08fcd76d49e2a788","x":242,"y":-260,"width":278,"height":100,"type":"text","text":"Chỉ những sự vật, sự việc xa người nói lẫn người nghe\n"},
+		{"id":"250b5f99f324a16d","x":242,"y":-53,"width":278,"height":120,"type":"text","text":"Và cả 2 cùng nhìn thấy hoặc việc mà cả người nói và người nghe đều biết"}
+	],
+	"edges":[
+		{"id":"9e705f54e2d58bfe","fromNode":"d786079c5a5e424d","fromSide":"right","toNode":"08fcd76d49e2a788","toSide":"left"},
+		{"id":"498ebd27485f6b8a","fromNode":"d786079c5a5e424d","fromSide":"right","toNode":"250b5f99f324a16d","toSide":"left"}
+	]
+}

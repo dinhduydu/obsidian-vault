@@ -7,7 +7,7 @@
 		{"id":"b10b4372d295bd3d","type":"file","file":"Pasted image 20261124171023.png","x":1360,"y":840,"width":400,"height":90},
 		{"id":"38582b4f641b3b97","x":2160,"y":635,"width":280,"height":143,"type":"file","file":"N2文法/Vた・Vて・Vます・Vば・Vよう/V可能/V可能.canvas"},
 		{"id":"c5892f5fb68d8500","x":2580,"y":613,"width":281,"height":187,"type":"file","file":"N2文法/そう・よう/そう/そうにない.canvas"},
-		{"id":"3596b739ac6b9c79","type":"file","file":"N2文法/復習/ど/どう/どうも.canvas","x":700,"y":1100,"width":255,"height":193}
+		{"id":"3596b739ac6b9c79","type":"file","file":"N2文法/Chỉ thị từ/ど/どう/どうも.canvas","x":700,"y":1100,"width":255,"height":193}
 	],
 	"edges":[
 		{"id":"e476a1e5c5470d02","fromNode":"ac0531e938539737","fromSide":"right","toNode":"432a78e019165bc5","toSide":"left","color":"5","label":"（II) Hoàn toàn không thể..., Dù thế nào cũng không thể... (cannot possibly...)."},

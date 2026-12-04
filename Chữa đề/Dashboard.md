@@ -2,11 +2,11 @@
 
 ## 🎯 Overall
 
-- Total Reviews: 2076
-- Total Knowledge Items: 12900
-- Correct: 12912
-- Wrong: 14473
-- Accuracy: 47.1%
+- Total Reviews: 2080
+- Total Knowledge Items: 12910
+- Correct: 12995
+- Wrong: 14503
+- Accuracy: 47.3%
 
 ## 🚨 Review Queue
 
@@ -20,10 +20,10 @@
 - [[したがって]] | Conjunction| Score: 130| Wrong: 23
 - [[〜に違いない]] | Grammar| Score: 130| Wrong: 23
 - [[〜ものの]] | Grammar| Score: 125| Wrong: 22
+- [[〜かねない]] | Grammar| Score: 125| Wrong: 22
 - [[〜ざるを得ない]] | Grammar| Score: 125| Wrong: 25
 - [[〜とは限らない]] | Grammar| Score: 120| Wrong: 24
 - [[しかし]] | Conjunction| Score: 120| Wrong: 24
-- [[〜かねない]] | Grammar| Score: 120| Wrong: 21
 - [[〜に限って]] | Grammar| Score: 120| Wrong: 21
 - [[〜ようとする]] | Grammar| Score: 115| Wrong: 20
 - [[〜さえ〜ば]] | Grammar| Score: 110| Wrong: 19
@@ -46,9 +46,9 @@
 - [[したがって]] (Conjunction) Wrong: 23
 - [[〜に違いない]] (Grammar) Wrong: 23
 - [[〜ものの]] (Grammar) Wrong: 22
+- [[〜かねない]] (Grammar) Wrong: 22
 - [[この]] (Demonstratives) Wrong: 22
 - [[〜ようがない]] (Grammar) Wrong: 22
-- [[〜かねない]] (Grammar) Wrong: 21
 - [[〜に限って]] (Grammar) Wrong: 21
 - [[〜ものだ]] (Grammar) Wrong: 20
 - [[〜ようとする]] (Grammar) Wrong: 20
@@ -58,16 +58,16 @@
 
 - Adverb: 48.8% (Correct 1281 / Wrong 1343)
 - Collocation: 46.6% (Correct 874 / Wrong 1002)
-- CompoundVerb: 47.2% (Correct 683 / Wrong 765)
-- Conjunction: 46.3% (Correct 384 / Wrong 445)
-- Demonstratives: 54.6% (Correct 307 / Wrong 255)
-- FixedExpression: 48.3% (Correct 777 / Wrong 832)
-- Grammar: 45.1% (Correct 3149 / Wrong 3831)
+- CompoundVerb: 47.3% (Correct 686 / Wrong 765)
+- Conjunction: 47.9% (Correct 419 / Wrong 456)
+- Demonstratives: 55.2% (Correct 305 / Wrong 248)
+- FixedExpression: 48.4% (Correct 777 / Wrong 827)
+- Grammar: 45.2% (Correct 3189 / Wrong 3860)
 - Kanji: 47.9% (Correct 862 / Wrong 937)
-- Katakana: 53.9% (Correct 678 / Wrong 581)
-- Keigo: 49.1% (Correct 241 / Wrong 250)
+- Katakana: 54.0% (Correct 681 / Wrong 581)
+- Keigo: 49.4% (Correct 245 / Wrong 251)
 - Reading: 30.9% (Correct 316 / Wrong 707)
-- Vocabulary: 48.8% (Correct 3360 / Wrong 3525)
+- Vocabulary: 48.8% (Correct 3360 / Wrong 3526)
 
 ## 📚 Top Grammar
 
@@ -77,9 +77,9 @@
 - [[〜からといって]] (Score: 137)
 - [[〜に違いない]] (Score: 130)
 - [[〜ものの]] (Score: 125)
+- [[〜かねない]] (Score: 125)
 - [[〜ざるを得ない]] (Score: 125)
 - [[〜とは限らない]] (Score: 120)
-- [[〜かねない]] (Score: 120)
 - [[〜に限って]] (Score: 120)
 
 ## 📚 Top Vocabulary
@@ -153,12 +153,12 @@
 - [[ため息をつく]] (Score: 57)
 - [[最もよいもの]] (Score: 55)
 - [[〜はもちろん]] (Score: 50)
-- [[〜そうにない]] (Score: 45)
 - [[お忙しいところを]] (Score: 40)
 - [[恐れ入りますが]] (Score: 40)
 - [[〜として]] (Score: 40)
 - [[気がする]] (Score: 40)
 - [[〜を目的として]] (Score: 35)
+- [[手入れをする]] (Score: 35)
 
 ## 📚 Top Collocation
 
@@ -191,13 +191,13 @@
 - [[したがって]] (Score: 130)
 - [[しかし]] (Score: 120)
 - [[つまり]] (Score: 90)
-- [[あるいは]] (Score: 72)
 - [[ただし]] (Score: 70)
-- [[そこで]] (Score: 65)
+- [[あるいは]] (Score: 65)
+- [[だが]] (Score: 62)
 - [[なぜなら]] (Score: 60)
 - [[とはいえ]] (Score: 57)
+- [[すると]] (Score: 55)
 - [[それどころか]] (Score: 55)
-- [[それで]] (Score: 55)
 
 ## 📚 Top Keigo
 
@@ -205,7 +205,7 @@
 - [[いらっしゃる]] (Score: 50)
 - [[おっしゃる]] (Score: 47)
 - [[ご覧になる（ごらんになる）]] (Score: 40)
-- [[お〜になる]] (Score: 35)
+- [[お〜になる]] (Score: 37)
 - [[おいでいただく]] (Score: 35)
 - [[いたす]] (Score: 35)
 - [[お見えになる]] (Score: 35)
@@ -223,7 +223,7 @@
 - [[あの]] (Score: 55)
 - [[これ]] (Score: 40)
 - [[こんな]] (Score: 35)
-- [[それが]] (Score: 35)
+- [[あんな]] (Score: 30)
 
 ## 📅 Recent Reviews
 
