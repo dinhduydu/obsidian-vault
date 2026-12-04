@@ -1,15 +1,27 @@
 {
 	"nodes":[
 		{"id":"362e1933059576c1","type":"text","text":"客 - Khách","x":-450,"y":-120,"width":130,"height":60},
-		{"id":"8615dbceba50db88","type":"text","text":"- **Trán** (ひたい)\n- **Số tiền, khoản tiền** (金額, 総額...)\n- **Khung tranh, khung ảnh**","x":99,"y":-179,"width":331,"height":118},
 		{"id":"4303bb326fc5b56c","type":"text","text":"額 - Ngạch","x":-209,"y":-1,"width":191,"height":60},
 		{"id":"9474d20b0eb16c76","type":"text","text":"- 額に汗をかく: đổ mồ hôi trên trán\n- 金額（きんがく）: số tiền\n- 総額（そうがく）: tổng số tiền\n- 額縁（がくぶち）: khung tranh","x":122,"y":52,"width":328,"height":127},
-		{"id":"a306e8e9f63a0ef1","x":-565,"y":52,"width":180,"height":202,"type":"file","file":"N2漢字/Bộ thủ/Hay gặp/H/Hiệt　「頁 」/Hiệt　「頁 」.canvas"}
+		{"id":"a306e8e9f63a0ef1","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/H/Hiệt　「頁 」/Hiệt　「頁 」.canvas","x":-565,"y":52,"width":180,"height":202},
+		{"id":"7bcf14a8d759bc9e","x":-272,"y":760,"width":318,"height":126,"type":"file","file":"Chữa đề/Learning_Profile/Kanji/額.md"},
+		{"id":"0116a912e3094442","x":680,"y":-47,"width":369,"height":106,"type":"file","file":"Chữa đề/Learning_Profile/Vocabulary/金額.md"},
+		{"id":"bd9208ff758f8d61","x":680,"y":226,"width":320,"height":57,"type":"file","file":"Chữa đề/Learning_Profile/Vocabulary/価額.md"},
+		{"id":"ba242b92c0eeb9cf","x":1200,"y":-122,"width":323,"height":151,"type":"file","file":"Chữa đề/Learning_Profile/Collocation/金額に応じて.md"},
+		{"id":"0df8a5182faeb5a1","x":680,"y":-472,"width":327,"height":117,"type":"file","file":"Chữa đề/Learning_Profile/Collocation/額に汗をかく.md"},
+		{"id":"8615dbceba50db88","type":"text","text":"- **Trán** (ひたい)\n- **Số tiền, khoản tiền** (金額, 総額...)\n- **Khung tranh, khung ảnh**","x":140,"y":-680,"width":331,"height":118},
+		{"id":"416d4c7488663dca","x":1200,"y":162,"width":340,"height":128,"type":"file","file":"Chữa đề/Learning_Profile/Collocation/金額に相当する.md"}
 	],
 	"edges":[
 		{"id":"b402ae62f8172cba","fromNode":"362e1933059576c1","fromSide":"right","toNode":"4303bb326fc5b56c","toSide":"left","label":"biểu âm"},
 		{"id":"117ce0e1f3b322be","fromNode":"4303bb326fc5b56c","fromSide":"right","toNode":"8615dbceba50db88","toSide":"left"},
 		{"id":"2077890fea9292b9","fromNode":"4303bb326fc5b56c","fromSide":"right","toNode":"9474d20b0eb16c76","toSide":"left"},
-		{"id":"c45c1260dd71b371","fromNode":"a306e8e9f63a0ef1","fromSide":"right","toNode":"4303bb326fc5b56c","toSide":"left"}
+		{"id":"c45c1260dd71b371","fromNode":"a306e8e9f63a0ef1","fromSide":"right","toNode":"4303bb326fc5b56c","toSide":"left"},
+		{"id":"31ce16fdb4703822","fromNode":"4303bb326fc5b56c","fromSide":"bottom","toNode":"7bcf14a8d759bc9e","toSide":"top","color":"4"},
+		{"id":"2af164e612585532","fromNode":"9474d20b0eb16c76","fromSide":"right","toNode":"0116a912e3094442","toSide":"left"},
+		{"id":"81e8bf07884f7335","fromNode":"9474d20b0eb16c76","fromSide":"right","toNode":"bd9208ff758f8d61","toSide":"left"},
+		{"id":"495040d039c2bcb9","fromNode":"0116a912e3094442","fromSide":"right","toNode":"ba242b92c0eeb9cf","toSide":"left"},
+		{"id":"269f20fd395ab329","fromNode":"8615dbceba50db88","fromSide":"right","toNode":"0df8a5182faeb5a1","toSide":"left"},
+		{"id":"f8328a5fde34e355","fromNode":"0116a912e3094442","fromSide":"right","toNode":"416d4c7488663dca","toSide":"left"}
 	]
 }

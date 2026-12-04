@@ -2,10 +2,10 @@
 
 ## 🎯 Overall
 
-- Total Reviews: 2064
-- Total Knowledge Items: 12835
-- Correct: 12828
-- Wrong: 14384
+- Total Reviews: 2076
+- Total Knowledge Items: 12900
+- Correct: 12912
+- Wrong: 14473
 - Accuracy: 47.1%
 
 ## 🚨 Review Queue
@@ -26,10 +26,10 @@
 - [[〜かねない]] | Grammar| Score: 120| Wrong: 21
 - [[〜に限って]] | Grammar| Score: 120| Wrong: 21
 - [[〜ようとする]] | Grammar| Score: 115| Wrong: 20
+- [[〜さえ〜ば]] | Grammar| Score: 110| Wrong: 19
+- [[この]] | Demonstratives| Score: 110| Wrong: 22
 - [[〜につれて]] | Grammar| Score: 110| Wrong: 19
 - [[〜ようがない]] | Grammar| Score: 110| Wrong: 22
-- [[〜どころではない]] | Grammar| Score: 105| Wrong: 18
-- [[〜に対して]] | Grammar| Score: 105| Wrong: 18
 
 ## 🔥 Top Weak Points
 
@@ -46,28 +46,28 @@
 - [[したがって]] (Conjunction) Wrong: 23
 - [[〜に違いない]] (Grammar) Wrong: 23
 - [[〜ものの]] (Grammar) Wrong: 22
+- [[この]] (Demonstratives) Wrong: 22
 - [[〜ようがない]] (Grammar) Wrong: 22
-- [[この]] (Demonstratives) Wrong: 21
 - [[〜かねない]] (Grammar) Wrong: 21
 - [[〜に限って]] (Grammar) Wrong: 21
 - [[〜ものだ]] (Grammar) Wrong: 20
 - [[〜ようとする]] (Grammar) Wrong: 20
-- [[〜がち]] (Grammar) Wrong: 19
+- [[〜さえ〜ば]] (Grammar) Wrong: 19
 
 ## 📈 Category Statistics
 
-- Adverb: 48.8% (Correct 1279 / Wrong 1340)
-- Collocation: 46.6% (Correct 865 / Wrong 992)
-- CompoundVerb: 47.1% (Correct 678 / Wrong 763)
-- Conjunction: 46.1% (Correct 380 / Wrong 444)
-- Demonstratives: 54.5% (Correct 303 / Wrong 253)
-- FixedExpression: 48.2% (Correct 772 / Wrong 830)
-- Grammar: 45.1% (Correct 3135 / Wrong 3817)
-- Kanji: 47.6% (Correct 821 / Wrong 904)
-- Katakana: 53.9% (Correct 674 / Wrong 577)
-- Keigo: 49.0% (Correct 238 / Wrong 248)
-- Reading: 30.8% (Correct 314 / Wrong 704)
-- Vocabulary: 49.0% (Correct 3369 / Wrong 3512)
+- Adverb: 48.8% (Correct 1281 / Wrong 1343)
+- Collocation: 46.6% (Correct 874 / Wrong 1002)
+- CompoundVerb: 47.2% (Correct 683 / Wrong 765)
+- Conjunction: 46.3% (Correct 384 / Wrong 445)
+- Demonstratives: 54.6% (Correct 307 / Wrong 255)
+- FixedExpression: 48.3% (Correct 777 / Wrong 832)
+- Grammar: 45.1% (Correct 3149 / Wrong 3831)
+- Kanji: 47.9% (Correct 862 / Wrong 937)
+- Katakana: 53.9% (Correct 678 / Wrong 581)
+- Keigo: 49.1% (Correct 241 / Wrong 250)
+- Reading: 30.9% (Correct 316 / Wrong 707)
+- Vocabulary: 48.8% (Correct 3360 / Wrong 3525)
 
 ## 📚 Top Grammar
 
@@ -111,6 +111,7 @@
 ## 📚 Top Katakana
 
 - [[インターネット]] (Score: 60)
+- [[マイペース]] (Score: 55)
 - [[タイミング]] (Score: 50)
 - [[アメリカ]] (Score: 45)
 - [[テクニック]] (Score: 45)
@@ -119,7 +120,6 @@
 - [[ボランティア]] (Score: 40)
 - [[バランス]] (Score: 40)
 - [[アピール]] (Score: 35)
-- [[プラン]] (Score: 35)
 
 ## 📚 Top Reading
 
@@ -127,8 +127,8 @@
 - [[文法文脈接続]] (Score: 150)
 - [[Cấu trúc dồn sao (並べ替え問題)]] (Score: 105)
 - [[筆者の主張の読み取り]] (Score: 70)
+- [[筆者の主張の把握]] (Score: 60)
 - [[即時応答]] (Score: 60)
-- [[筆者の主張の把握]] (Score: 57)
 - [[類義語の文脈置換]] (Score: 55)
 - [[筆者の考え]] (Score: 50)
 - [[同音異義語の文脈判断]] (Score: 50)
@@ -143,9 +143,9 @@
 - [[作り直す]] (Score: 40)
 - [[長引く]] (Score: 40)
 - [[言い表す]] (Score: 35)
+- [[受け入れる]] (Score: 35)
 - [[引き返す]] (Score: 35)
 - [[引き止める]] (Score: 35)
-- [[受け止める]] (Score: 35)
 
 ## 📚 Top FixedExpression
 
@@ -195,9 +195,9 @@
 - [[ただし]] (Score: 70)
 - [[そこで]] (Score: 65)
 - [[なぜなら]] (Score: 60)
+- [[とはいえ]] (Score: 57)
 - [[それどころか]] (Score: 55)
 - [[それで]] (Score: 55)
-- [[〜とともに]] (Score: 55)
 
 ## 📚 Top Keigo
 
@@ -214,11 +214,11 @@
 
 ## 📚 Top Demonstratives
 
-- [[この]] (Score: 105)
+- [[この]] (Score: 110)
 - [[その]] (Score: 80)
 - [[あんなに]] (Score: 75)
-- [[それ]] (Score: 57)
 - [[そんな]] (Score: 57)
+- [[それ]] (Score: 55)
 - [[あれこれ]] (Score: 55)
 - [[あの]] (Score: 55)
 - [[これ]] (Score: 40)
