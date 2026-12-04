@@ -1,0 +1,17 @@
+{
+	"nodes":[
+		{"id":"ec0cfec02c8c099c","type":"file","file":"N2文法/ところ・どころ/ところ/V　＋　ところ/Vたところ.canvas","x":180,"y":95,"width":308,"height":125},
+		{"id":"6ce6cdba7a5e5cfd","type":"file","file":"Chữa đề/Learning_Profile/Grammar/～たところ.md","x":720,"y":-102,"width":265,"height":164},
+		{"id":"1e9f50cc7e9ffcc7","type":"file","file":"N2文法/ところ・どころ/ところ/ところ.canvas","x":-398,"y":-280,"width":239,"height":120},
+		{"id":"9fc2af2229b7b331","type":"file","file":"N2文法/Vた・Vて・Vます・Vば・Vよう/Vた/Vた.canvas","x":-380,"y":240,"width":239,"height":109},
+		{"id":"b4a9445abdae91f5","x":-442,"y":520,"width":301,"height":120,"type":"file","file":"Chữa đề/Learning_Profile/Grammar/～ている.md"},
+		{"id":"c39034bf3a3e375f","x":-378,"y":724,"width":250,"height":60,"type":"text","text":"Vる"}
+	],
+	"edges":[
+		{"id":"d060c76dd32829f2","fromNode":"1e9f50cc7e9ffcc7","fromSide":"right","toNode":"ec0cfec02c8c099c","toSide":"left","label":"Nhấn mạnh hành động hoặc sự việc nào đó diễn ra tại một thời điểm"},
+		{"id":"186f8ff9903f2cae","fromNode":"9fc2af2229b7b331","fromSide":"right","toNode":"ec0cfec02c8c099c","toSide":"left"},
+		{"id":"f014576111cbb75d","fromNode":"ec0cfec02c8c099c","fromSide":"right","toNode":"6ce6cdba7a5e5cfd","toSide":"left","color":"4","label":"Cấu trúc diễn tả kết quả sau khi thực hiện một hành động."},
+		{"id":"ddbffcb16fd5ebf2","fromNode":"b4a9445abdae91f5","fromSide":"right","toNode":"ec0cfec02c8c099c","toSide":"left"},
+		{"id":"79115be3508e9058","fromNode":"c39034bf3a3e375f","fromSide":"right","toNode":"ec0cfec02c8c099c","toSide":"left"}
+	]
+}

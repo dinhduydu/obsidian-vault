@@ -1,0 +1,17 @@
+{
+	"nodes":[
+		{"id":"97391186d27861c6","type":"text","text":"Vたことがある","x":-118,"y":-36,"width":250,"height":60},
+		{"id":"1195886b90315172","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜ことがある.md","x":-780,"y":-380,"width":348,"height":114},
+		{"id":"892b32bf20de5fec","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜たことがある.md","x":340,"y":-220,"width":308,"height":84},
+		{"id":"11d11f8df2a5576c","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜選ばれたことがある.md","x":880,"y":-560,"width":322,"height":179},
+		{"id":"8b1f366c5544fa97","type":"file","file":"Chữa đề/Learning_Profile/Collocation/相談したいことがある.md","x":-185,"y":-640,"width":317,"height":159},
+		{"id":"78ab95c10b4b662d","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜たことがあるだけで.md","x":340,"y":100,"width":317,"height":102}
+	],
+	"edges":[
+		{"id":"e26cc1c2e29ec7ab","fromNode":"1195886b90315172","fromSide":"right","toNode":"97391186d27861c6","toSide":"left"},
+		{"id":"883675fc8f846e91","fromNode":"97391186d27861c6","fromSide":"right","toNode":"892b32bf20de5fec","toSide":"left"},
+		{"id":"fe4bf1726b296adc","fromNode":"892b32bf20de5fec","fromSide":"right","toNode":"11d11f8df2a5576c","toSide":"left"},
+		{"id":"e5b66025cf7a74d1","fromNode":"1195886b90315172","fromSide":"right","toNode":"8b1f366c5544fa97","toSide":"left"},
+		{"id":"a6b1a106ea54d5ec","fromNode":"97391186d27861c6","fromSide":"right","toNode":"78ab95c10b4b662d","toSide":"left","label":"Chỉ mới dừng lại ở việc từng... (Giới hạn mức độ trải nghiệm nhẹ) (Only having the experience of)."}
+	]
+}

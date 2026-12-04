@@ -1,0 +1,15 @@
+{
+	"nodes":[
+		{"id":"7506111e5c6dd94a","type":"file","file":"Chữa đề/Learning_Profile/Conjunction/そこで.md","x":360,"y":-320,"width":355,"height":75},
+		{"id":"35f0b7f6d7379da6","type":"file","file":"Chữa đề/Learning_Profile/Demonstratives/そこまで.md","x":379,"y":-90,"width":317,"height":88},
+		{"id":"a1581b94ff60f922","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜そこなう.md","x":379,"y":180,"width":400,"height":116},
+		{"id":"9a5e571ba2acef36","type":"text","text":"そこ","x":-700,"y":-275,"width":250,"height":60},
+		{"id":"bc5637bba50c711a","type":"file","file":"Chữa đề/Learning_Profile/Demonstratives/そこ（指示代名詞）.md","x":-300,"y":-100,"width":339,"height":109}
+	],
+	"edges":[
+		{"id":"9aeecfe120a6fb7b","fromNode":"bc5637bba50c711a","fromSide":"right","toNode":"7506111e5c6dd94a","toSide":"left"},
+		{"id":"2b3b8717918c7bc4","fromNode":"bc5637bba50c711a","fromSide":"right","toNode":"35f0b7f6d7379da6","toSide":"left","label":"Đến mức đó / Đến thế (Chỉ mức độ cao của lời nói hoặc hành động)."},
+		{"id":"42d34b86e240e9b9","fromNode":"bc5637bba50c711a","fromSide":"right","toNode":"a1581b94ff60f922","toSide":"left","label":"Bỏ lỡ, suýt chút nữa thì..., thực hiện thất bại hành động do sơ suất."},
+		{"id":"46c9cfd1b37e0aea","fromNode":"9a5e571ba2acef36","fromSide":"right","toNode":"bc5637bba50c711a","toSide":"left"}
+	]
+}

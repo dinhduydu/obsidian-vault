@@ -11,8 +11,8 @@
 		{"id":"f71336f3484ee34d","type":"text","text":"do A then do B","x":1140,"y":-74,"width":250,"height":60},
 		{"id":"678edde220289337","type":"text","text":"「N４」Vた","x":1361,"y":565,"width":250,"height":60},
 		{"id":"10de499c3edb6476","type":"text","text":"VたN","x":1880,"y":565,"width":250,"height":60},
-		{"id":"eb2d708e81ab177b","type":"file","file":"N2文法/Vた・Vて・Vます・Vば・Vよう/Vた/Vたあげく.canvas","x":-860,"y":-680,"width":265,"height":168},
-		{"id":"9960eb4fb5aa31da","type":"file","file":"N2文法/Vた・Vて・Vます・Vば・Vよう/Vた/Vたとたん.canvas","x":-380,"y":-918,"width":246,"height":128},
+		{"id":"eb2d708e81ab177b","type":"file","file":"N2文法/Vた・Vて・Vます・Vば・Vよう/Vた/N2/Vたあげく.canvas","x":-860,"y":-680,"width":265,"height":168},
+		{"id":"9960eb4fb5aa31da","type":"file","file":"N2文法/Vた・Vて・Vます・Vば・Vよう/Vた/N3/Vたとたん.canvas","x":-380,"y":-918,"width":246,"height":128},
 		{"id":"04eddd31fc605a28","type":"file","file":"Pasted image 20260410085015.png","x":-840,"y":-157,"width":399,"height":228}
 	],
 	"edges":[

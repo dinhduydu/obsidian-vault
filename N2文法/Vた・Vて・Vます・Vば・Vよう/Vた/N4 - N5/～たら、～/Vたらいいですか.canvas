@@ -1,0 +1,7 @@
+{
+	"nodes":[
+		{"id":"ed8afe1c547bd7cd","x":-125,"y":-30,"width":250,"height":60,"type":"text","text":"Vたらいいですか"},
+		{"id":"99f1afe8a0bd3488","x":-115,"y":-38,"width":250,"height":60,"type":"text","text":""}
+	],
+	"edges":[]
+}

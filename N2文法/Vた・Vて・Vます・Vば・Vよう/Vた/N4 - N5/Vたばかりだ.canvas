@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"d013eafc265e6da8","x":-135,"y":-46,"width":250,"height":60,"type":"text","text":"Vたばかりだ"},
+		{"id":"0da6afea924ca647","x":-740,"y":-360,"width":338,"height":71,"type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜ばかりだ.md"},
+		{"id":"29f2deb30608670c","x":480,"y":220,"width":271,"height":83,"type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜たばかり.md"},
+		{"id":"539d0dd5b5a965f7","x":1020,"y":480,"width":331,"height":82,"type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜たばかりだ.md"}
+	],
+	"edges":[
+		{"id":"c071e3b5a7e210e0","fromNode":"0da6afea924ca647","fromSide":"right","toNode":"d013eafc265e6da8","toSide":"left"},
+		{"id":"03f6428dfd016552","fromNode":"d013eafc265e6da8","fromSide":"right","toNode":"29f2deb30608670c","toSide":"left"},
+		{"id":"7d4c6a3034a7fdf0","fromNode":"29f2deb30608670c","fromSide":"right","toNode":"539d0dd5b5a965f7","toSide":"left"}
+	]
+}

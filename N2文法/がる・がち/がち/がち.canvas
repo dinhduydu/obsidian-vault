@@ -2,7 +2,7 @@
 	"nodes":[
 		{"id":"70776a0f044d484e","type":"text","text":"がち","x":340,"y":-305,"width":250,"height":60},
 		{"id":"3e6e8a1e6bf1fa3c","type":"text","text":"っぽい","x":920,"y":-305,"width":250,"height":60},
-		{"id":"bc484be2d491fd14","type":"file","file":"N2文法/Vた・Vて・Vます・Vば・Vよう/Vます.canvas","x":20,"y":-860,"width":400,"height":400},
+		{"id":"bc484be2d491fd14","type":"file","file":"N2文法/Vた・Vて・Vます・Vば・Vよう/Vます/Vます.canvas","x":20,"y":-860,"width":400,"height":400},
 		{"id":"3fe0abf6cb5d4945","type":"text","text":"Biểu thị tính chất gây cảm giác A","x":1032,"y":-551,"width":250,"height":60},
 		{"id":"38da63e56aeb82e7","type":"text","text":"Có khuynh hướng A","x":1400,"y":-480,"width":250,"height":60},
 		{"id":"772557804b925c54","type":"text","text":"Không dùng với ý tích cực","x":1459,"y":-297,"width":250,"height":60},

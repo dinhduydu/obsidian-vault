@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"da273ad4cf2b4d94","type":"text","text":"Vていただけませんか","x":-44,"y":-49,"width":250,"height":60},
+		{"id":"a89cbca98a020f09","type":"file","file":"N2文法/Vた・Vて・Vます・Vば・Vよう/Vて/N4 - N5/N（が）私に～Vてくれます/Vてください.canvas","x":-740,"y":-500,"width":385,"height":165}
+	],
+	"edges":[
+		{"id":"c5072169d2e5befe","fromNode":"a89cbca98a020f09","fromSide":"right","toNode":"da273ad4cf2b4d94","toSide":"left","label":"Lịch sự hơn của Vてください\n\n\n\nDiễn tả một lời đề nghị hay yêu cầu ai đó làm gì giúp mình"}
+	]
+}

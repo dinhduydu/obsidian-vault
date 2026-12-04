@@ -1,0 +1,19 @@
+{
+	"nodes":[
+		{"id":"61421d680a732dde","type":"text","text":"Biểu thị ý hay làm A, dễ trở nên A","x":-105,"y":-223,"width":250,"height":60},
+		{"id":"f49ff25489d2e0dd","type":"text","text":"Vますがち","x":-481,"y":-239,"width":250,"height":60},
+		{"id":"509571bda1282301","type":"text","text":"Dùng cho những chuyện không tốt","x":-52,"y":-448,"width":250,"height":60},
+		{"id":"37341d7c54f44fe1","type":"text","text":"Vますがち\nNがち","x":-782,"y":-54,"width":180,"height":75},
+		{"id":"ebe7b94a6bd39d13","type":"text","text":"～がちのN\n～がちだ。","x":-998,"y":-330,"width":250,"height":60},
+		{"id":"8cc428e5fd139276","type":"file","file":"Pasted image 20260412212530.png","x":-402,"y":261,"width":400,"height":187},
+		{"id":"f646e33c9cb83f21","type":"file","file":"Pasted image 20260412211459.png","x":598,"y":45,"width":400,"height":216}
+	],
+	"edges":[
+		{"id":"954bfc3979aadbc3","fromNode":"f49ff25489d2e0dd","fromSide":"right","toNode":"61421d680a732dde","toSide":"left"},
+		{"id":"ec1d25fe56db52bc","fromNode":"f49ff25489d2e0dd","fromSide":"right","toNode":"509571bda1282301","toSide":"left"},
+		{"id":"b05288f1cede844b","fromNode":"f49ff25489d2e0dd","fromSide":"left","toNode":"37341d7c54f44fe1","toSide":"top"},
+		{"id":"908af61cf3c1a364","fromNode":"f49ff25489d2e0dd","fromSide":"left","toNode":"ebe7b94a6bd39d13","toSide":"right"},
+		{"id":"4b223c91a9e9e031","fromNode":"8cc428e5fd139276","fromSide":"top","toNode":"f49ff25489d2e0dd","toSide":"bottom","label":"Vますがち"},
+		{"id":"72d2cc839d9a2f14","fromNode":"f646e33c9cb83f21","fromSide":"left","toNode":"8cc428e5fd139276","toSide":"top","label":"Vますがち"}
+	]
+}

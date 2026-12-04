@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"3f13933aa3401dd4","type":"text","text":"V１たら、V2ておきます","x":-79,"y":-44,"width":250,"height":60},
+		{"id":"f4d616c77203c497","x":-600,"y":-260,"width":285,"height":80,"type":"file","file":"N2文法/Vた・Vて・Vます・Vば・Vよう/Vて/N4 - N5/Vておきます/Vておきます.canvas"}
+	],
+	"edges":[
+		{"id":"d69e71dc028c0a9b","fromNode":"f4d616c77203c497","fromSide":"right","toNode":"3f13933aa3401dd4","toSide":"left"}
+	]
+}

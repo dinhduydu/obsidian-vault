@@ -1,0 +1,11 @@
+{
+	"nodes":[
+		{"id":"012328cd4ca6a995","type":"text","text":"そ","x":-326,"y":-270,"width":250,"height":60},
+		{"id":"141c8391f00d0108","x":35,"y":-510,"width":385,"height":110,"type":"text","text":"Chỉ những vật, việc gần người nghe hơn người nói hoặc nằm ở vị trí xa hơn một chút so với người nói lẫn người nghe"},
+		{"id":"428c291f9589c7f2","x":40,"y":-160,"width":375,"height":96,"type":"text","text":"Việc mà chỉ một bên người nói hoặc người nghe biết đến"}
+	],
+	"edges":[
+		{"id":"328dbd20891c9ca6","fromNode":"012328cd4ca6a995","fromSide":"right","toNode":"141c8391f00d0108","toSide":"left"},
+		{"id":"7ad6e28031156c22","fromNode":"012328cd4ca6a995","fromSide":"right","toNode":"428c291f9589c7f2","toSide":"left"}
+	]
+}

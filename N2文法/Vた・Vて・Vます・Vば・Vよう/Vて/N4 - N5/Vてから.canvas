@@ -1,0 +1,25 @@
+{
+	"nodes":[
+		{"id":"114ac39cedeef2d1","x":-122,"y":-54,"width":250,"height":60,"type":"text","text":"Vてから"},
+		{"id":"a0f681a19807c8ba","x":320,"y":-360,"width":378,"height":141,"type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜てからに.md"},
+		{"id":"a868265b8fe79fb9","x":320,"y":-54,"width":361,"height":85,"type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜てからでは.md"},
+		{"id":"dbde34fbe97c81f5","x":332,"y":160,"width":337,"height":129,"type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜てからにする.md"},
+		{"id":"f5240b4352301820","x":320,"y":420,"width":432,"height":130,"type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜てからでないと.md"},
+		{"id":"849fc820e1dddbe5","x":920,"y":-116,"width":408,"height":124,"type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜てからじゃないと.md"},
+		{"id":"ae2a8892f91c3457","x":-580,"y":320,"width":328,"height":50,"type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜てからというもの.md"},
+		{"id":"81704affd2aa0720","x":960,"y":485,"width":380,"height":198,"type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜てからでなければ.md"},
+		{"id":"d08df4633942f4a9","x":1000,"y":300,"width":340,"height":94,"type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜てからでないと／〜てからでなければ.md"},
+		{"id":"3b99a11283096bdd","x":880,"y":-560,"width":400,"height":220,"type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜てからに (Sau khi_Một khi đã).md"}
+	],
+	"edges":[
+		{"id":"8837a26baa700d0c","fromNode":"114ac39cedeef2d1","fromSide":"right","toNode":"a0f681a19807c8ba","toSide":"left"},
+		{"id":"735188eabece54f6","fromNode":"114ac39cedeef2d1","fromSide":"right","toNode":"a868265b8fe79fb9","toSide":"left"},
+		{"id":"506938b196c4e058","fromNode":"114ac39cedeef2d1","fromSide":"right","toNode":"dbde34fbe97c81f5","toSide":"left"},
+		{"id":"0f30368fbfc2215c","fromNode":"114ac39cedeef2d1","fromSide":"right","toNode":"f5240b4352301820","toSide":"left"},
+		{"id":"3f60b63a9ce1d8d6","fromNode":"a868265b8fe79fb9","fromSide":"right","toNode":"849fc820e1dddbe5","toSide":"left"},
+		{"id":"39a5ac414f8d4635","fromNode":"114ac39cedeef2d1","fromSide":"left","toNode":"ae2a8892f91c3457","toSide":"right"},
+		{"id":"f552915cfb6a679c","fromNode":"f5240b4352301820","fromSide":"right","toNode":"81704affd2aa0720","toSide":"left"},
+		{"id":"f10ea04ca9247259","fromNode":"f5240b4352301820","fromSide":"right","toNode":"d08df4633942f4a9","toSide":"left"},
+		{"id":"4b79e0f0863269d7","fromNode":"a0f681a19807c8ba","fromSide":"right","toNode":"3b99a11283096bdd","toSide":"left"}
+	]
+}

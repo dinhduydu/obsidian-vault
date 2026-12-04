@@ -1,14 +1,17 @@
 {
 	"nodes":[
-		{"id":"1f4836f50b7c6607","type":"text","text":"こ","x":119,"y":-64,"width":250,"height":60},
-		{"id":"f5752f7ced49ce0f","type":"file","file":"N2文法/Tổng hợp ngữ pháp cơ bản/15. Trợ từ/助詞/こそ.canvas","x":-769,"y":-336,"width":400,"height":400},
 		{"id":"6113be3763a4f93c","type":"file","file":"Chữa đề/Learning_Profile/Adverb/こう.md","x":660,"y":-700,"width":261,"height":143},
 		{"id":"858077fc93eb13ce","type":"file","file":"Chữa đề/Learning_Profile/Demonstratives/こうした.md","x":1120,"y":-980,"width":263,"height":101},
 		{"id":"f542233a0ae91cb1","type":"file","file":"Chữa đề/Learning_Profile/Conjunction/こうして.md","x":1140,"y":-557,"width":328,"height":126},
 		{"id":"94699733fd17e682","type":"text","text":"`指示代名詞「こうした」 ＋ 名詞`.","x":671,"y":-1080,"width":289,"height":60},
 		{"id":"5910fc050238a1f9","type":"file","file":"Chữa đề/Learning_Profile/Demonstratives/こんな.md","x":800,"y":169,"width":370,"height":149},
 		{"id":"6ff7e30f25052ae0","type":"file","file":"Chữa đề/Learning_Profile/Demonstratives/こんなに.md","x":1420,"y":182,"width":344,"height":123},
-		{"id":"edf7768f1bcaa33a","x":100,"y":318,"width":289,"height":177,"type":"file","file":"N2文法/Chỉ thị từ/こ/これ.canvas"}
+		{"id":"edf7768f1bcaa33a","type":"file","file":"N2文法/Tổng hợp ngữ pháp cơ bản/9. Từ chỉ định/Chỉ thị từ/こ/これ.canvas","x":100,"y":318,"width":289,"height":177},
+		{"id":"1f4836f50b7c6607","type":"text","text":"こ","x":119,"y":-64,"width":250,"height":60},
+		{"id":"f5752f7ced49ce0f","type":"file","file":"N2文法/Tổng hợp ngữ pháp cơ bản/15. Trợ từ/助詞/こそ.canvas","x":-835,"y":44,"width":400,"height":400},
+		{"id":"2e681f5aee7e0f01","type":"text","text":"Nhóm こ","x":-1040,"y":-760,"width":240,"height":60},
+		{"id":"49629148a7bf743e","x":-595,"y":-890,"width":315,"height":70,"type":"text","text":"Chỉ sự vật, sự việc gần cả người nói lẫn người nghe và cả 2 đều nhìn thấy"},
+		{"id":"3387e98c467652d2","x":-438,"y":-736,"width":250,"height":60,"type":"text","text":"Chỉ những sự vật của người nói"}
 	],
 	"edges":[
 		{"id":"9d2d840985e0f837","fromNode":"1f4836f50b7c6607","fromSide":"bottom","toNode":"edf7768f1bcaa33a","toSide":"top","label":"これ → cái này"},
@@ -18,6 +21,9 @@
 		{"id":"0c54f12b914cb3d5","fromNode":"94699733fd17e682","fromSide":"right","toNode":"858077fc93eb13ce","toSide":"left"},
 		{"id":"a55e4499d481dd89","fromNode":"1f4836f50b7c6607","fromSide":"right","toNode":"6113be3763a4f93c","toSide":"left","label":"こう＋V"},
 		{"id":"1c44c2080c0bfa7b","fromNode":"1f4836f50b7c6607","fromSide":"right","toNode":"5910fc050238a1f9","toSide":"left"},
-		{"id":"ef97824a9fbac9e5","fromNode":"5910fc050238a1f9","fromSide":"right","toNode":"6ff7e30f25052ae0","toSide":"left"}
+		{"id":"ef97824a9fbac9e5","fromNode":"5910fc050238a1f9","fromSide":"right","toNode":"6ff7e30f25052ae0","toSide":"left"},
+		{"id":"62a6af16f9eaa4d0","fromNode":"2e681f5aee7e0f01","fromSide":"right","toNode":"1f4836f50b7c6607","toSide":"left","color":"4"},
+		{"id":"66e26fa87858add1","fromNode":"2e681f5aee7e0f01","fromSide":"right","toNode":"49629148a7bf743e","toSide":"left"},
+		{"id":"1a0b82f028a849a0","fromNode":"2e681f5aee7e0f01","fromSide":"right","toNode":"3387e98c467652d2","toSide":"left"}
 	]
 }

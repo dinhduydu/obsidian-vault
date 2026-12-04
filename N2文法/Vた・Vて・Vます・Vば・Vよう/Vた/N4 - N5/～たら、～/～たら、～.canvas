@@ -1,0 +1,23 @@
+{
+	"nodes":[
+		{"id":"ed9010c38a8148ae","type":"text","text":"～たら、～","x":-133,"y":-57,"width":250,"height":60},
+		{"id":"ce1f0c53d57e99cd","type":"file","file":"Chữa đề/Learning_Profile/Conjunction/もし.md","x":-660,"y":-260,"width":285,"height":71},
+		{"id":"49fc3460b1ff241f","type":"text","text":"biểu thị điều kiện giả định","x":220,"y":-224,"width":250,"height":60},
+		{"id":"621c191d3eb2102a","type":"file","file":"Chữa đề/Learning_Profile/Grammar/～たら.md","x":400,"y":160,"width":308,"height":220},
+		{"id":"a0fef136e6a2bd9d","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜たら／ばいいか.md","x":1060,"y":-440,"width":306,"height":129},
+		{"id":"bd6f7e33e1e98f49","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜たら〜たで.md","x":1300,"y":520,"width":378,"height":170},
+		{"id":"0bb67e7e75592752","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜たらよかった.md","x":1350,"y":920,"width":328,"height":156},
+		{"id":"a69578925b2c38f3","type":"file","file":"Chữa đề/Learning_Profile/Conjunction/のに.md","x":800,"y":1100,"width":323,"height":139},
+		{"id":"2746ba87a29800a9","type":"file","file":"Chữa đề/Learning_Profile/Grammar/～たらどうか.md","x":1440,"y":-60,"width":305,"height":92}
+	],
+	"edges":[
+		{"id":"22c7f80736a17353","fromNode":"ce1f0c53d57e99cd","fromSide":"right","toNode":"ed9010c38a8148ae","toSide":"left","color":"3","label":"thường đi cùng với もし"},
+		{"id":"5ba9fb4c8a2c9099","fromNode":"ed9010c38a8148ae","fromSide":"right","toNode":"49fc3460b1ff241f","toSide":"left"},
+		{"id":"dfcc5a21d0621d10","fromNode":"ed9010c38a8148ae","fromSide":"right","toNode":"621c191d3eb2102a","toSide":"left","color":"4"},
+		{"id":"99a95eb62c8716b5","fromNode":"621c191d3eb2102a","fromSide":"right","toNode":"2746ba87a29800a9","toSide":"left","color":"6","label":"Thử làm... xem sao/Nên làm... thì hơn (lời khuyên)."},
+		{"id":"bf49cbb84fe0dddc","fromNode":"621c191d3eb2102a","fromSide":"right","toNode":"bd6f7e33e1e98f49","toSide":"left","color":"6","label":"Cho dù có... đi chăng nữa thì lại... / Sau khi đạt được... thì lại nảy sinh vấn đề hay ham muốn khác."},
+		{"id":"27f9144540e3c9b6","fromNode":"621c191d3eb2102a","fromSide":"right","toNode":"0bb67e7e75592752","toSide":"left","color":"6","label":"Giá mà... thì tốt biết mấy / Ước gì... (Biểu thị sự tiếc nuối về một điều không xảy ra trong quá khứ)."},
+		{"id":"41e42621b712f737","fromNode":"621c191d3eb2102a","fromSide":"right","toNode":"a0fef136e6a2bd9d","toSide":"left","color":"6","label":"Nên làm thế nào / Phải làm sao cho đúng (Mẫu câu hỏi xin lời khuyên hoặc phương hướng giải quyết khó khăn)."},
+		{"id":"9438808987edb4a2","fromNode":"a69578925b2c38f3","fromSide":"right","toNode":"0bb67e7e75592752","toSide":"left","color":"3"}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"nodes":[
+		{"id":"da6177a7a66f4214","type":"file","file":"Chữa đề/Learning_Profile/Conjunction/そうだ.md","x":980,"y":-153,"width":245,"height":94},
+		{"id":"825adb65d894c518","type":"file","file":"Chữa đề/Learning_Profile/Demonstratives/そうして.md","x":980,"y":56,"width":275,"height":177},
+		{"id":"120374303b0223d3","type":"file","file":"Chữa đề/Learning_Profile/Adverb/そういう.md","x":980,"y":420,"width":338,"height":111},
+		{"id":"5b1af92290c82a92","type":"file","file":"Chữa đề/Learning_Profile/Vocabulary/そうぞう.md","x":980,"y":-500,"width":340,"height":143},
+		{"id":"c82bbd7c5e6ddd48","type":"text","text":"そう","x":-400,"y":-417,"width":250,"height":60},
+		{"id":"1336b2208726e692","type":"file","file":"Chữa đề/Learning_Profile/Demonstratives/そう.md","x":340,"y":1,"width":318,"height":110},
+		{"id":"ae68e2892a263415","type":"file","file":"Chữa đề/Learning_Profile/Demonstratives/そう.md","x":340,"y":-1220,"width":318,"height":110},
+		{"id":"dbf28070abeec43c","type":"file","file":"Chữa đề/Learning_Profile/Adverb/そう〜ない.md","x":958,"y":-1520,"width":384,"height":190}
+	],
+	"edges":[
+		{"id":"8f4fe64ddfc4e056","fromNode":"c82bbd7c5e6ddd48","fromSide":"right","toNode":"1336b2208726e692","toSide":"left","label":"Như vậy, thế đó."},
+		{"id":"9caa0f2205220235","fromNode":"1336b2208726e692","fromSide":"right","toNode":"da6177a7a66f4214","toSide":"left"},
+		{"id":"e31d9b3f02c36e38","fromNode":"1336b2208726e692","fromSide":"right","toNode":"825adb65d894c518","toSide":"left"},
+		{"id":"b4934e4a3326ec55","fromNode":"1336b2208726e692","fromSide":"right","toNode":"120374303b0223d3","toSide":"left"},
+		{"id":"6d575f1692a9cebc","fromNode":"1336b2208726e692","fromSide":"right","toNode":"5b1af92290c82a92","toSide":"left"},
+		{"id":"5cbdc081f43c8d90","fromNode":"c82bbd7c5e6ddd48","fromSide":"right","toNode":"ae68e2892a263415","toSide":"left"},
+		{"id":"c691cfaf4a0fce4c","fromNode":"ae68e2892a263415","fromSide":"right","toNode":"dbf28070abeec43c","toSide":"left"}
+	]
+}

@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"d909d89adc10bcfe","type":"file","file":"Chữa đề/Learning_Profile/Grammar/Vておきます.md","x":-660,"y":-180,"width":440,"height":160},
+		{"id":"f77cb74ca0575b61","type":"text","text":"Vておきます","x":-1320,"y":-440,"width":250,"height":60},
+		{"id":"593078993e25222f","type":"file","file":"N2文法/Vた・Vて・Vます・Vば・Vよう/Vて/N4 - N5/Vておきます/V１たら、V2ておきます.canvas","x":20,"y":40,"width":459,"height":117},
+		{"id":"7d269eab60e07bb5","x":20,"y":-514,"width":404,"height":149,"type":"file","file":"N2文法/Vた・Vて・Vます・Vば・Vよう/Vて/N4 - N5/Vておきます/（そのまま）Vておきます.canvas"}
+	],
+	"edges":[
+		{"id":"a5a81fbac8af316f","fromNode":"f77cb74ca0575b61","fromSide":"right","toNode":"d909d89adc10bcfe","toSide":"left","label":"To do in advance, keep in a state (Làm sẵn, chuẩn bị trước, giữ nguyên)."},
+		{"id":"53824bbd6cc76c60","fromNode":"d909d89adc10bcfe","fromSide":"right","toNode":"593078993e25222f","toSide":"left","label":"Sau khi làm V1 thì cần làm V2"},
+		{"id":"1c4d1d695c79fc25","fromNode":"d909d89adc10bcfe","fromSide":"right","toNode":"7d269eab60e07bb5","toSide":"left"}
+	]
+}

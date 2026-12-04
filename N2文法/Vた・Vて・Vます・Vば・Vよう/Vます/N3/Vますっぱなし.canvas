@@ -1,0 +1,11 @@
+{
+	"nodes":[
+		{"id":"88ae49fc51c55908","type":"text","text":"Vますっぱなし","x":-670,"y":-30,"width":250,"height":60},
+		{"id":"9845a7b82eb70269","type":"text","text":"Vẫn là trạng thái A mà mãi ko thay đổi","x":-110,"y":-30,"width":250,"height":60},
+		{"id":"cccf5dc6b5e26fcd","type":"text","text":"Thể hiện đánh giá mang tính tiêu cực","x":420,"y":-30,"width":250,"height":60}
+	],
+	"edges":[
+		{"id":"6f5a2c1b270fe7fe","fromNode":"88ae49fc51c55908","fromSide":"right","toNode":"9845a7b82eb70269","toSide":"left","label":"Vますっぱなし"},
+		{"id":"2caf6e01baa2c3dc","fromNode":"9845a7b82eb70269","fromSide":"right","toNode":"cccf5dc6b5e26fcd","toSide":"left","label":"Vますっぱなし"}
+	]
+}

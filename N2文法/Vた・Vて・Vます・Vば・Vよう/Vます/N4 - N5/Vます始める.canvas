@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"f83a772ddf64059a","type":"text","text":"Vます始める","x":-367,"y":15,"width":250,"height":60},
+		{"id":"ed65373f7e228447","type":"text","text":"Dùng khi cho biết mình sẽ bắt đầu động tác hay hành vi","x":117,"y":-75,"width":283,"height":90}
+	],
+	"edges":[
+		{"id":"3c90e04912b78e42","fromNode":"f83a772ddf64059a","fromSide":"right","toNode":"ed65373f7e228447","toSide":"left","label":"Vます始める"}
+	]
+}

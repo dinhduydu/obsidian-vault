@@ -1,0 +1,11 @@
+{
+	"nodes":[
+		{"id":"020e253b6c08db53","type":"text","text":"ああ","x":-167,"y":-38,"width":250,"height":60},
+		{"id":"6c7216edeb1b282a","type":"file","file":"Chữa đề/Learning_Profile/Demonstratives/ああ.md","x":300,"y":200,"width":326,"height":60},
+		{"id":"45ec38c513be2bc9","type":"file","file":"Chữa đề/Learning_Profile/Demonstratives/ああいう.md","x":299,"y":-400,"width":327,"height":85}
+	],
+	"edges":[
+		{"id":"e1558df077021425","fromNode":"020e253b6c08db53","fromSide":"right","toNode":"6c7216edeb1b282a","toSide":"left","label":"Như thế đó, theo cách đó."},
+		{"id":"dd3b84462831db8e","fromNode":"020e253b6c08db53","fromSide":"right","toNode":"45ec38c513be2bc9","toSide":"left","label":"Kiểu như thế kia, loại như thế kia (chỉ đặc điểm/tính chất của người hoặc sự việc xa cả người nói lẫn người nghe)."}
+	]
+}

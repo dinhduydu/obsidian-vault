@@ -1,0 +1,17 @@
+{
+	"nodes":[
+		{"id":"0b8ef25e015a1512","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜ようになる.md","x":340,"y":140,"width":287,"height":68},
+		{"id":"0a0fe39cb99570c1","type":"text","text":"Vるようになります","x":-227,"y":-423,"width":250,"height":60},
+		{"id":"f36b2033220a1a94","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜ようになる.md","x":197,"y":-660,"width":287,"height":68},
+		{"id":"647231a87bf0f60a","type":"text","text":"Sẽ/ đã làm được V","x":-734,"y":-720,"width":250,"height":60},
+		{"id":"126841f2e7c77d96","type":"text","text":"V可能","x":-789,"y":-381,"width":250,"height":60},
+		{"id":"0f309d9f4273c6a5","type":"file","file":"Chữa đề/Learning_Profile/Grammar/〜ようになっている.md","x":1200,"y":360,"width":320,"height":127}
+	],
+	"edges":[
+		{"id":"f9c73ee1cc71f8ec","fromNode":"0a0fe39cb99570c1","fromSide":"right","toNode":"f36b2033220a1a94","toSide":"left","label":"Come to be able to, reach a point where / Trở nên có thể, dần dần làm được."},
+		{"id":"cc680291e5052c7f","fromNode":"0b8ef25e015a1512","fromSide":"right","toNode":"0f309d9f4273c6a5","toSide":"left","color":"1","label":"Được thiết kế để... / Cấu tạo để... (Be set up to / Be designed to)."},
+		{"id":"d8d5c64cee38da1f","fromNode":"0a0fe39cb99570c1","fromSide":"right","toNode":"0b8ef25e015a1512","toSide":"left","label":"Trở nên / Thay đổi trạng thái (Diễn tả sự biến đổi dần dần theo thời gian).\nDiễn tả thói quen mới mà trước đó không có"},
+		{"id":"b9e73edd4768493d","fromNode":"647231a87bf0f60a","fromSide":"right","toNode":"0a0fe39cb99570c1","toSide":"left","label":"Diễn tả sự biến đổi trạng thái từ không thể sang có thể làm được gì"},
+		{"id":"f36be4f670acef13","fromNode":"126841f2e7c77d96","fromSide":"right","toNode":"0a0fe39cb99570c1","toSide":"left","label":"Thể của động từ"}
+	]
+}
