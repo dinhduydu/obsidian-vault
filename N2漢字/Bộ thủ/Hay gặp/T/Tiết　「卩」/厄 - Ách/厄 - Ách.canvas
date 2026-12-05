@@ -3,11 +3,15 @@
 		{"id":"07145fbcd62ba794","type":"text","text":"厄 - Ách","x":-96,"y":-39,"width":250,"height":60},
 		{"id":"4cd72f0bd0b1552b","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/T/Tiết　「卩」/Tiết　「卩」.canvas","x":-480,"y":80,"width":183,"height":144},
 		{"id":"5e804a33daaf9245","type":"file","file":"N2漢字/Bộ thủ/Ít gặp/H/Hán (sườn núi)　「厂」/Hán (sườn núi)　「厂」.canvas","x":-507,"y":-360,"width":210,"height":181},
-		{"id":"5c8ce135b1702651","x":320,"y":-240,"width":313,"height":112,"type":"file","file":"Chữa đề/Learning_Profile/Vocabulary/厄介な.md"}
+		{"id":"5c8ce135b1702651","type":"file","file":"Chữa đề/Learning_Profile/Vocabulary/厄介な.md","x":320,"y":-240,"width":313,"height":112},
+		{"id":"f9fd08a7eadaf89f","type":"file","file":"Chữa đề/Learning_Profile/Vocabulary/やっかいな.md","x":820,"y":-440,"width":326,"height":108},
+		{"id":"809ef86e620d88cb","x":1340,"y":-580,"width":311,"height":112,"type":"file","file":"Chữa đề/Learning_Profile/Vocabulary/事件.md"}
 	],
 	"edges":[
 		{"id":"87fe9371d29c198f","fromNode":"4cd72f0bd0b1552b","fromSide":"right","toNode":"07145fbcd62ba794","toSide":"left"},
 		{"id":"adcaa0131243c7ad","fromNode":"5e804a33daaf9245","fromSide":"right","toNode":"07145fbcd62ba794","toSide":"left"},
-		{"id":"146b507b7f0578d6","fromNode":"07145fbcd62ba794","fromSide":"right","toNode":"5c8ce135b1702651","toSide":"left","label":"Phiền phức"}
+		{"id":"146b507b7f0578d6","fromNode":"07145fbcd62ba794","fromSide":"right","toNode":"5c8ce135b1702651","toSide":"left","label":"Phiền phức"},
+		{"id":"a8b2aa0365c2d0fa","fromNode":"5c8ce135b1702651","fromSide":"right","toNode":"f9fd08a7eadaf89f","toSide":"left","color":"4"},
+		{"id":"61bd75de29826eda","fromNode":"f9fd08a7eadaf89f","fromSide":"right","toNode":"809ef86e620d88cb","toSide":"left","color":"6"}
 	]
 }

@@ -1,13 +1,17 @@
 {
 	"nodes":[
-		{"id":"794b370db428b591","x":-111,"y":-7,"width":250,"height":60,"type":"text","text":"承 - Thừa"},
-		{"id":"399392017d5ed172","x":-540,"y":-51,"width":185,"height":149,"type":"file","file":"N2漢字/Bộ thủ/Hay gặp/T/Thuỷ/Thuỷ　「水」/Thuỷ　「水」.canvas"},
-		{"id":"561bfd6c413ea159","x":-522,"y":-280,"width":150,"height":146,"type":"file","file":"N2漢字/Bộ thủ/Ít gặp/T/Tam　「三」/Tam　「三」.canvas"},
-		{"id":"431aedb0893885f7","x":-355,"y":-520,"width":150,"height":173,"type":"file","file":"N2漢字/Bộ thủ/Thành phần cấu tạo chữ/Liễu　「了」/Liễu　「了」.canvas"}
+		{"id":"794b370db428b591","type":"text","text":"承 - Thừa","x":-111,"y":-7,"width":250,"height":60},
+		{"id":"399392017d5ed172","type":"file","file":"N2漢字/Bộ thủ/Hay gặp/T/Thuỷ/Thuỷ　「水」/Thuỷ　「水」.canvas","x":-540,"y":-51,"width":185,"height":149},
+		{"id":"561bfd6c413ea159","type":"file","file":"N2漢字/Bộ thủ/Ít gặp/T/Tam　「三」/Tam　「三」.canvas","x":-522,"y":-280,"width":150,"height":146},
+		{"id":"431aedb0893885f7","type":"file","file":"N2漢字/Bộ thủ/Thành phần cấu tạo chữ/Liễu　「了」/Liễu　「了」.canvas","x":-355,"y":-520,"width":150,"height":173},
+		{"id":"00127d06ef19bd0e","type":"file","file":"Chữa đề/Learning_Profile/Vocabulary/承知.md","x":360,"y":-240,"width":338,"height":82},
+		{"id":"7f2f248064e216f7","type":"file","file":"Chữa đề/Learning_Profile/Keigo/承知いたしております.md","x":1040,"y":-800,"width":278,"height":79}
 	],
 	"edges":[
 		{"id":"61ee9ae05e1e7b8f","fromNode":"399392017d5ed172","fromSide":"right","toNode":"794b370db428b591","toSide":"left"},
 		{"id":"b27d9086a9017725","fromNode":"561bfd6c413ea159","fromSide":"right","toNode":"794b370db428b591","toSide":"left"},
-		{"id":"4fa4e900f92afad5","fromNode":"431aedb0893885f7","fromSide":"right","toNode":"794b370db428b591","toSide":"left"}
+		{"id":"4fa4e900f92afad5","fromNode":"431aedb0893885f7","fromSide":"right","toNode":"794b370db428b591","toSide":"left"},
+		{"id":"bed17ff2225dd740","fromNode":"794b370db428b591","fromSide":"right","toNode":"00127d06ef19bd0e","toSide":"left","label":" Hiểu rõ, biết rõ, chấp nhận (Understanding / Acknowledgment)."},
+		{"id":"efd3c919fc3e6f56","fromNode":"00127d06ef19bd0e","fromSide":"right","toNode":"7f2f248064e216f7","toSide":"left","color":"6","label":"Tôi đã hiểu rõ / Tôi xin tiếp nhận (Khiêm nhường ngữ mức độ cao - Kenjougo/Teineigo)."}
 	]
 }

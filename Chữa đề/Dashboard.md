@@ -2,10 +2,10 @@
 
 ## 🎯 Overall
 
-- Total Reviews: 2080
-- Total Knowledge Items: 12910
-- Correct: 12995
-- Wrong: 14503
+- Total Reviews: 2111
+- Total Knowledge Items: 13013
+- Correct: 13015
+- Wrong: 14517
 - Accuracy: 47.3%
 
 ## 🚨 Review Queue
@@ -22,8 +22,8 @@
 - [[〜ものの]] | Grammar| Score: 125| Wrong: 22
 - [[〜かねない]] | Grammar| Score: 125| Wrong: 22
 - [[〜ざるを得ない]] | Grammar| Score: 125| Wrong: 25
-- [[〜とは限らない]] | Grammar| Score: 120| Wrong: 24
 - [[しかし]] | Conjunction| Score: 120| Wrong: 24
+- [[〜とは限らない]] | Grammar| Score: 120| Wrong: 24
 - [[〜に限って]] | Grammar| Score: 120| Wrong: 21
 - [[〜ようとする]] | Grammar| Score: 115| Wrong: 20
 - [[〜さえ〜ば]] | Grammar| Score: 110| Wrong: 19
@@ -41,8 +41,8 @@
 - [[〜からといって]] (Grammar) Wrong: 26
 - [[〜ざるを得ない]] (Grammar) Wrong: 25
 - [[〜にほかならない]] (Grammar) Wrong: 25
-- [[〜とは限らない]] (Grammar) Wrong: 24
 - [[しかし]] (Conjunction) Wrong: 24
+- [[〜とは限らない]] (Grammar) Wrong: 24
 - [[したがって]] (Conjunction) Wrong: 23
 - [[〜に違いない]] (Grammar) Wrong: 23
 - [[〜ものの]] (Grammar) Wrong: 22
@@ -56,18 +56,18 @@
 
 ## 📈 Category Statistics
 
-- Adverb: 48.8% (Correct 1281 / Wrong 1343)
-- Collocation: 46.6% (Correct 874 / Wrong 1002)
-- CompoundVerb: 47.3% (Correct 686 / Wrong 765)
-- Conjunction: 47.9% (Correct 419 / Wrong 456)
+- Adverb: 49.3% (Correct 1251 / Wrong 1286)
+- Collocation: 46.6% (Correct 876 / Wrong 1004)
+- CompoundVerb: 46.9% (Correct 686 / Wrong 777)
+- Conjunction: 46.9% (Correct 466 / Wrong 528)
 - Demonstratives: 55.2% (Correct 305 / Wrong 248)
-- FixedExpression: 48.4% (Correct 777 / Wrong 827)
-- Grammar: 45.2% (Correct 3189 / Wrong 3860)
-- Kanji: 47.9% (Correct 862 / Wrong 937)
-- Katakana: 54.0% (Correct 681 / Wrong 581)
+- FixedExpression: 48.5% (Correct 776 / Wrong 824)
+- Grammar: 45.2% (Correct 3190 / Wrong 3860)
+- Kanji: 48.1% (Correct 849 / Wrong 915)
+- Katakana: 54.0% (Correct 683 / Wrong 581)
 - Keigo: 49.4% (Correct 245 / Wrong 251)
 - Reading: 30.9% (Correct 316 / Wrong 707)
-- Vocabulary: 48.8% (Correct 3360 / Wrong 3526)
+- Vocabulary: 48.8% (Correct 3372 / Wrong 3536)
 
 ## 📚 Top Grammar
 
@@ -97,7 +97,6 @@
 
 ## 📚 Top Kanji
 
-- [[結局]] (Score: 65)
 - [[演技]] (Score: 55)
 - [[宿泊]] (Score: 50)
 - [[評価]] (Score: 50)
@@ -107,6 +106,7 @@
 - [[花園]] (Score: 45)
 - [[不思議]] (Score: 40)
 - [[行方]] (Score: 40)
+- [[頭脳]] (Score: 40)
 
 ## 📚 Top Katakana
 
@@ -136,6 +136,7 @@
 
 ## 📚 Top CompoundVerb
 
+- [[打ち消す]] (Score: 50)
 - [[埋め合わせる]] (Score: 50)
 - [[思い出す]] (Score: 50)
 - [[向き合う]] (Score: 45)
@@ -144,8 +145,7 @@
 - [[長引く]] (Score: 40)
 - [[言い表す]] (Score: 35)
 - [[受け入れる]] (Score: 35)
-- [[引き返す]] (Score: 35)
-- [[引き止める]] (Score: 35)
+- [[引き受ける]] (Score: 35)
 
 ## 📚 Top FixedExpression
 
@@ -191,13 +191,13 @@
 - [[したがって]] (Score: 130)
 - [[しかし]] (Score: 120)
 - [[つまり]] (Score: 90)
-- [[ただし]] (Score: 70)
+- [[結局]] (Score: 70)
 - [[あるいは]] (Score: 65)
+- [[なぜなら]] (Score: 65)
+- [[また]] (Score: 65)
+- [[ただし]] (Score: 65)
 - [[だが]] (Score: 62)
-- [[なぜなら]] (Score: 60)
-- [[とはいえ]] (Score: 57)
-- [[すると]] (Score: 55)
-- [[それどころか]] (Score: 55)
+- [[ところで]] (Score: 60)
 
 ## 📚 Top Keigo
 
