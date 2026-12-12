@@ -1,0 +1,27 @@
+{
+	"nodes":[
+		{"id":"5e478a9a9abdbd23","x":-420,"y":0,"width":300,"height":100,"type":"group","label":"Cụm Chủ ngữ"},
+		{"id":"e3e4f65a5cf173a5","type":"text","text":"主語　（しゅご）\nChủ ngữ","x":-397,"y":-253,"width":250,"height":60},
+		{"id":"06dfd50e1f0da7b3","type":"text","text":"何が","x":54,"y":-418,"width":250,"height":60},
+		{"id":"9387cd7803cbaa58","type":"text","text":"どうする","x":500,"y":-418,"width":250,"height":60},
+		{"id":"009686ecdfb197cd","type":"text","text":"何だ","x":500,"y":-280,"width":250,"height":60},
+		{"id":"146cc862987bad1d","type":"text","text":"どんなだ","x":500,"y":-580,"width":250,"height":60},
+		{"id":"247dfc45d6d2f774","type":"text","text":"元気に","x":84,"y":20,"width":112,"height":60},
+		{"id":"30e25c71500cda6b","type":"text","text":"遊ぶ","x":196,"y":20,"width":108,"height":60},
+		{"id":"cd5a2f99577f44fb","type":"text","text":"。","x":304,"y":20,"width":50,"height":60},
+		{"id":"2d7944d9dcc2ee8d","type":"text","text":"公園で","x":-43,"y":20,"width":127,"height":60},
+		{"id":"e702ad9544c8aa7e","type":"text","text":"小さな","x":-400,"y":20,"width":128,"height":60},
+		{"id":"a1048f3ba175714a","type":"text","text":"子供が","x":-272,"y":20,"width":120,"height":60},
+		{"id":"13407a43551de219","x":-104,"y":-120,"width":250,"height":60,"type":"text","text":"が、は、に、で　là trợ từ"}
+	],
+	"edges":[
+		{"id":"e3762a4e9c1163b0","fromNode":"e3e4f65a5cf173a5","fromSide":"right","toNode":"06dfd50e1f0da7b3","toSide":"left"},
+		{"id":"6627f0cbbb8dbad9","fromNode":"06dfd50e1f0da7b3","fromSide":"right","toNode":"9387cd7803cbaa58","toSide":"left"},
+		{"id":"e29bd638acc8274a","fromNode":"06dfd50e1f0da7b3","fromSide":"right","toNode":"146cc862987bad1d","toSide":"left"},
+		{"id":"fe6208c4807631d0","fromNode":"06dfd50e1f0da7b3","fromSide":"right","toNode":"009686ecdfb197cd","toSide":"left"},
+		{"id":"48133681a7191dc0","fromNode":"e3e4f65a5cf173a5","fromSide":"bottom","toNode":"5e478a9a9abdbd23","toSide":"top"},
+		{"id":"dac6ce32361e8745","fromNode":"13407a43551de219","fromSide":"bottom","toNode":"2d7944d9dcc2ee8d","toSide":"top"},
+		{"id":"464526977bfb3926","fromNode":"13407a43551de219","fromSide":"bottom","toNode":"247dfc45d6d2f774","toSide":"top"},
+		{"id":"4eb936d0662f9a7e","fromNode":"13407a43551de219","fromSide":"bottom","toNode":"30e25c71500cda6b","toSide":"top"}
+	]
+}

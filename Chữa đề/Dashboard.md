@@ -2,11 +2,11 @@
 
 ## 🎯 Overall
 
-- Total Reviews: 2119
-- Total Knowledge Items: 13025
-- Correct: 13079
-- Wrong: 14527
-- Accuracy: 47.4%
+- Total Reviews: 2133
+- Total Knowledge Items: 13039
+- Correct: 13147
+- Wrong: 14539
+- Accuracy: 47.5%
 
 ## 🚨 Review Queue
 
@@ -58,16 +58,16 @@
 
 - Adverb: 49.4% (Correct 1255 / Wrong 1288)
 - Collocation: 46.8% (Correct 881 / Wrong 1003)
-- CompoundVerb: 47.0% (Correct 687 / Wrong 776)
+- CompoundVerb: 46.8% (Correct 684 / Wrong 777)
 - Conjunction: 47.2% (Correct 470 / Wrong 526)
 - Demonstratives: 55.2% (Correct 305 / Wrong 248)
 - FixedExpression: 48.7% (Correct 782 / Wrong 824)
 - Grammar: 45.4% (Correct 3217 / Wrong 3868)
-- Kanji: 48.0% (Correct 845 / Wrong 914)
+- Kanji: 48.4% (Correct 856 / Wrong 913)
 - Katakana: 54.0% (Correct 683 / Wrong 581)
 - Keigo: 49.4% (Correct 245 / Wrong 251)
 - Reading: 30.9% (Correct 317 / Wrong 708)
-- Vocabulary: 48.9% (Correct 3392 / Wrong 3540)
+- Vocabulary: 49.3% (Correct 3452 / Wrong 3552)
 
 ## 📚 Top Grammar
 
@@ -143,9 +143,9 @@
 - [[取り組む]] (Score: 42)
 - [[作り直す]] (Score: 40)
 - [[長引く]] (Score: 40)
+- [[裏切る]] (Score: 35)
 - [[言い表す]] (Score: 35)
 - [[受け入れる]] (Score: 35)
-- [[引き受ける]] (Score: 35)
 
 ## 📚 Top FixedExpression
 
@@ -227,23 +227,23 @@
 
 ## 📅 Recent Reviews
 
+- [[1. Phân Tích N2_TEST TỪ VỰNG_BÀI 1-2-3.pdf]]
+- [[10. Phân Tích N2_TEST TỪ VỰNG_BÀI 2-6-7.pdf]]
+- [[11. Phân Tích N2_TEST TỪ VỰNG_BÀI 2-8-9.pdf]]
+- [[12. Phân Tích N2_TEST TỪ VỰNG_BÀI 2-10-11.pdf]]
+- [[13. Phân Tích N2_TEST TỪ VỰNG_BÀI 2-12-13.pdf]]
+- [[14. Phân Tích N2_TEST TỪ VỰNG_BÀI 2-14-15.pdf]]
+- [[2. Phân Tích N2_TEST TỪ VỰNG_BÀI 1-4-5.pdf]]
+- [[3. Phân Tích N2_TEST TỪ VỰNG_BÀI 1-6-7.pdf]]
+- [[4. Phân Tích N2_TEST TỪ VỰNG_BÀI 1-8-9.pdf]]
+- [[5. Phân Tích N2_TEST TỪ VỰNG_BÀI 1-10-11.pdf]]
+- [[6. Phân Tích N2_TEST TỪ VỰNG_BÀI 1-12-13.pdf]]
+- [[7. Phân Tích N2_TEST TỪ VỰNG_BÀI 1-14-15.pdf]]
+- [[8. Phân Tích N2_TEST TỪ VỰNG_BÀI 2-2-3.pdf]]
+- [[9. Phân Tích N2_TEST TỪ VỰNG_BÀI 2-4-5.pdf]]
 - [[1. Phân Tích Đề thi trắc nghiệm đọc Kanj]]
 - [[2. Phân Tích 011220261-4-5.pdf]]
 - [[3. Phân Tích 011220261-6-7.pdf]]
 - [[4. Phân Tích 011220261-8-9.pdf]]
 - [[5. Phân Tích 011220261-10-11.pdf]]
 - [[6. Phân Tích 011220261-12-13.pdf]]
-- [[7. Phân Tích 011220261-14-15.pdf]]
-- [[8. Phân Tích 011220261-16-17.pdf]]
-- [[1. Phân Tích 02120261-2-3.pdf]]
-- [[2. Phân Tích 02120261-6-7.pdf]]
-- [[24. Phân Tích ngữ pháp giả định nhượng bộ mang kết quả tiêu cực]]
-- [[25. Phân Tích 021220263-6-7.pdf]]
-- [[26. Phân Tích liên kết mệnh đề với phó từ, liên từ độc lập ところで.]]
-- [[27. Phân Tích 021220263-8-10.pdf]]
-- [[28. Phân Tích xác định thứ tự của cụm từ khiêm nhường]]
-- [[29. Phân Tích 021220264-1-2.pdf]]
-- [[3. Phân Tích 02120261-4-5.pdf]]
-- [[30. Phân Tích phân biệt hai cấu trúc cảm thán quan trọng của N2]]
-- [[31. Phân Tích cấu trúc khuyên bảo, phê phán đạo đức]]
-- [[32. Phân Tích ngữ pháp chỉ nguyên nhân cá nhân dẫn tới kết quả ngoài ý muốn]]

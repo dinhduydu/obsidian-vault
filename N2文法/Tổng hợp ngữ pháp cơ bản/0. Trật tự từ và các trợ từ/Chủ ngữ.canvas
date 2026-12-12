@@ -1,0 +1,17 @@
+{
+	"nodes":[
+		{"id":"da88b7d1710f6e8c","type":"text","text":"主語　（しゅご）\nChủ ngữ","x":-320,"y":-140,"width":220,"height":60},
+		{"id":"d0f874b8d59eb12e","type":"text","text":"**彼は**早く走りました。","x":420,"y":-420,"width":250,"height":60,"color":"6"},
+		{"id":"91be1137b331fd31","x":420,"y":-140,"width":250,"height":60,"color":"6","type":"text","text":"**私は**日本語の先生です。"},
+		{"id":"959e319411c909aa","x":420,"y":60,"width":250,"height":60,"color":"6","type":"text","text":"さっき止まった**電車が**動きはじめました。"},
+		{"id":"fef99d7b6e827bd1","x":420,"y":300,"width":250,"height":60,"color":"6","type":"text","text":"**アンさんは**、ベトナム人です。**マイさんも**そうです。"},
+		{"id":"4e3f1a7fd3c92cc0","x":420,"y":520,"width":250,"height":60,"color":"6","type":"text","text":"（**私は**）いつか日本にいってみたい。"}
+	],
+	"edges":[
+		{"id":"cff577a278b119f2","fromNode":"da88b7d1710f6e8c","fromSide":"right","toNode":"d0f874b8d59eb12e","toSide":"left","label":"Phần tương ứng với ý nghĩa\nAi, Cái gì ?\n何が"},
+		{"id":"a424340102d0954f","fromNode":"da88b7d1710f6e8c","fromSide":"right","toNode":"91be1137b331fd31","toSide":"left","label":"Thể hiện chủ đề của câu hoặc chủ thể của hành động"},
+		{"id":"180f028401226315","fromNode":"da88b7d1710f6e8c","fromSide":"right","toNode":"959e319411c909aa","toSide":"left","label":"Luôn là danh từ"},
+		{"id":"fcf7275ec7f45bdf","fromNode":"da88b7d1710f6e8c","fromSide":"right","toNode":"fef99d7b6e827bd1","toSide":"left","label":"Hay đi với các từ như\nが、は、も、こそ、さえ"},
+		{"id":"a341859b1aeefe11","fromNode":"da88b7d1710f6e8c","fromSide":"right","toNode":"4e3f1a7fd3c92cc0","toSide":"left","label":"Hay bị lược bỏ"}
+	]
+}

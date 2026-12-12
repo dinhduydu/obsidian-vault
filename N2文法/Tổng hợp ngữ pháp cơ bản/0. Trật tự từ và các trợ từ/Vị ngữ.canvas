@@ -1,0 +1,21 @@
+{
+	"nodes":[
+		{"id":"876245521c100b08","x":460,"y":-620,"width":331,"height":515,"type":"group","label":"彼は早く走りました。"},
+		{"id":"21450305c18923ff","x":133,"y":464,"width":290,"height":396,"type":"group","label":"Thường là"},
+		{"id":"608fe67869e551c8","x":480,"y":-600,"width":250,"height":60,"type":"text","text":"どうする"},
+		{"id":"d433e9ece239ea8c","x":482,"y":-335,"width":250,"height":60,"type":"text","text":"どんな"},
+		{"id":"e1e5b6a952385c55","x":521,"y":-185,"width":250,"height":60,"type":"text","text":"何だ"},
+		{"id":"8d5b2d00d21ceb70","x":560,"y":240,"width":269,"height":61,"type":"text","text":"Dùng để giải thích cho chủ ngữ, thường đứng ở cuối câu"},
+		{"id":"492d083e2c3277b2","type":"text","text":"術語　（じゅつご）\nVị ngữ","x":-300,"y":240,"width":250,"height":60},
+		{"id":"26204f4edcaefd4c","x":153,"y":484,"width":250,"height":60,"type":"text","text":"Danh từ"},
+		{"id":"e4ecb9dfef6b5672","x":153,"y":640,"width":250,"height":60,"type":"text","text":"Động từ"},
+		{"id":"79d49e3e009f14d6","x":153,"y":780,"width":250,"height":60,"type":"text","text":"Tính từ"},
+		{"id":"b47f5e50e904b963","x":-1180,"y":206,"width":267,"height":129,"type":"file","file":"N2文法/Tổng hợp ngữ pháp cơ bản/0. Trật tự từ và các trợ từ/Chủ ngữ.canvas"}
+	],
+	"edges":[
+		{"id":"366e951ac3082725","fromNode":"492d083e2c3277b2","fromSide":"right","toNode":"876245521c100b08","toSide":"left","label":"Phần thể hiện nội dung"},
+		{"id":"43263c8b05c401a9","fromNode":"492d083e2c3277b2","fromSide":"right","toNode":"8d5b2d00d21ceb70","toSide":"left","label":"Dùng để giải thích cho chủ ngữ, thường đứng ở cuối câu"},
+		{"id":"7742e97dc524df2c","fromNode":"492d083e2c3277b2","fromSide":"right","toNode":"21450305c18923ff","toSide":"left","label":"Thường là"},
+		{"id":"f957f28e2d28cf05","fromNode":"b47f5e50e904b963","fromSide":"right","toNode":"492d083e2c3277b2","toSide":"left","label":"Chủ ngữ và vị ngữ là thành phần nòng cốt của câu"}
+	]
+}
