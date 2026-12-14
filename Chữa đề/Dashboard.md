@@ -2,11 +2,11 @@
 
 ## 🎯 Overall
 
-- Total Reviews: 2133
-- Total Knowledge Items: 13039
-- Correct: 13147
-- Wrong: 14539
-- Accuracy: 47.5%
+- Total Reviews: 2224
+- Total Knowledge Items: 13110
+- Correct: 13646
+- Wrong: 14567
+- Accuracy: 48.4%
 
 ## 🚨 Review Queue
 
@@ -56,18 +56,18 @@
 
 ## 📈 Category Statistics
 
-- Adverb: 49.4% (Correct 1255 / Wrong 1288)
-- Collocation: 46.8% (Correct 881 / Wrong 1003)
-- CompoundVerb: 46.8% (Correct 684 / Wrong 777)
+- Adverb: 49.8% (Correct 1274 / Wrong 1285)
+- Collocation: 46.7% (Correct 877 / Wrong 1001)
+- CompoundVerb: 47.1% (Correct 689 / Wrong 775)
 - Conjunction: 47.2% (Correct 470 / Wrong 526)
 - Demonstratives: 55.2% (Correct 305 / Wrong 248)
-- FixedExpression: 48.7% (Correct 782 / Wrong 824)
-- Grammar: 45.4% (Correct 3217 / Wrong 3868)
-- Kanji: 48.4% (Correct 856 / Wrong 913)
+- FixedExpression: 48.8% (Correct 784 / Wrong 823)
+- Grammar: 45.4% (Correct 3217 / Wrong 3867)
+- Kanji: 51.9% (Correct 1068 / Wrong 989)
 - Katakana: 54.0% (Correct 683 / Wrong 581)
-- Keigo: 49.4% (Correct 245 / Wrong 251)
-- Reading: 30.9% (Correct 317 / Wrong 708)
-- Vocabulary: 49.3% (Correct 3452 / Wrong 3552)
+- Keigo: 49.2% (Correct 243 / Wrong 251)
+- Reading: 30.8% (Correct 315 / Wrong 708)
+- Vocabulary: 51.4% (Correct 3721 / Wrong 3513)
 
 ## 📚 Top Grammar
 
@@ -85,15 +85,15 @@
 ## 📚 Top Vocabulary
 
 - [[]] (Score: 385)
+- [[苦情]] (Score: 70)
 - [[相続]] (Score: 60)
+- [[悔しい]] (Score: 57)
 - [[落ち込む]] (Score: 55)
 - [[& Kiến thức liên quan]] (Score: 55)
-- [[悔しい]] (Score: 50)
-- [[意外]] (Score: 50)
-- [[苦情]] (Score: 50)
-- [[誤解]] (Score: 50)
-- [[だらしない]] (Score: 50)
+- [[だらしない]] (Score: 52)
 - [[つらい]] (Score: 50)
+- [[連続]] (Score: 50)
+- [[無理]] (Score: 50)
 
 ## 📚 Top Kanji
 
@@ -104,9 +104,9 @@
 - [[基準]] (Score: 45)
 - [[傾向]] (Score: 45)
 - [[花園]] (Score: 45)
+- [[意外]] (Score: 42)
+- [[案外]] (Score: 42)
 - [[不思議]] (Score: 40)
-- [[行方]] (Score: 40)
-- [[頭脳]] (Score: 40)
 
 ## 📚 Top Katakana
 
@@ -227,6 +227,13 @@
 
 ## 📅 Recent Reviews
 
+- [[1. Phân Tích N2_TEST TỪ VỰNG_BÀI 15-2-3.pdf.]]
+- [[2. Phân Tích N2_TEST TỪ VỰNG_BÀI 15-4-5.pdf.]]
+- [[3. Phân Tích N2_TEST TỪ VỰNG_BÀI 15-6-7.pdf.]]
+- [[4. Phân Tích N2_TEST TỪ VỰNG_BÀI 15-8-9.pdf.]]
+- [[5. Phân Tích N2_TEST TỪ VỰNG_BÀI 15-10-11.pdf.]]
+- [[6. Phân Tích N2_TEST TỪ VỰNG_BÀI 15-12-13.pdf.]]
+- [[7. Phân Tích N2_TEST TỪ VỰNG_BÀI 15-14-15.pdf.]]
 - [[1. Phân Tích N2_TEST TỪ VỰNG_BÀI 1-2-3.pdf]]
 - [[10. Phân Tích N2_TEST TỪ VỰNG_BÀI 2-6-7.pdf]]
 - [[11. Phân Tích N2_TEST TỪ VỰNG_BÀI 2-8-9.pdf]]
@@ -240,10 +247,3 @@
 - [[6. Phân Tích N2_TEST TỪ VỰNG_BÀI 1-12-13.pdf]]
 - [[7. Phân Tích N2_TEST TỪ VỰNG_BÀI 1-14-15.pdf]]
 - [[8. Phân Tích N2_TEST TỪ VỰNG_BÀI 2-2-3.pdf]]
-- [[9. Phân Tích N2_TEST TỪ VỰNG_BÀI 2-4-5.pdf]]
-- [[1. Phân Tích Đề thi trắc nghiệm đọc Kanj]]
-- [[2. Phân Tích 011220261-4-5.pdf]]
-- [[3. Phân Tích 011220261-6-7.pdf]]
-- [[4. Phân Tích 011220261-8-9.pdf]]
-- [[5. Phân Tích 011220261-10-11.pdf]]
-- [[6. Phân Tích 011220261-12-13.pdf]]
