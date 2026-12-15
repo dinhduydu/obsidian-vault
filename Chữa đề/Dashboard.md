@@ -2,11 +2,11 @@
 
 ## 🎯 Overall
 
-- Total Reviews: 2224
-- Total Knowledge Items: 13110
-- Correct: 13646
-- Wrong: 14567
-- Accuracy: 48.4%
+- Total Reviews: 2238
+- Total Knowledge Items: 13123
+- Correct: 13723
+- Wrong: 14570
+- Accuracy: 48.5%
 
 ## 🚨 Review Queue
 
@@ -56,18 +56,18 @@
 
 ## 📈 Category Statistics
 
-- Adverb: 49.8% (Correct 1274 / Wrong 1285)
+- Adverb: 49.8% (Correct 1276 / Wrong 1285)
 - Collocation: 46.7% (Correct 877 / Wrong 1001)
 - CompoundVerb: 47.1% (Correct 689 / Wrong 775)
 - Conjunction: 47.2% (Correct 470 / Wrong 526)
 - Demonstratives: 55.2% (Correct 305 / Wrong 248)
 - FixedExpression: 48.8% (Correct 784 / Wrong 823)
 - Grammar: 45.4% (Correct 3217 / Wrong 3867)
-- Kanji: 51.9% (Correct 1068 / Wrong 989)
+- Kanji: 52.2% (Correct 1099 / Wrong 1005)
 - Katakana: 54.0% (Correct 683 / Wrong 581)
 - Keigo: 49.2% (Correct 243 / Wrong 251)
 - Reading: 30.8% (Correct 315 / Wrong 708)
-- Vocabulary: 51.4% (Correct 3721 / Wrong 3513)
+- Vocabulary: 51.8% (Correct 3765 / Wrong 3500)
 
 ## 📚 Top Grammar
 
@@ -228,22 +228,22 @@
 ## 📅 Recent Reviews
 
 - [[1. Phân Tích N2_TEST TỪ VỰNG_BÀI 15-2-3.pdf.]]
+- [[10. Phân Tích N2_TEST TỪ VỰNG_BÀI 16-6-7.pdf]]
+- [[11. Phân Tích N2_TEST TỪ VỰNG_BÀI 16-8-9.pdf]]
+- [[12. Phân Tích N2_TEST TỪ VỰNG_BÀI 16-10-11.pdf]]
+- [[13. Phân Tích N2_TEST TỪ VỰNG_BÀI 16-12-13.pdf]]
+- [[14. Phân Tích N2_TEST TỪ VỰNG_BÀI 16-14-15.pdf]]
 - [[2. Phân Tích N2_TEST TỪ VỰNG_BÀI 15-4-5.pdf.]]
 - [[3. Phân Tích N2_TEST TỪ VỰNG_BÀI 15-6-7.pdf.]]
 - [[4. Phân Tích N2_TEST TỪ VỰNG_BÀI 15-8-9.pdf.]]
 - [[5. Phân Tích N2_TEST TỪ VỰNG_BÀI 15-10-11.pdf.]]
 - [[6. Phân Tích N2_TEST TỪ VỰNG_BÀI 15-12-13.pdf.]]
 - [[7. Phân Tích N2_TEST TỪ VỰNG_BÀI 15-14-15.pdf.]]
-- [[1. Phân Tích N2_TEST TỪ VỰNG_BÀI 1-2-3.pdf]]
-- [[10. Phân Tích N2_TEST TỪ VỰNG_BÀI 2-6-7.pdf]]
-- [[11. Phân Tích N2_TEST TỪ VỰNG_BÀI 2-8-9.pdf]]
-- [[12. Phân Tích N2_TEST TỪ VỰNG_BÀI 2-10-11.pdf]]
-- [[13. Phân Tích N2_TEST TỪ VỰNG_BÀI 2-12-13.pdf]]
-- [[14. Phân Tích N2_TEST TỪ VỰNG_BÀI 2-14-15.pdf]]
-- [[2. Phân Tích N2_TEST TỪ VỰNG_BÀI 1-4-5.pdf]]
-- [[3. Phân Tích N2_TEST TỪ VỰNG_BÀI 1-6-7.pdf]]
-- [[4. Phân Tích N2_TEST TỪ VỰNG_BÀI 1-8-9.pdf]]
-- [[5. Phân Tích N2_TEST TỪ VỰNG_BÀI 1-10-11.pdf]]
-- [[6. Phân Tích N2_TEST TỪ VỰNG_BÀI 1-12-13.pdf]]
-- [[7. Phân Tích N2_TEST TỪ VỰNG_BÀI 1-14-15.pdf]]
-- [[8. Phân Tích N2_TEST TỪ VỰNG_BÀI 2-2-3.pdf]]
+- [[8. Phân Tích N2_TEST TỪ VỰNG_BÀI 16-2-3.pdf]]
+- [[9. Phân Tích N2_TEST TỪ VỰNG_BÀI 16-4-5.pdf]]
+- [[1. Phân Tích N2_TEST TỪ VỰNG_BÀI 17-2-3.pdf]]
+- [[2. Phân Tích N2_TEST TỪ VỰNG_BÀI 17-4-5.pdf]]
+- [[3. Phân Tích N2_TEST TỪ VỰNG_BÀI 17-6-7.pdf]]
+- [[4. Phân Tích N2_TEST TỪ VỰNG_BÀI 17-8-9.pdf]]
+- [[5. Phân Tích N2_TEST TỪ VỰNG_BÀI 17-10-11.pdf]]
+- [[6. Phân Tích N2_TEST TỪ VỰNG_BÀI 17-12-13.pdf]]
