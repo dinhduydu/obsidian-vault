@@ -2,11 +2,11 @@
 
 ## 🎯 Overall
 
-- Total Reviews: 2238
-- Total Knowledge Items: 13123
-- Correct: 13723
-- Wrong: 14570
-- Accuracy: 48.5%
+- Total Reviews: 2329
+- Total Knowledge Items: 13193
+- Correct: 14195
+- Wrong: 14631
+- Accuracy: 49.2%
 
 ## 🚨 Review Queue
 
@@ -56,18 +56,18 @@
 
 ## 📈 Category Statistics
 
-- Adverb: 49.8% (Correct 1276 / Wrong 1285)
-- Collocation: 46.7% (Correct 877 / Wrong 1001)
-- CompoundVerb: 47.1% (Correct 689 / Wrong 775)
+- Adverb: 49.9% (Correct 1281 / Wrong 1286)
+- Collocation: 46.7% (Correct 873 / Wrong 998)
+- CompoundVerb: 47.4% (Correct 696 / Wrong 772)
 - Conjunction: 47.2% (Correct 470 / Wrong 526)
 - Demonstratives: 55.2% (Correct 305 / Wrong 248)
-- FixedExpression: 48.8% (Correct 784 / Wrong 823)
+- FixedExpression: 48.9% (Correct 786 / Wrong 823)
 - Grammar: 45.4% (Correct 3217 / Wrong 3867)
-- Kanji: 52.2% (Correct 1099 / Wrong 1005)
+- Kanji: 54.0% (Correct 1175 / Wrong 1002)
 - Katakana: 54.0% (Correct 683 / Wrong 581)
 - Keigo: 49.2% (Correct 243 / Wrong 251)
-- Reading: 30.8% (Correct 315 / Wrong 708)
-- Vocabulary: 51.8% (Correct 3765 / Wrong 3500)
+- Reading: 30.7% (Correct 313 / Wrong 708)
+- Vocabulary: 53.8% (Correct 4153 / Wrong 3569)
 
 ## 📚 Top Grammar
 
@@ -88,12 +88,12 @@
 - [[苦情]] (Score: 70)
 - [[相続]] (Score: 60)
 - [[悔しい]] (Score: 57)
+- [[大工]] (Score: 55)
 - [[落ち込む]] (Score: 55)
 - [[& Kiến thức liên quan]] (Score: 55)
 - [[だらしない]] (Score: 52)
+- [[規律]] (Score: 50)
 - [[つらい]] (Score: 50)
-- [[連続]] (Score: 50)
-- [[無理]] (Score: 50)
 
 ## 📚 Top Kanji
 
@@ -106,7 +106,7 @@
 - [[花園]] (Score: 45)
 - [[意外]] (Score: 42)
 - [[案外]] (Score: 42)
-- [[不思議]] (Score: 40)
+- [[工夫]] (Score: 40)
 
 ## 📚 Top Katakana
 
@@ -136,11 +136,11 @@
 
 ## 📚 Top CompoundVerb
 
+- [[取り組む]] (Score: 52)
 - [[打ち消す]] (Score: 50)
 - [[埋め合わせる]] (Score: 50)
 - [[思い出す]] (Score: 50)
 - [[向き合う]] (Score: 45)
-- [[取り組む]] (Score: 42)
 - [[作り直す]] (Score: 40)
 - [[長引く]] (Score: 40)
 - [[裏切る]] (Score: 35)
@@ -242,8 +242,8 @@
 - [[8. Phân Tích N2_TEST TỪ VỰNG_BÀI 16-2-3.pdf]]
 - [[9. Phân Tích N2_TEST TỪ VỰNG_BÀI 16-4-5.pdf]]
 - [[1. Phân Tích N2_TEST TỪ VỰNG_BÀI 17-2-3.pdf]]
-- [[2. Phân Tích N2_TEST TỪ VỰNG_BÀI 17-4-5.pdf]]
-- [[3. Phân Tích N2_TEST TỪ VỰNG_BÀI 17-6-7.pdf]]
-- [[4. Phân Tích N2_TEST TỪ VỰNG_BÀI 17-8-9.pdf]]
-- [[5. Phân Tích N2_TEST TỪ VỰNG_BÀI 17-10-11.pdf]]
-- [[6. Phân Tích N2_TEST TỪ VỰNG_BÀI 17-12-13.pdf]]
+- [[10. Phân Tích N2_TEST TỪ VỰNG_BÀI 18-6-7.pdf]]
+- [[11. Phân Tích N2_TEST TỪ VỰNG_BÀI 18-8-9.pdf]]
+- [[12. Phân Tích N2_TEST TỪ VỰNG_BÀI 18-10-11.pdf]]
+- [[13. Phân Tích N2_TEST TỪ VỰNG_BÀI 18-12-13.pdf]]
+- [[14. Phân Tích N2_TEST TỪ VỰNG_BÀI 18-14-15.pdf]]
