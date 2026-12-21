@@ -2,11 +2,11 @@
 
 ## 🎯 Overall
 
-- Total Reviews: 2344
-- Total Knowledge Items: 13213
-- Correct: 14283
-- Wrong: 14636
-- Accuracy: 49.4%
+- Total Reviews: 2541
+- Total Knowledge Items: 13445
+- Correct: 15360
+- Wrong: 14696
+- Accuracy: 51.1%
 
 ## 🚨 Review Queue
 
@@ -56,18 +56,18 @@
 
 ## 📈 Category Statistics
 
-- Adverb: 50.0% (Correct 1284 / Wrong 1286)
-- Collocation: 46.7% (Correct 874 / Wrong 998)
-- CompoundVerb: 47.5% (Correct 699 / Wrong 773)
+- Adverb: 50.1% (Correct 1290 / Wrong 1284)
+- Collocation: 46.8% (Correct 871 / Wrong 992)
+- CompoundVerb: 47.7% (Correct 703 / Wrong 770)
 - Conjunction: 47.2% (Correct 470 / Wrong 526)
 - Demonstratives: 55.2% (Correct 306 / Wrong 248)
 - FixedExpression: 48.9% (Correct 787 / Wrong 824)
 - Grammar: 45.4% (Correct 3220 / Wrong 3867)
-- Kanji: 54.0% (Correct 1167 / Wrong 995)
-- Katakana: 54.1% (Correct 684 / Wrong 581)
+- Kanji: 57.2% (Correct 1292 / Wrong 966)
+- Katakana: 54.0% (Correct 683 / Wrong 581)
 - Keigo: 49.2% (Correct 243 / Wrong 251)
-- Reading: 30.7% (Correct 313 / Wrong 708)
-- Vocabulary: 54.2% (Correct 4236 / Wrong 3579)
+- Reading: 30.5% (Correct 311 / Wrong 708)
+- Vocabulary: 58.5% (Correct 5184 / Wrong 3679)
 
 ## 📚 Top Grammar
 
@@ -86,6 +86,7 @@
 
 - [[]] (Score: 385)
 - [[苦情]] (Score: 70)
+- [[用心]] (Score: 60)
 - [[相続]] (Score: 60)
 - [[悔しい]] (Score: 57)
 - [[大工]] (Score: 55)
@@ -93,20 +94,19 @@
 - [[& Kiến thức liên quan]] (Score: 55)
 - [[だらしない]] (Score: 52)
 - [[規律]] (Score: 50)
-- [[つらい]] (Score: 50)
 
 ## 📚 Top Kanji
 
-- [[演技]] (Score: 55)
 - [[宿泊]] (Score: 50)
 - [[評価]] (Score: 50)
 - [[寒気]] (Score: 50)
-- [[基準]] (Score: 45)
-- [[傾向]] (Score: 45)
 - [[花園]] (Score: 45)
 - [[意外]] (Score: 42)
 - [[案外]] (Score: 42)
 - [[工夫]] (Score: 40)
+- [[不思議]] (Score: 40)
+- [[頭脳]] (Score: 40)
+- [[外科]] (Score: 40)
 
 ## 📚 Top Katakana
 
@@ -143,9 +143,9 @@
 - [[向き合う]] (Score: 45)
 - [[作り直す]] (Score: 40)
 - [[長引く]] (Score: 40)
+- [[上回る]] (Score: 35)
 - [[裏切る]] (Score: 35)
 - [[言い表す]] (Score: 35)
-- [[受け入れる]] (Score: 35)
 
 ## 📚 Top FixedExpression
 
@@ -227,23 +227,23 @@
 
 ## 📅 Recent Reviews
 
-- [[1. Phân Tích N2_TEST TỪ VỰNG_BÀI 15-2-3.pdf.]]
-- [[10. Phân Tích N2_TEST TỪ VỰNG_BÀI 16-6-7.pdf]]
-- [[11. Phân Tích N2_TEST TỪ VỰNG_BÀI 16-8-9.pdf]]
-- [[12. Phân Tích N2_TEST TỪ VỰNG_BÀI 16-10-11.pdf]]
-- [[13. Phân Tích N2_TEST TỪ VỰNG_BÀI 16-12-13.pdf]]
-- [[14. Phân Tích N2_TEST TỪ VỰNG_BÀI 16-14-15.pdf]]
-- [[2. Phân Tích N2_TEST TỪ VỰNG_BÀI 15-4-5.pdf.]]
-- [[3. Phân Tích N2_TEST TỪ VỰNG_BÀI 15-6-7.pdf.]]
-- [[4. Phân Tích N2_TEST TỪ VỰNG_BÀI 15-8-9.pdf.]]
-- [[5. Phân Tích N2_TEST TỪ VỰNG_BÀI 15-10-11.pdf.]]
-- [[6. Phân Tích N2_TEST TỪ VỰNG_BÀI 15-12-13.pdf.]]
-- [[7. Phân Tích N2_TEST TỪ VỰNG_BÀI 15-14-15.pdf.]]
-- [[8. Phân Tích N2_TEST TỪ VỰNG_BÀI 16-2-3.pdf]]
-- [[9. Phân Tích N2_TEST TỪ VỰNG_BÀI 16-4-5.pdf]]
-- [[1. Phân Tích N2_TEST TỪ VỰNG_BÀI 17-2-3.pdf]]
-- [[10. Phân Tích N2_TEST TỪ VỰNG_BÀI 18-6-7.pdf]]
-- [[11. Phân Tích N2_TEST TỪ VỰNG_BÀI 18-8-9.pdf]]
-- [[12. Phân Tích N2_TEST TỪ VỰNG_BÀI 18-10-11.pdf]]
-- [[13. Phân Tích N2_TEST TỪ VỰNG_BÀI 18-12-13.pdf]]
-- [[14. Phân Tích N2_TEST TỪ VỰNG_BÀI 18-14-15.pdf]]
+- [[1. Phân Tích]]
+- [[1. Phân Tích N2_TEST TỪ VỰNG_BÀI 45-2-3.pdf]]
+- [[10. Phân Tích N2_TEST TỪ VỰNG_BÀI 46-6-7.pdf]]
+- [[11. Phân Tích N2_TEST TỪ VỰNG_BÀI 46-8-9.pdf]]
+- [[12. Phân Tích N2_TEST TỪ VỰNG_BÀI 46-10-11.pdf]]
+- [[13. Phân Tích N2_TEST TỪ VỰNG_BÀI 46-12-13.pdf]]
+- [[14. Phân Tích N2_TEST TỪ VỰNG_BÀI 46-14-15.pdf]]
+- [[15. Phân Tích Bài 47-2-3]]
+- [[16. Phân Tích Bài 47-4-5]]
+- [[17. Phân Tích Bài 47-6-7]]
+- [[18. Phân Tích Bài 47-8-9]]
+- [[19. Phân Tích Bài 47-10-11]]
+- [[2. Phân Tích N2_TEST TỪ VỰNG_BÀI 45-4-5.pdf]]
+- [[20. Phân Tích Bài 47-12-13]]
+- [[21. Phân Tích Bài 47-14-15]]
+- [[22. Phân Tích Bài 48-2-3]]
+- [[23. Phân Tích Bài 48-4-5]]
+- [[24. Phân Tích Bài 48-6-7]]
+- [[25. Phân Tích Bài 48-8-9]]
+- [[26. Phân Tích Bài 48-10-11]]
