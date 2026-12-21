@@ -2,11 +2,11 @@
 
 ## 🎯 Overall
 
-- Total Reviews: 2570
-- Total Knowledge Items: 13479
-- Correct: 15533
-- Wrong: 14699
-- Accuracy: 51.4%
+- Total Reviews: 2600
+- Total Knowledge Items: 13503
+- Correct: 15660
+- Wrong: 14724
+- Accuracy: 51.5%
 
 ## 🚨 Review Queue
 
@@ -56,18 +56,18 @@
 
 ## 📈 Category Statistics
 
-- Adverb: 50.2% (Correct 1294 / Wrong 1284)
-- Collocation: 46.8% (Correct 871 / Wrong 992)
-- CompoundVerb: 47.5% (Correct 697 / Wrong 770)
+- Adverb: 50.3% (Correct 1301 / Wrong 1284)
+- Collocation: 46.7% (Correct 873 / Wrong 995)
+- CompoundVerb: 47.7% (Correct 706 / Wrong 774)
 - Conjunction: 47.2% (Correct 470 / Wrong 526)
 - Demonstratives: 55.2% (Correct 306 / Wrong 248)
-- FixedExpression: 48.9% (Correct 789 / Wrong 825)
+- FixedExpression: 48.9% (Correct 790 / Wrong 827)
 - Grammar: 45.4% (Correct 3220 / Wrong 3867)
-- Kanji: 58.1% (Correct 1335 / Wrong 961)
-- Katakana: 54.0% (Correct 683 / Wrong 581)
+- Kanji: 58.3% (Correct 1323 / Wrong 946)
+- Katakana: 53.9% (Correct 683 / Wrong 583)
 - Keigo: 49.2% (Correct 243 / Wrong 251)
 - Reading: 30.5% (Correct 311 / Wrong 708)
-- Vocabulary: 59.0% (Correct 5314 / Wrong 3686)
+- Vocabulary: 59.4% (Correct 5434 / Wrong 3715)
 
 ## 📚 Top Grammar
 
@@ -177,9 +177,9 @@
 
 - [[つい]] (Score: 95)
 - [[さっさと]] (Score: 85)
+- [[かえって]] (Score: 75)
 - [[どうしても]] (Score: 75)
 - [[むしろ]] (Score: 70)
-- [[かえって]] (Score: 65)
 - [[なかなか]] (Score: 65)
 - [[とても]] (Score: 65)
 - [[とりあえず]] (Score: 65)
