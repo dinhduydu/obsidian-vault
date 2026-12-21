@@ -2,11 +2,11 @@
 
 ## 🎯 Overall
 
-- Total Reviews: 2541
-- Total Knowledge Items: 13445
-- Correct: 15360
-- Wrong: 14696
-- Accuracy: 51.1%
+- Total Reviews: 2570
+- Total Knowledge Items: 13479
+- Correct: 15533
+- Wrong: 14699
+- Accuracy: 51.4%
 
 ## 🚨 Review Queue
 
@@ -56,18 +56,18 @@
 
 ## 📈 Category Statistics
 
-- Adverb: 50.1% (Correct 1290 / Wrong 1284)
+- Adverb: 50.2% (Correct 1294 / Wrong 1284)
 - Collocation: 46.8% (Correct 871 / Wrong 992)
-- CompoundVerb: 47.7% (Correct 703 / Wrong 770)
+- CompoundVerb: 47.5% (Correct 697 / Wrong 770)
 - Conjunction: 47.2% (Correct 470 / Wrong 526)
 - Demonstratives: 55.2% (Correct 306 / Wrong 248)
-- FixedExpression: 48.9% (Correct 787 / Wrong 824)
+- FixedExpression: 48.9% (Correct 789 / Wrong 825)
 - Grammar: 45.4% (Correct 3220 / Wrong 3867)
-- Kanji: 57.2% (Correct 1292 / Wrong 966)
+- Kanji: 58.1% (Correct 1335 / Wrong 961)
 - Katakana: 54.0% (Correct 683 / Wrong 581)
 - Keigo: 49.2% (Correct 243 / Wrong 251)
 - Reading: 30.5% (Correct 311 / Wrong 708)
-- Vocabulary: 58.5% (Correct 5184 / Wrong 3679)
+- Vocabulary: 59.0% (Correct 5314 / Wrong 3686)
 
 ## 📚 Top Grammar
 
