@@ -2,11 +2,11 @@
 
 ## 🎯 Overall
 
-- Total Reviews: 2600
-- Total Knowledge Items: 13503
-- Correct: 15660
-- Wrong: 14724
-- Accuracy: 51.5%
+- Total Reviews: 2688
+- Total Knowledge Items: 13615
+- Correct: 16178
+- Wrong: 14746
+- Accuracy: 52.3%
 
 ## 🚨 Review Queue
 
@@ -56,18 +56,18 @@
 
 ## 📈 Category Statistics
 
-- Adverb: 50.3% (Correct 1301 / Wrong 1284)
-- Collocation: 46.7% (Correct 873 / Wrong 995)
-- CompoundVerb: 47.7% (Correct 706 / Wrong 774)
-- Conjunction: 47.2% (Correct 470 / Wrong 526)
+- Adverb: 53.0% (Correct 1480 / Wrong 1315)
+- Collocation: 46.8% (Correct 873 / Wrong 994)
+- CompoundVerb: 48.9% (Correct 733 / Wrong 767)
+- Conjunction: 47.5% (Correct 452 / Wrong 499)
 - Demonstratives: 55.2% (Correct 306 / Wrong 248)
-- FixedExpression: 48.9% (Correct 790 / Wrong 827)
+- FixedExpression: 48.8% (Correct 792 / Wrong 830)
 - Grammar: 45.4% (Correct 3220 / Wrong 3867)
-- Kanji: 58.3% (Correct 1323 / Wrong 946)
+- Kanji: 58.5% (Correct 1344 / Wrong 955)
 - Katakana: 53.9% (Correct 683 / Wrong 583)
 - Keigo: 49.2% (Correct 243 / Wrong 251)
 - Reading: 30.5% (Correct 311 / Wrong 708)
-- Vocabulary: 59.4% (Correct 5434 / Wrong 3715)
+- Vocabulary: 60.6% (Correct 5741 / Wrong 3729)
 
 ## 📚 Top Grammar
 
@@ -175,16 +175,16 @@
 
 ## 📚 Top Adverb
 
-- [[つい]] (Score: 95)
-- [[さっさと]] (Score: 85)
+- [[つい]] (Score: 80)
 - [[かえって]] (Score: 75)
-- [[どうしても]] (Score: 75)
 - [[むしろ]] (Score: 70)
+- [[さっさと]] (Score: 70)
+- [[どうしても]] (Score: 65)
 - [[なかなか]] (Score: 65)
 - [[とても]] (Score: 65)
-- [[とりあえず]] (Score: 65)
-- [[さっぱり]] (Score: 60)
-- [[そのうち]] (Score: 60)
+- [[どうも]] (Score: 57)
+- [[かつて]] (Score: 55)
+- [[そのうち]] (Score: 55)
 
 ## 📚 Top Conjunction
 
@@ -227,23 +227,23 @@
 
 ## 📅 Recent Reviews
 
-- [[1. Phân Tích Bài 73-2-3]]
-- [[1. Phân Tích N2_TEST TỪ VỰNG_BÀI 45-2-3.pdf]]
-- [[10. Phân Tích N2_TEST TỪ VỰNG_BÀI 46-6-7.pdf]]
-- [[11. Phân Tích N2_TEST TỪ VỰNG_BÀI 46-8-9.pdf]]
-- [[12. Phân Tích N2_TEST TỪ VỰNG_BÀI 46-10-11.pdf]]
-- [[13. Phân Tích N2_TEST TỪ VỰNG_BÀI 46-12-13.pdf]]
-- [[14. Phân Tích N2_TEST TỪ VỰNG_BÀI 46-14-15.pdf]]
-- [[15. Phân Tích Bài 47-2-3]]
-- [[16. Phân Tích Bài 47-4-5]]
-- [[17. Phân Tích Bài 47-6-7]]
-- [[18. Phân Tích Bài 47-8-9]]
-- [[19. Phân Tích Bài 47-10-11]]
-- [[2. Phân Tích N2_TEST TỪ VỰNG_BÀI 45-4-5.pdf]]
-- [[20. Phân Tích Bài 47-12-13]]
-- [[21. Phân Tích Bài 47-14-15]]
-- [[22. Phân Tích Bài 48-2-3]]
-- [[23. Phân Tích Bài 48-4-5]]
-- [[24. Phân Tích Bài 48-6-7]]
-- [[25. Phân Tích Bài 48-8-9]]
-- [[26. Phân Tích Bài 48-10-11]]
+- [[1. Phân Tích N2_TEST TỪ VỰNG_BÀI 77-2-3]]
+- [[10. Phân Tích Bài 78-6-7]]
+- [[11. Phân Tích Bài 78-8-9]]
+- [[12. Phân Tích Bài 78-10-11]]
+- [[13. Phân Tích Bài 78-12-13]]
+- [[14. Phân Tích Bài 78-14-15]]
+- [[15. Phân Tích N2_TEST TỪ VỰNG_BÀI 79-2-3.pdf]]
+- [[16. Phân Tích N2_TEST TỪ VỰNG_BÀI 79-4-5.pdf]]
+- [[17. Phân Tích N2_TEST TỪ VỰNG_BÀI 79-6-7.pdf]]
+- [[18. Phân Tích N2_TEST TỪ VỰNG_BÀI 79-8-9.pdf]]
+- [[19. Phân Tích N2_TEST TỪ VỰNG_BÀI 79-10-11.pdf]]
+- [[2. Phân Tích N2_TEST TỪ VỰNG_BÀI 77-4-5]]
+- [[20. Phân Tích N2_TEST TỪ VỰNG_BÀI 79-12-13.pdf]]
+- [[21. Phân Tích N2_TEST TỪ VỰNG_BÀI 79-14-15.pdf]]
+- [[22. Phân Tích N2_TEST TỪ VỰNG_BÀI 80-2-3.pdf]]
+- [[23. Phân Tích N2_TEST TỪ VỰNG_BÀI 80-4-5.pdf]]
+- [[24. Phân Tích N2_TEST TỪ VỰNG_BÀI 80-6-7.pdf]]
+- [[25. Phân Tích N2_TEST TỪ VỰNG_BÀI 80-8-9.pdf]]
+- [[26. Phân Tích N2_TEST TỪ VỰNG_BÀI 80-10-11.pdf]]
+- [[27. Phân Tích N2_TEST TỪ VỰNG_BÀI 80-12-13.pdf]]
