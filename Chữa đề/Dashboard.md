@@ -227,7 +227,7 @@
 
 ## 📅 Recent Reviews
 
-- [[1. Phân Tích]]
+- [[1. Phân Tích Bài 73-2-3]]
 - [[1. Phân Tích N2_TEST TỪ VỰNG_BÀI 45-2-3.pdf]]
 - [[10. Phân Tích N2_TEST TỪ VỰNG_BÀI 46-6-7.pdf]]
 - [[11. Phân Tích N2_TEST TỪ VỰNG_BÀI 46-8-9.pdf]]
